@@ -328,7 +328,7 @@
       "metric.m3": "KENTSEL ULAŞIM ANA PLANI",
       "metric.m4": "ULUSLARARASI AR-GE VE MENTÖRLÜK",
       "consult.tag": "ÜNİVERSİTE-SANAYİ İŞ BİRLİĞİ",
-      "consult.title": 'Akademik Danışmanlık ve <span class="font-renaissance fst-italic fw-normal text-gold">Sanayi Ortaklıkları</span>',
+      "consult.title": 'Akademik Danışmanlık ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Sanayi Ortaklıkları</span>',
       "consult.sub": "Samsun Üniversitesi Teknoloji Transfer Ofisi (TTO) ve akademik danışmanlık çerçevesinde sanayi kuruluşlarına sunulan bilimsel Ar-Ge, proje yönetimi ve kurumsal büyüme hizmetleri.",
       "consult.badge1": '<i class="bi bi-patch-check-fill me-1"></i>DANIŞMANLIK ALANLARI VE REFERANSLAR',
       "consult.badge2": '<i class="bi bi-graph-up-arrow me-1"></i>SAMSUN ÜNİVERSİTESİ TTO &amp; SANAYİ',
@@ -369,10 +369,10 @@
       "consult.requestBtn": "Bu Alanda Danışmanlık İste",
       "consult.registryTag": "DOĞRULANMIŞ KURUMSAL İŞ BİRLİKLERİ",
       "consult.registryTitle": "Referanslar: Kurumsal İş Birlikleri, Sanayi Projeleri ve Ar-Ge Ortaklıkları",
-      "consult.filterAll": 'Tümü <span class="font-mono ms-1">[6]</span>',
-      "consult.filterInd": 'Sanayi &amp; TTO <span class="font-mono ms-1">[2]</span>',
-      "consult.filterRes": 'Ulusal &amp; AB Ar-Ge <span class="font-mono ms-1">[2]</span>',
-      "consult.filterRail": 'Raylı &amp; Kentsel Ulaşım <span class="font-mono ms-1">[2]</span>',
+      "consult.filterAll": 'Tümü <span class="yazi-mono ms-1">[6]</span>',
+      "consult.filterInd": 'Sanayi &amp; TTO <span class="yazi-mono ms-1">[2]</span>',
+      "consult.filterRes": 'Ulusal &amp; AB Ar-Ge <span class="yazi-mono ms-1">[2]</span>',
+      "consult.filterRail": 'Raylı &amp; Kentsel Ulaşım <span class="yazi-mono ms-1">[2]</span>',
       "consult.ref1Status": "DOĞRULANMIŞ SANAYİ",
       "consult.ref1Sub": "ASANSÖR &amp; MAKİNE SANAYİ · SAMSUN",
       "consult.ref1Desc": "Samsun Üniversitesi iş birliğiyle yürütülen <strong>“Karbonsuz Gelecek İçin İlk Adım”</strong> TÜBİTAK 1831 projesi kapsamında üretim süreçlerinin modernizasyonu, proje ilerleyiş planlaması ve sürdürülebilir şirket büyümesi danışmanlığı.",
@@ -404,7 +404,7 @@
       "consult.ref6Desc": "Samsun Ulaşım Ana Planı, toplu taşıma hat optimizasyonu, Bafra ve İsmet İnönü Bulvarı kavşak düzenlemeleri ile kent ölçekli mühendislik projelerinin planlama-proje yönetimi.",
       "consult.ref6Tag1": "Ana Plan Yönetimi",
       "consult.ref6Tag2": "Kapasite Artışı",
-      "consult.ndaNote": '<i class="bi bi-shield-lock-fill text-gold me-2"></i><strong>GİZLİLİK VE REFERANS NOTU:</strong> Yukarıda yalnızca kamuya açık olarak doğrulanabilen kurumsal ve sanayi iş birlikleri paylaşılmıştır. Ticari gizlilik sözleşmesi (NDA) kapsamında yürütülen özel sektör üretim, kapasite ve mühendislik danışmanlığı dosyaları TTO ön görüşmelerinde gizlilik esaslarına uygun biçimde sunulmaktadır.',
+      "consult.ndaNote": '<i class="bi bi-shield-lock-fill altin-yazi me-2"></i><strong>GİZLİLİK VE REFERANS NOTU:</strong> Yukarıda yalnızca kamuya açık olarak doğrulanabilen kurumsal ve sanayi iş birlikleri paylaşılmıştır. Ticari gizlilik sözleşmesi (NDA) kapsamında yürütülen özel sektör üretim, kapasite ve mühendislik danışmanlığı dosyaları TTO ön görüşmelerinde gizlilik esaslarına uygun biçimde sunulmaktadır.',
       "consult.processTag": "DANIŞMANLIK SÜRECİ",
       "consult.processTitle": "Şirketler İçin 4 Adımda Akademik Danışmanlık Süreci",
       "consult.step1Title": "İhtiyaç Analizi &amp; TTO Başvurusu",
@@ -417,7 +417,7 @@
       "consult.step4Desc": "Elde edilen verimlilik, kapasite artışı ve finansal kazanımlar kurumsal yönetim raporu olarak teslim edilir.",
       "consult.portalLabel": "KURUMSAL PORTAL: SAMSUN ÜNİVERSİTESİ TTO",
       "consult.formTag": "KURUMSAL BAŞVURU",
-      "consult.formStatus": '<span class="pulse-dot"></span>YENİ ŞİRKET TALEPLERİNE AÇIK',
+      "consult.formStatus": '<span class="nabiz-nokta"></span>YENİ ŞİRKET TALEPLERİNE AÇIK',
       "consult.formTitle": "Kurumsal Danışmanlık Dosyası Oluştur",
       "consult.formDesc": "Şirketinizde proje ilerleyişini hızlandırmak veya kurumsal büyüme danışmanlığı başlatmak üzere özet talebinizi hazırlayın.",
       "consult.labelCompany": "ŞİRKET / KURUM ADI",
@@ -439,7 +439,7 @@
       "consult.fbGmail": "Gmail ile Gönder ↗",
       "consult.recipientLine": "Alıcı: <strong>alisamet.ayvaz@samsun.edu.tr</strong> · Samsun Üniversitesi TBMYO &amp; TTO",
       "about.tag": "AKADEMİK PROFİL",
-      "about.title": 'Saha, Planlama ve <span class="font-renaissance fst-italic fw-normal text-gold">Akademinin</span> Kesişimi',
+      "about.title": 'Saha, Planlama ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Akademinin</span> Kesişimi',
       "about.sub": "Raylı sistem saha işletmeciliğinden büyükşehir ulaşım planlamasına ve yapay sinir ağları tabanlı akademik araştırmalara uzanan disiplinlerarası mühendislik yaklaşımı.",
       "about.c1Meta1": "ÖZGEÇMİŞ",
       "about.c1Meta2": "DOĞUM: 1987, SAMSUN",
@@ -489,7 +489,7 @@
       "about.intl2Title": "Yeşil İnovasyon Teknoloji Mentörlüğü",
       "about.intl2Desc": "ÜSİMP / sanayi karbon azaltımı mentörlüğü ve Çekya (Brno) METAL 2026 uluslararası kongre bildirisi.",
       "timeline.tag": "KARİYER GEÇMİŞİ",
-      "timeline.title": 'Akademik ve Mesleki <span class="font-renaissance fst-italic fw-normal text-gold d-block d-md-inline">Deneyim (2006 – 2026)</span>',
+      "timeline.title": 'Akademik ve Mesleki <span class="yazi-ronesans fst-italic fw-normal altin-yazi d-block d-md-inline">Deneyim (2006 – 2026)</span>',
       "timeline.sub": "Lisans eğitiminden saha mühendisliğine, yerel yönetim ulaşım planlamasından üniversite yöneticiliğine uzanan kariyer kronolojisi.",
       "timeline.c1Period": "2006 – 2014 · KTÜ, TRABZON",
       "timeline.c1Main": "İNŞAAT MÜHENDİSLİĞİ",
@@ -532,7 +532,7 @@
       "timeline.c6Tag2": "TÜBİTAK 1831 Mentörü",
       "timeline.fullPage": "Tam Kariyer Kronolojisini İncele",
       "projects.tag": "AR-GE, PROJE VE GİRİŞİMLER",
-      "projects.title": 'Girişimler ve <span class="font-renaissance fst-italic fw-normal text-gold">Projeler</span>',
+      "projects.title": 'Girişimler ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Projeler</span>',
       "projects.sub": "Kent ölçekli ulaşım ana planları, hafif raylı sistem mühendisliği, TÜBİTAK 1831 yeşil dönüşüm ve Avrupa COST Ar-Ge girişimleri.",
       "projects.fullPage": "Tüm Projeleri İncele",
       "projects.detailBtn": "Proje Özeti",
@@ -540,17 +540,17 @@
       "projects.modalImpactLabel": "SAHA ETKİSİ VE KAZANIM",
       "projects.modalConsultBtn": "İş Birliği ve Danışmanlık",
       "pub.tag": "BİLİMSEL YAYINLAR",
-      "pub.title": 'Yayınlar, Bildiriler ve <span class="font-renaissance fst-italic fw-normal text-gold">Yüksek Lisans Tezi</span>',
+      "pub.title": 'Yayınlar, Bildiriler ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Yüksek Lisans Tezi</span>',
       "pub.sub": "Yayın kapağını seçerek özet, metodoloji ve APA atıf bilgilerini inceleyebilirsiniz.",
       "pub.fullArchive": "Tam Yayın Arşivini Görüntüle",
       "pub.scholarTag": "GOOGLE AKADEMİK GÖSTERGELERİ",
       "pub.citations": "Atıf",
       "pub.profileBtn": "Profil",
-      "pub.fAll": 'Tümü <span class="font-mono ms-1">[8]</span>',
-      "pub.fRail": 'Raylı Sistemler <span class="font-mono ms-1">[3]</span>',
-      "pub.fGeo": 'Trafik &amp; Geometri <span class="font-mono ms-1">[3]</span>',
-      "pub.fMat": 'Malzeme <span class="font-mono ms-1">[1]</span>',
-      "pub.fThesis": 'YSA Tezi <span class="font-mono ms-1">[1]</span>',
+      "pub.fAll": 'Tümü <span class="yazi-mono ms-1">[8]</span>',
+      "pub.fRail": 'Raylı Sistemler <span class="yazi-mono ms-1">[3]</span>',
+      "pub.fGeo": 'Trafik &amp; Geometri <span class="yazi-mono ms-1">[3]</span>',
+      "pub.fMat": 'Malzeme <span class="yazi-mono ms-1">[1]</span>',
+      "pub.fThesis": 'YSA Tezi <span class="yazi-mono ms-1">[1]</span>',
       "pub.viewBook": "3B Kitap",
       "pub.viewList": "Akademik Liste",
       "pub.openBook": "İncele ve Oku",
@@ -647,7 +647,7 @@
       "metric.m3": "URBAN MOBILITY MASTER PLANS",
       "metric.m4": "INTERNATIONAL R&D & MENTORSHIP",
       "consult.tag": "UNIVERSITY-INDUSTRY COLLABORATION",
-      "consult.title": 'Academic Consultancy &amp; <span class="font-renaissance fst-italic fw-normal text-gold">Industry Partnerships</span>',
+      "consult.title": 'Academic Consultancy &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Industry Partnerships</span>',
       "consult.sub": "Scientific R&D, project management, and corporate growth advisory delivered to industrial partners through Samsun University Technology Transfer Office (TTO).",
       "consult.badge1": '<i class="bi bi-patch-check-fill me-1"></i>CONSULTANCY DOMAINS &amp; REFERENCES',
       "consult.badge2": '<i class="bi bi-graph-up-arrow me-1"></i>SAMSUN UNIVERSITY TTO &amp; INDUSTRY',
@@ -688,10 +688,10 @@
       "consult.requestBtn": "Request Consultancy in This Domain",
       "consult.registryTag": "VERIFIED INSTITUTIONAL COLLABORATIONS",
       "consult.registryTitle": "References: Institutional Collaborations, Industrial Projects &amp; R&amp;D Networks",
-      "consult.filterAll": 'All <span class="font-mono ms-1">[6]</span>',
-      "consult.filterInd": 'Industry &amp; TTO <span class="font-mono ms-1">[2]</span>',
-      "consult.filterRes": 'National &amp; EU R&amp;D <span class="font-mono ms-1">[2]</span>',
-      "consult.filterRail": 'Rail &amp; Urban Transit <span class="font-mono ms-1">[2]</span>',
+      "consult.filterAll": 'All <span class="yazi-mono ms-1">[6]</span>',
+      "consult.filterInd": 'Industry &amp; TTO <span class="yazi-mono ms-1">[2]</span>',
+      "consult.filterRes": 'National &amp; EU R&amp;D <span class="yazi-mono ms-1">[2]</span>',
+      "consult.filterRail": 'Rail &amp; Urban Transit <span class="yazi-mono ms-1">[2]</span>',
       "consult.ref1Status": "VERIFIED INDUSTRY",
       "consult.ref1Sub": "ELEVATOR &amp; MACHINERY INDUSTRY · SAMSUN",
       "consult.ref1Desc": "Production process modernization, project progress planning, and sustainable growth advisory under the <strong>“First Step Toward a Carbon-Free Future”</strong> TÜBİTAK 1831 project with Samsun University.",
@@ -723,7 +723,7 @@
       "consult.ref6Desc": "Planning and engineering coordination for the Samsun Transportation Master Plan, public transit line optimization, and Bafra / Ismet Inonu Boulevard junction projects.",
       "consult.ref6Tag1": "Masterplan Management",
       "consult.ref6Tag2": "Capacity Expansion",
-      "consult.ndaNote": '<i class="bi bi-shield-lock-fill text-gold me-2"></i><strong>CONFIDENTIALITY &amp; REFERENCE NOTE:</strong> Only publicly verifiable institutional and industrial collaborations are listed above. Ongoing private-sector manufacturing, capacity, and engineering consultancy engagements covered by NDAs are shared confidentially during TTO consultations.',
+      "consult.ndaNote": '<i class="bi bi-shield-lock-fill altin-yazi me-2"></i><strong>CONFIDENTIALITY &amp; REFERENCE NOTE:</strong> Only publicly verifiable institutional and industrial collaborations are listed above. Ongoing private-sector manufacturing, capacity, and engineering consultancy engagements covered by NDAs are shared confidentially during TTO consultations.',
       "consult.processTag": "ENGAGEMENT PROTOCOL",
       "consult.processTitle": "4-Step Academic Consultancy Workflow for Companies",
       "consult.step1Title": "Needs Assessment &amp; TTO Registration",
@@ -736,7 +736,7 @@
       "consult.step4Desc": "Achieved efficiency gains, capacity expansion, and financial outcomes are delivered in a formal executive report.",
       "consult.portalLabel": "INSTITUTIONAL PORTAL: SAMSUN UNIVERSITY TTO",
       "consult.formTag": "CORPORATE INQUIRY",
-      "consult.formStatus": '<span class="pulse-dot"></span>OPEN TO NEW INDUSTRY INQUIRIES',
+      "consult.formStatus": '<span class="nabiz-nokta"></span>OPEN TO NEW INDUSTRY INQUIRIES',
       "consult.formTitle": "Prepare Corporate Consultancy Brief",
       "consult.formDesc": "Outline your company's project bottleneck or growth objective to initiate an official university-industry consultation.",
       "consult.labelCompany": "COMPANY / ORGANIZATION",
@@ -758,7 +758,7 @@
       "consult.fbGmail": "Send via Gmail ↗",
       "consult.recipientLine": "Recipient: <strong>alisamet.ayvaz@samsun.edu.tr</strong> · Samsun University TSVS &amp; TTO",
       "about.tag": "ACADEMIC PROFILE",
-      "about.title": 'Intersection of Field Practice, Planning &amp; <span class="font-renaissance fst-italic fw-normal text-gold">Academia</span>',
+      "about.title": 'Intersection of Field Practice, Planning &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Academia</span>',
       "about.sub": "Interdisciplinary engineering expertise bridging light-rail operations, metropolitan master planning, and ANN-driven academic research.",
       "about.c1Meta1": "BIOGRAPHY",
       "about.c1Meta2": "BORN: 1987, SAMSUN",
@@ -808,7 +808,7 @@
       "about.intl2Title": "Green Innovation Technology Mentor",
       "about.intl2Desc": "ÜSİMP / industrial decarbonization mentorship and METAL 2026 international congress paper (Brno, Czechia).",
       "timeline.tag": "CAREER CHRONOLOGY",
-      "timeline.title": 'Academic &amp; Professional <span class="font-renaissance fst-italic fw-normal text-gold d-block d-md-inline">Experience (2006 – 2026)</span>',
+      "timeline.title": 'Academic &amp; Professional <span class="yazi-ronesans fst-italic fw-normal altin-yazi d-block d-md-inline">Experience (2006 – 2026)</span>',
       "timeline.sub": "Chronological career record spanning Civil Engineering education, light-rail field engineering, metropolitan planning, and university leadership.",
       "timeline.c1Period": "2006 – 2014 · KTU, TRABZON",
       "timeline.c1Main": "CIVIL ENGINEERING",
@@ -851,7 +851,7 @@
       "timeline.c6Tag2": "TÜBİTAK 1831 Mentor",
       "timeline.fullPage": "Explore Full Career Chronology",
       "projects.tag": "R&D, PROJECTS & INITIATIVES",
-      "projects.title": 'Initiatives and <span class="font-renaissance fst-italic fw-normal text-gold">Projects</span>',
+      "projects.title": 'Initiatives and <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Projects</span>',
       "projects.sub": "Urban transportation master plans, light-rail maintenance engineering, TÜBİTAK 1831 green transition mentorship, and EU COST research initiatives.",
       "projects.fullPage": "Explore All Projects",
       "projects.detailBtn": "Project Summary",
@@ -859,17 +859,17 @@
       "projects.modalImpactLabel": "FIELD IMPACT & OUTCOME",
       "projects.modalConsultBtn": "Collaboration & Consultancy",
       "pub.tag": "SCIENTIFIC PUBLICATIONS",
-      "pub.title": 'Publications, Proceedings &amp; <span class="font-renaissance fst-italic fw-normal text-gold">M.Sc. Thesis</span>',
+      "pub.title": 'Publications, Proceedings &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">M.Sc. Thesis</span>',
       "pub.sub": "Select a publication cover or switch to Academic List view to inspect abstracts, methodology, and APA citations.",
       "pub.fullArchive": "Open Full Publication Archive",
       "pub.scholarTag": "GOOGLE SCHOLAR METRICS",
       "pub.citations": "Citations",
       "pub.profileBtn": "Profile",
-      "pub.fAll": 'All <span class="font-mono ms-1">[8]</span>',
-      "pub.fRail": 'Rail Systems <span class="font-mono ms-1">[3]</span>',
-      "pub.fGeo": 'Traffic &amp; Geometry <span class="font-mono ms-1">[3]</span>',
-      "pub.fMat": 'Materials <span class="font-mono ms-1">[1]</span>',
-      "pub.fThesis": 'ANN Thesis <span class="font-mono ms-1">[1]</span>',
+      "pub.fAll": 'All <span class="yazi-mono ms-1">[8]</span>',
+      "pub.fRail": 'Rail Systems <span class="yazi-mono ms-1">[3]</span>',
+      "pub.fGeo": 'Traffic &amp; Geometry <span class="yazi-mono ms-1">[3]</span>',
+      "pub.fMat": 'Materials <span class="yazi-mono ms-1">[1]</span>',
+      "pub.fThesis": 'ANN Thesis <span class="yazi-mono ms-1">[1]</span>',
       "pub.viewBook": "3D Book",
       "pub.viewList": "Academic List",
       "pub.openBook": "Read Publication",
@@ -1332,7 +1332,7 @@
     const backToTopBtn = document.getElementById("backToTopBtn");
     const bttCircle = document.getElementById("bttProgressCircle");
     const navCollapse = document.getElementById("codexNavMenu");
-    const navLinks = Array.from(document.querySelectorAll(".codex-navbar .nav-link[href^='#']"));
+    const navLinks = Array.from(document.querySelectorAll(".ust-menu .nav-link[href^='#']"));
 
     const circumference = 2 * Math.PI * 20;
     let scrollTicking = false;
@@ -1349,8 +1349,8 @@
       if (navbar) {
         const heroEl = document.getElementById("hero");
         const heroLimit = heroEl ? Math.max(240, heroEl.offsetHeight - 86) : 520;
-        navbar.classList.toggle("is-over-hero", scrollY < heroLimit);
-        navbar.classList.toggle("is-scrolled", scrollY >= heroLimit);
+        navbar.classList.toggle("hero-ustunde", scrollY < heroLimit);
+        navbar.classList.toggle("kaydirildi", scrollY >= heroLimit);
       }
       if (backToTopBtn) {
         backToTopBtn.classList.toggle("is-visible", scrollY > 460);
@@ -1372,7 +1372,7 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
-    const allNavLinks = Array.from(document.querySelectorAll(".codex-navbar .nav-link"));
+    const allNavLinks = Array.from(document.querySelectorAll(".ust-menu .nav-link"));
     allNavLinks.forEach((link) => {
       link.addEventListener("click", () => {
         if (navCollapse && navCollapse.classList.contains("show") && window.bootstrap) {
@@ -1680,7 +1680,7 @@
       if (!readerPubList) return;
       readerPubList.innerHTML = PUBLICATIONS.map((pub, idx) => `
         <button type="button" class="reader-pub-item ${idx === activeIndex ? "active" : ""}" data-index="${idx}">
-          <span class="text-gold fw-bold">N°${pub.num}</span>
+          <span class="altin-yazi fw-bold">N°${pub.num}</span>
           <span class="text-truncate">${pub.title}</span>
         </button>
       `).join("");
@@ -1707,18 +1707,18 @@
             <div>
               <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
                 <span class="pub-list-num">N°${pub.num}</span>
-                <span class="folio-badge font-mono">${pub.badge} · ${pub.year}</span>
+                <span class="folio-badge yazi-mono">${pub.badge} · ${pub.year}</span>
               </div>
-              <div class="font-mono x-small text-cyan mb-1">${cat}</div>
-              <h4 class="font-syne h5 mb-2">${pub.title}</h4>
-              <div class="font-mono x-small text-codex-muted mb-2">${pub.authors}</div>
-              <p class="small text-codex-muted mb-0">${tldr}</p>
+              <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-1">${cat}</div>
+              <h4 class="yazi-syne h5 mb-2">${pub.title}</h4>
+              <div class="yazi-mono cok-kucuk-yazi soluk-yazi mb-2">${pub.authors}</div>
+              <p class="small soluk-yazi mb-0">${tldr}</p>
             </div>
             <div class="pub-list-actions">
-              <button type="button" class="btn btn-codex-primary btn-sm pub-list-read-btn" data-index="${idx}">
+              <button type="button" class="btn birincil-buton btn-sm pub-list-read-btn" data-index="${idx}">
                 <i class="bi bi-book-half me-1"></i> ${readLabel}
               </button>
-              <button type="button" class="btn btn-codex-micro font-mono pub-list-apa-btn" data-index="${idx}">
+              <button type="button" class="btn kucuk-buton yazi-mono pub-list-apa-btn" data-index="${idx}">
                 <i class="bi bi-clipboard-check me-1"></i> ${copyLabel}
               </button>
             </div>
@@ -2150,7 +2150,7 @@
       if (dossierDesc) dossierDesc.textContent = data.desc;
       if (dossierDeliverables) {
         dossierDeliverables.innerHTML = data.deliverables
-          .map((item) => `<li><i class="bi bi-check2-circle text-emerald me-2"></i>${item}</li>`)
+          .map((item) => `<li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>${item}</li>`)
           .join("");
       }
       if (dossierTargets) {
@@ -2637,7 +2637,7 @@
       if (modalDesc) modalDesc.textContent = proj.desc;
       if (modalHighlights) {
         modalHighlights.innerHTML = proj.highlights
-          .map((item) => `<li><i class="bi bi-check2-circle text-emerald me-2"></i>${item}</li>`)
+          .map((item) => `<li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>${item}</li>`)
           .join("");
       }
       if (modalImpact) modalImpact.textContent = proj.impact;
