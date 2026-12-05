@@ -321,7 +321,7 @@
       "hero.metaInstLabel": "Kurum:",
       "hero.metaInstVal": "Samsun Üniversitesi · TTO",
       "hero.monographTag": "AKADEMİK PROFİL · İNŞAAT &amp; ULAŞTIRMA MÜHENDİSLİĞİ",
-      "hero.bioShort": 'Hafif raylı sistem mühendisliği, büyükşehir ulaşım ana planları ve yapay sinir ağları araştırmaları. <a href="#consultancy" class="hero-bio-link">Samsun Üniversitesi TTO</a> bünyesinde kurumsal Ar-Ge danışmanlığı.',
+      "hero.bioShort": 'Hafif raylı sistem mühendisliği, büyükşehir ulaşım ana planları ve yapay sinir ağları araştırmaları. <a href="#consultancy" class="hero-biyografi-link">Samsun Üniversitesi TTO</a> bünyesinde kurumsal Ar-Ge danışmanlığı.',
       "hero.exploreCta": "Çalışmaları Keşfet",
       "metric.m1": "YIL AKADEMİK VE SEKTÖREL DENEYİM",
       "metric.m2": "BİLİMSEL YAYIN, BİLDİRİ VE TEZ",
@@ -640,7 +640,7 @@
       "hero.metaInstLabel": "Affiliation:",
       "hero.metaInstVal": "Samsun University · TTO",
       "hero.monographTag": "ACADEMIC PROFILE · CIVIL &amp; TRANSPORTATION ENGINEERING",
-      "hero.bioShort": 'Light-rail engineering, urban transportation master plans, and neural network traffic modeling. Corporate R&amp;D advisory via <a href="#consultancy" class="hero-bio-link">Samsun University TTO</a>.',
+      "hero.bioShort": 'Light-rail engineering, urban transportation master plans, and neural network traffic modeling. Corporate R&amp;D advisory via <a href="#consultancy" class="hero-biyografi-link">Samsun University TTO</a>.',
       "hero.exploreCta": "Explore the work",
       "metric.m1": "YEARS FIELD & ACADEMIC EXPERIENCE",
       "metric.m2": "PUBLICATIONS, PROCEEDINGS & THESIS",
@@ -940,7 +940,7 @@
     const skipBtn = document.getElementById("preloaderSkipBtn");
 
     if (!preloader) {
-      document.body.classList.add("hero-ready");
+      document.body.classList.add("hero-hazir");
       onComplete?.();
       return;
     }
@@ -962,7 +962,7 @@
       const delay = immediate ? 0 : 280;
       setTimeout(() => {
         preloader.classList.add("is-done");
-        document.body.classList.add("hero-ready");
+        document.body.classList.add("hero-hazir");
         onComplete?.();
       }, delay);
     }
@@ -1224,7 +1224,7 @@
     }
 
     if (finePointer && !reducedMotion) {
-      document.querySelectorAll(".magnetic-btn").forEach((btn) => {
+      document.querySelectorAll(".miknatis-buton").forEach((btn) => {
         btn.addEventListener("mousemove", (e) => {
           const rect = btn.getBoundingClientRect();
           const dx = (e.clientX - (rect.left + rect.width / 2)) / (rect.width / 2);
@@ -2899,7 +2899,7 @@
       hasPlayed = true;
 
       if (prefersReducedMotion) {
-        svg.classList.add("is-drawn");
+        svg.classList.add("cizildi");
         return;
       }
 
@@ -2914,7 +2914,7 @@
             ];
             const totalDuration = 2350;
             const startTime = performance.now();
-            svg.classList.add("is-writing");
+            svg.classList.add("yaziliyor");
 
             function frame(now) {
               const elapsed = now - startTime;
@@ -2963,8 +2963,8 @@
                   p.style.strokeDashoffset = "0";
                   if (glowPaths[idx]) glowPaths[idx].style.strokeDashoffset = "0";
                 });
-                svg.classList.remove("is-writing");
-                svg.classList.add("is-drawn");
+                svg.classList.remove("yaziliyor");
+                svg.classList.add("cizildi");
               }
             }
 
