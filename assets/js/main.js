@@ -953,7 +953,7 @@
       if (percentEl) percentEl.textContent = "100";
       if (fillEl) fillEl.style.width = "100%";
       if (statusEl) statusEl.textContent = I18N[currentLang]["preloader.ready"];
-      preloader.classList.add("is-filled");
+      preloader.classList.add("dolduruldu");
       try {
         sessionStorage.setItem("codex-preloaded", "1");
       } catch {
@@ -961,7 +961,7 @@
       }
       const delay = immediate ? 0 : 280;
       setTimeout(() => {
-        preloader.classList.add("is-done");
+        preloader.classList.add("tamamlandi");
         document.body.classList.add("hero-hazir");
         onComplete?.();
       }, delay);

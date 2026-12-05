@@ -32,6 +32,52 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <div id="preloader" class="on-yukleyici" role="status" aria-live="polite">
+    <div class="on-yukleyici-halkalar" aria-hidden="true"></div>
+    <div class="on-yukleyici-kose sol-ust" aria-hidden="true">+</div>
+    <div class="on-yukleyici-kose sag-ust" aria-hidden="true">+</div>
+    <div class="on-yukleyici-kose sol-alt" aria-hidden="true">+</div>
+    <div class="on-yukleyici-kose sag-alt" aria-hidden="true">+</div>
+
+    <div class="on-yukleyici-icerik text-center px-3">
+      <div class="on-yukleyici-arma-satir mb-3">
+        <svg class="on-yukleyici-amblem" viewBox="0 0 180 180" width="82" height="82" fill="none" aria-hidden="true">
+          <circle class="cizim-daire" cx="90" cy="90" r="78" stroke="var(--accent-gold)" stroke-width="1.6" />
+          <circle cx="90" cy="90" r="62" stroke="var(--accent-cyan)" stroke-width="1" stroke-dasharray="4 4" opacity="0.65" />
+          <path d="M90 14V26M90 154V166M14 90H26M154 90H166" stroke="var(--accent-gold)" stroke-width="1.5" stroke-linecap="round" />
+          <path class="cizim-iz" d="M56 128 L90 42 L124 128" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="cizim-iz" d="M68 102 H112" stroke="var(--accent-gold)" stroke-width="2" stroke-linecap="round" />
+          <path d="M90 66 L99 82 L90 98 L81 82 Z" fill="var(--accent-gold)" fill-opacity="0.92" />
+        </svg>
+        <div class="on-yukleyici-ust-etiket yazi-mono mt-2" data-i18n="preloader.tag">SAMSUN ÜNİVERSİTESİ · AKADEMİK PORTFOLYO</div>
+      </div>
+
+      <div class="on-yukleyici-baslik-sahne" id="preloaderTitleStage">
+        <span class="on-yukleyici-dis-yazi yazi-syne" aria-hidden="true">ALİ SAMET AYVAZ</span>
+        <span class="on-yukleyici-dolu-yazi yazi-syne" id="preloaderTextFill">ALİ SAMET AYVAZ</span>
+        <span class="on-yukleyici-tarama-cizgi" id="preloaderScanline" aria-hidden="true"></span>
+      </div>
+
+      <p class="on-yukleyici-alt-baslik yazi-ronesans fst-italic mt-3 mb-4" data-i18n="preloader.sub">
+        Öğretim Görevlisi · İnşaat &amp; Ulaştırma Mühendisi · Teknik Bilimler MYO &amp; TTO
+      </p>
+
+      <div class="on-yukleyici-bilgi mx-auto">
+        <div class="on-yukleyici-bilgi-satir yazi-mono">
+          <span>SAMSUN ÜNİVERSİTESİ · TBMYO</span>
+          <span><span id="preloader-status" data-i18n="preloader.status">YÜKLENİYOR</span> · <strong id="preloader-percent">000</strong>%</span>
+        </div>
+        <div class="on-yukleyici-cubuk mt-2">
+          <div id="preloader-fill" class="on-yukleyici-dolgu"></div>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="preloaderSkipBtn" class="on-yukleyici-atla-buton yazi-mono" data-i18n="preloader.skip">
+      Atla →
+    </button>
+  </div>
+
   <nav class="navbar navbar-expand-xl ust-menu hero-ustunde fixed-top" id="mainNav">
     <div class="container-fluid px-3 px-lg-4">
       <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
