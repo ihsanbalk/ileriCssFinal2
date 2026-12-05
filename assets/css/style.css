@@ -1,0 +1,221 @@
+:root {
+  --lux-60-bg: #f3ead6;
+  --lux-30-surface: #1f1711;
+  --lux-30-ink: #1f1711;
+  --lux-10-gold: #9c711c;
+  --lux-10-gold-soft: rgba(156, 113, 28, 0.14);
+  --bg-primary: #f3ead6;
+  --bg-secondary: #eadfc8;
+  --bg-surface: rgba(250, 244, 232, 0.94);
+  --bg-surface-solid: #faf4e8;
+  --bg-inset: rgba(226, 213, 187, 0.62);
+  --bg-navbar: rgba(243, 234, 214, 0.92);
+  --text-primary: #1f1711;
+  --text-secondary: #48382a;
+  --text-muted: #766351;
+  --brown-deep: #1f1711;
+  --brown-mid: #322419;
+  --brown-warm: #4c3827;
+  --accent-gold: #9c711c;
+  --accent-cyan: #6e553b;
+  --accent-emerald: #526449;
+  --accent-sanguine: #8c5230;
+  --border-hairline: rgba(156, 113, 28, 0.26);
+  --border-subtle: rgba(31, 23, 17, 0.14);
+  --border-stack: rgba(31, 23, 17, 0.22);
+  --grid-line: rgba(156, 113, 28, 0.07);
+  --spotlight-color: rgba(156, 113, 28, 0.09);
+  --shadow-elevated: 0 22px 54px rgba(38, 25, 14, 0.14);
+  --book-cover-bg: #261b12;
+  --book-cover-text: #f3ead6;
+  --book-cover-muted: rgba(243, 234, 214, 0.68);
+  --book-cover-border: rgba(214, 177, 89, 0.35);
+  --book-pages-bg: #ede1c9;
+  --book-reader-bg: #efe5d2;
+  --book-reader-sheet: #faf4e8;
+  --font-display: "Syne", sans-serif;
+  --font-renaissance: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --radius-card: 18px;
+  --ease-awwwards: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-codex-theme="parchment"] {
+  --lux-60-bg: #f3ead6;
+  --lux-30-surface: #1f1711;
+  --lux-30-ink: #1f1711;
+  --lux-10-gold: #9c711c;
+  --lux-10-gold-soft: rgba(156, 113, 28, 0.14);
+  --bg-primary: #f3ead6;
+  --bg-secondary: #eadfc8;
+  --bg-surface: rgba(250, 244, 232, 0.94);
+  --bg-surface-solid: #faf4e8;
+  --bg-inset: rgba(226, 213, 187, 0.62);
+  --bg-navbar: rgba(243, 234, 214, 0.92);
+  --text-primary: #1f1711;
+  --text-secondary: #48382a;
+  --text-muted: #766351;
+  --brown-deep: #1f1711;
+  --brown-mid: #322419;
+  --brown-warm: #4c3827;
+  --accent-gold: #9c711c;
+  --accent-cyan: #6e553b;
+  --accent-emerald: #526449;
+  --accent-sanguine: #8c5230;
+  --border-hairline: rgba(156, 113, 28, 0.26);
+  --border-subtle: rgba(31, 23, 17, 0.14);
+  --border-stack: rgba(31, 23, 17, 0.22);
+  --grid-line: rgba(156, 113, 28, 0.07);
+  --spotlight-color: rgba(156, 113, 28, 0.09);
+  --shadow-elevated: 0 22px 54px rgba(38, 25, 14, 0.14);
+  --book-cover-bg: #261b12;
+  --book-cover-text: #f3ead6;
+  --book-cover-muted: rgba(243, 234, 214, 0.68);
+  --book-cover-border: rgba(214, 177, 89, 0.35);
+  --book-pages-bg: #ede1c9;
+  --book-reader-bg: #efe5d2;
+  --book-reader-sheet: #faf4e8;
+  --font-display: "Syne", sans-serif;
+  --font-renaissance: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --radius-card: 18px;
+  --ease-awwwards: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-codex-theme="obsidian"] {
+  --lux-60-bg: #14110f;
+  --lux-30-surface: #211c18;
+  --lux-30-ink: #f3ead6;
+  --lux-10-gold: #d6b159;
+  --lux-10-gold-soft: rgba(214, 177, 89, 0.14);
+  --bg-primary: #14110f;
+  --bg-secondary: #1c1814;
+  --bg-surface: rgba(33, 28, 24, 0.90);
+  --bg-surface-solid: #211c18;
+  --bg-inset: rgba(18, 15, 12, 0.78);
+  --bg-navbar: rgba(20, 17, 15, 0.90);
+  --text-primary: #f3ead6;
+  --text-secondary: #d4cab8;
+  --text-muted: #9e9383;
+  --accent-gold: #d6b159;
+  --accent-cyan: #cfc3ae;
+  --accent-emerald: #96a888;
+  --accent-sanguine: #b97d56;
+  --border-hairline: rgba(214, 177, 89, 0.24);
+  --border-subtle: rgba(243, 234, 214, 0.12);
+  --border-stack: rgba(214, 177, 89, 0.28);
+  --grid-line: rgba(214, 177, 89, 0.05);
+  --spotlight-color: rgba(214, 177, 89, 0.11);
+  --shadow-elevated: 0 24px 60px rgba(0, 0, 0, 0.52);
+  --book-cover-bg: #241c15;
+  --book-cover-text: #f3ead6;
+  --book-cover-muted: rgba(243, 234, 214, 0.68);
+  --book-cover-border: rgba(214, 177, 89, 0.36);
+  --book-pages-bg: #cfc3ae;
+  --book-reader-bg: #151210;
+  --book-reader-sheet: #211c18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::before {
+  box-sizing: border-box;
+}
+
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  overflow-x: clip;
+  transition: background-color 0.45s var(--ease-awwwards), color 0.45s var(--ease-awwwards);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.font-syne {
+  font-family: var(--font-display);
+}
+
+.font-renaissance {
+  font-family: var(--font-renaissance);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.text-gold {
+  color: var(--accent-gold) !important;
+}
+
+.text-cyan {
+  color: var(--accent-cyan) !important;
+}
+
+.text-emerald {
+  color: var(--accent-emerald) !important;
+}
+
+.text-codex-muted {
+  color: var(--text-muted) !important;
+}
+
+.text-white-adapt {
+  color: var(--text-primary) !important;
+}
+
+.bg-codex-inset {
+  background-color: var(--bg-inset);
+}
+
+.border-hairline {
+  border: 1px solid var(--border-hairline);
+}
+
+.border-hairline-top {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.border-hairline-bottom {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.x-small {
+  font-size: 0.72rem;
+}
+
+.small-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent-gold), var(--accent-cyan));
+  border-radius: 99px;
+}
