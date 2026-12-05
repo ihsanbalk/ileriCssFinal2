@@ -24,47 +24,6 @@
   <!-- Brand Architectural Monogram Crest Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' fill='none'%3E%3Crect width='40' height='40' rx='10' fill='%231f1711'/%3E%3Ccircle cx='20' cy='20' r='16.5' stroke='%23d6b159' stroke-width='1.35'/%3E%3Cpath d='M20 4.5V7M20 33V35.5M4.5 20H7M33 20H35.5' stroke='%23d6b159' stroke-width='1.1' stroke-linecap='round'/%3E%3Cpath d='M12.5 29 L20 9.5 L27.5 29' stroke='%23f3ead6' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15 23.2H25' stroke='%23d6b159' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M20 14.5 L22.2 18.2 L20 21.8 L17.8 18.2 Z' fill='%23d6b159'/%3E%3C/svg%3E">
 
-  <!-- Zero-FOUC Theme Initialization -->
-  <script>
-    (function () {
-      try {
-        var savedTheme = localStorage.getItem("codex-theme-v3");
-        if (savedTheme === "obsidian" || savedTheme === "parchment") {
-          document.documentElement.setAttribute("data-codex-theme", savedTheme);
-          var metaTheme = document.querySelector('meta[name="theme-color"]');
-          if (metaTheme) metaTheme.setAttribute("content", savedTheme === "obsidian" ? "#0a0d12" : "#f3ead6");
-        }
-      } catch (e) {}
-    })();
-  </script>
-
-  <!-- Structured Academic Person Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Öğr. Gör. Ali Samet Ayvaz",
-    "jobTitle": "Öğretim Görevlisi, TBMYO Müdür Yardımcısı, Makine ve Metal Teknolojileri Bölüm Başkanı",
-    "affiliation": {
-      "@type": "CollegeOrUniversity",
-      "name": "Samsun Üniversitesi"
-    },
-    "email": "mailto:alisamet.ayvaz@samsun.edu.tr",
-    "telephone": "+90-362-313-0055",
-    "knowsAbout": [
-      "Transportation Engineering",
-      "Light Rail Systems",
-      "Artificial Neural Networks",
-      "Urban Mobility Master Planning",
-      "University-Industry Consultancy"
-    ],
-    "sameAs": [
-      "https://avesis.samsun.edu.tr/alisamet.ayvaz",
-      "https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr"
-    ]
-  }
-  </script>
-
   <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <!-- Google Fonts: Da Vinci Renaissance (Cormorant Garamond), Awwwards Display (Syne), UI Body (Plus Jakarta Sans), Engineer Telemetry (JetBrains Mono) -->
