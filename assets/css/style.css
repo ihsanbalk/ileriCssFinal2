@@ -1171,3 +1171,358 @@ body {
     transform: translateY(0);
   }
 }
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes drawStroke {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+#preloader {
+  z-index: 10000;
+}
+
+.on-yukleyici {
+  --fill-pct: 0%;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background-color: #f3ead6;
+  background-image:
+    radial-gradient(circle at 50% 48%, rgba(156, 113, 28, 0.14), transparent 56%),
+    radial-gradient(circle at 78% 30%, rgba(110, 85, 59, 0.08), transparent 46%),
+    linear-gradient(to right, rgba(156, 113, 28, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(156, 113, 28, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+  color: #1f1711;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path 0.72s cubic-bezier(0.76, 0, 0.24, 1),
+    opacity 0.5s 0.2s ease,
+    visibility 0.72s;
+}
+
+.on-yukleyici.tamamlandi {
+  clip-path: inset(0 0 100% 0);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici {
+  background-color: #14110f;
+  background-image:
+    radial-gradient(circle at 50% 48%, rgba(214, 177, 89, 0.14), transparent 56%),
+    radial-gradient(circle at 78% 30%, rgba(243, 234, 214, 0.05), transparent 46%),
+    linear-gradient(to right, rgba(214, 177, 89, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 177, 89, 0.06) 1px, transparent 1px);
+  color: #f3ead6;
+}
+
+#preloaderSkipBtn {
+  z-index: 4;
+}
+
+.on-yukleyici-atla-buton {
+  position: absolute;
+  bottom: 24px;
+  right: 28px;
+  z-index: 4;
+  background: rgba(250, 244, 232, 0.94);
+  color: #48382a;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 99px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.on-yukleyici-atla-buton:hover {
+  border-color: #9c711c;
+  color: #9c711c;
+  transform: translateY(-1px);
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-atla-buton {
+  background: rgba(33, 28, 24, 0.90);
+  color: #d4cab8;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-atla-buton:hover {
+  border-color: #d6b159;
+  color: #d6b159;
+}
+
+.on-yukleyici-halkalar {
+  position: absolute;
+  width: min(72vw, 620px);
+  height: min(72vw, 620px);
+  border-radius: 50%;
+  border: 1px dashed rgba(140, 100, 25, 0.24);
+  pointer-events: none;
+  animation: slowSpin 42s linear infinite;
+}
+
+.on-yukleyici-halkalar::before {
+  content: "";
+  position: absolute;
+  inset: 14%;
+  border-radius: 50%;
+  border: 1px solid rgba(156, 113, 28, 0.22);
+}
+
+.on-yukleyici-kose {
+  position: absolute;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1.05rem;
+  color: #9c711c;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-kose {
+  color: #d6b159;
+}
+
+.on-yukleyici-kose.sol-ust {
+  top: 20px;
+  left: 24px;
+}
+
+.on-yukleyici-kose.sag-ust {
+  top: 20px;
+  right: 24px;
+}
+
+.on-yukleyici-kose.sol-alt {
+  bottom: 20px;
+  left: 24px;
+}
+
+.on-yukleyici-kose.sag-alt {
+  bottom: 20px;
+  right: 24px;
+}
+
+.on-yukleyici-icerik {
+  position: relative;
+  z-index: 2;
+  max-width: 96vw;
+}
+
+.on-yukleyici-arma-satir {
+  display: block;
+}
+
+.on-yukleyici-amblem {
+  display: inline-block;
+}
+
+.on-yukleyici-ust-etiket {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-ust-etiket {
+  color: #d6b159;
+}
+
+.on-yukleyici-amblem .cizim-daire {
+  stroke-dasharray: 492;
+  stroke-dashoffset: 492;
+  animation: drawStroke 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.on-yukleyici-amblem .cizim-iz {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 220;
+  animation: drawStroke 0.85s 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+#preloaderTitleStage {
+  display: inline-block;
+}
+
+.on-yukleyici-baslik-sahne {
+  position: relative;
+  display: inline-block;
+  padding: 0.25rem 0.4rem;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.on-yukleyici.dolduruldu .on-yukleyici-baslik-sahne {
+  transform: scale(1.028);
+}
+
+.on-yukleyici-dis-yazi {
+  display: block;
+  font-size: clamp(1.7rem, 6.2vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  user-select: none;
+  color: rgba(140, 100, 25, 0.08);
+  -webkit-text-stroke: 1.5px rgba(140, 100, 25, 0.44);
+}
+
+#preloaderTextFill {
+  color: transparent;
+}
+
+.on-yukleyici-dolu-yazi {
+  display: block;
+  font-size: clamp(1.7rem, 6.2vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  user-select: none;
+  position: absolute;
+  inset: 0.25rem 0.4rem;
+  background: linear-gradient(120deg, #1f1711 10%, #9c711c 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  clip-path: inset(0 calc(100% - var(--fill-pct, 0%)) 0 0);
+  filter: drop-shadow(0 8px 22px rgba(156, 113, 28, 0.18));
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-dolu-yazi {
+  background: linear-gradient(120deg, #f3ead6 10%, #d6b159 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 8px 22px rgba(214, 177, 89, 0.22));
+}
+
+#preloaderScanline {
+  pointer-events: none;
+}
+
+.on-yukleyici-tarama-cizgi {
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  left: var(--fill-pct, 0%);
+  width: 2px;
+  background: linear-gradient(180deg, transparent, #9c711c 30%, #6e553b 70%, transparent);
+  box-shadow: 0 0 14px rgba(156, 113, 28, 0.45);
+  transform: translateX(-50%);
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.on-yukleyici-tarama-cizgi::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 4px;
+  width: 7px;
+  height: 7px;
+  background: #9c711c;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.on-yukleyici-tarama-cizgi::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 7px;
+  height: 7px;
+  background: #6e553b;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.on-yukleyici.dolduruldu .on-yukleyici-tarama-cizgi {
+  opacity: 0;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-tarama-cizgi {
+  background: linear-gradient(180deg, transparent, #d6b159 30%, #cfc3ae 70%, transparent);
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-tarama-cizgi::before {
+  background: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-tarama-cizgi::after {
+  background: #cfc3ae;
+}
+
+.on-yukleyici-alt-baslik {
+  font-size: clamp(1rem, 1.8vw, 1.35rem);
+  color: #48382a;
+  margin-bottom: 0;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-alt-baslik {
+  color: #d4cab8;
+}
+
+.on-yukleyici-bilgi {
+  width: min(440px, 88vw);
+}
+
+.on-yukleyici-bilgi-satir {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #766351;
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-bilgi-satir {
+  color: #9e9383;
+}
+
+#preloader-status {
+  display: inline;
+}
+
+#preloader-percent {
+  font-variant-numeric: tabular-nums;
+}
+
+.on-yukleyici-cubuk {
+  width: 100%;
+  height: 4px;
+  background: rgba(140, 100, 25, 0.18);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+#preloader-fill {
+  height: 100%;
+}
+
+.on-yukleyici-dolgu {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(120deg, #9c711c 15%, #6e553b 85%);
+}
+
+[data-codex-theme="obsidian"] .on-yukleyici-dolgu {
+  background: linear-gradient(120deg, #d6b159 15%, #cfc3ae 85%);
+}
