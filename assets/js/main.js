@@ -1204,7 +1204,7 @@
         document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
-      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .coverflow-slide, .pub-list-card, .referans-kart";
+      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .vitrin-slayt, .pub-list-card, .referans-kart";
       const textInputSelector = "input, textarea, select";
 
       document.addEventListener("mouseover", (e) => {
@@ -2574,7 +2574,7 @@
 
   function initProjectsCoverflow() {
     const track = document.getElementById("coverflowTrack");
-    const slides = track ? Array.from(track.querySelectorAll(".coverflow-slide")) : [];
+    const slides = track ? Array.from(track.querySelectorAll(".vitrin-slayt")) : [];
     const detailBar = document.getElementById("cfDetailBar");
     const detailMeta = document.getElementById("cfDetailMeta");
     const detailTitle = document.getElementById("cfDetailTitle");
@@ -2582,7 +2582,7 @@
     const detailDesc = document.getElementById("cfDetailDesc");
     const detailTags = document.getElementById("cfDetailTags");
     const openDetailBtn = document.getElementById("cfOpenDetailBtn");
-    const dots = Array.from(document.querySelectorAll("#cfDots .cf-dot"));
+    const dots = Array.from(document.querySelectorAll("#cfDots .vitrin-nokta"));
     const counter = document.getElementById("cfCounter");
     const prevBtn = document.getElementById("cfPrevBtn");
     const nextBtn = document.getElementById("cfNextBtn");
@@ -2651,8 +2651,8 @@
       slides.forEach((slide, i) => {
         const proj = getProjLocalized(i);
         if (!proj) return;
-        const tagEl = slide.querySelector(".cf-slide-tag");
-        const capEl = slide.querySelector(".cf-slide-caption");
+        const tagEl = slide.querySelector(".vitrin-slayt-etiket");
+        const capEl = slide.querySelector(".vitrin-slayt-baslik");
         if (tagEl) tagEl.textContent = `${proj.category} · ${proj.period}`;
         if (capEl) capEl.textContent = proj.shortTitle;
       });
@@ -2691,10 +2691,10 @@
       };
 
       if (animateDetail && detailBar) {
-        detailBar.classList.add("is-switching");
+        detailBar.classList.add("degisiyor");
         setTimeout(() => {
           applyDetails();
-          detailBar.classList.remove("is-switching");
+          detailBar.classList.remove("degisiyor");
         }, 160);
       } else {
         applyDetails();
