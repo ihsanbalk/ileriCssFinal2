@@ -1655,6 +1655,23 @@
     </div>
   </div>
 
+  <button type="button" id="backToTopBtn" class="yukari-cik-buton" aria-label="Yukarı Çık" title="Yukarı Çık">
+    <svg class="yukari-ilerleme-halka" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="yukari-ilerleme-iz" cx="24" cy="24" r="20" />
+      <circle class="yukari-ilerleme-daire" id="bttProgressCircle" cx="24" cy="24" r="20" />
+    </svg>
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="codexToast" class="toast bildirim-kutusu align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body yazi-mono small" id="codexToastMsg">Panoya kopyalandı!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Kapat"></button>
+      </div>
+    </div>
+  </div>
+
   <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
   <script src="assets/js/schema.js"></script>
   <script src="assets/js/main.js"></script>
