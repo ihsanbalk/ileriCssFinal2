@@ -1876,3 +1876,303 @@ body {
   font-size: 0.88rem;
   color: #fcf7eb;
 }
+
+.isik-kart {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s;
+}
+
+.isik-kart::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(156, 113, 28, 0.09), transparent 45%);
+  opacity: 0;
+  transition: opacity 0.35s;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.isik-kart:hover::before {
+  opacity: 1;
+}
+
+[data-codex-theme="obsidian"] .isik-kart::before {
+  background: radial-gradient(520px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(214, 177, 89, 0.11), transparent 45%);
+}
+
+.isik-kart > * {
+  position: relative;
+  z-index: 1;
+}
+
+.bolum-rozet {
+  background: rgba(140, 100, 25, 0.14);
+  border: 1px solid #9c711c;
+  color: #9c711c;
+  font-size: 0.72rem;
+  padding: 0.28rem 0.7rem;
+  border-radius: 99px;
+  letter-spacing: 0.08em;
+}
+
+[data-codex-theme="obsidian"] .bolum-rozet {
+  border-color: #d6b159;
+  color: #d6b159;
+}
+
+.bento-metin {
+  color: #48382a;
+  font-size: 0.94rem;
+}
+
+[data-codex-theme="obsidian"] .bento-metin {
+  color: #d4cab8;
+}
+
+.teknik-etiket {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  background: rgba(226, 213, 187, 0.62);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  color: #1f1711;
+  padding: 0.32rem 0.7rem;
+  border-radius: 99px;
+}
+
+[data-codex-theme="obsidian"] .teknik-etiket {
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #f3ead6;
+}
+
+#consultancyDomainsAnchor {
+  position: relative;
+}
+
+.danismanlik-dosya-kapsayici {
+  position: relative;
+}
+
+#consiliumTabs {
+  display: grid;
+}
+
+.danismanlik-sekme-cubugu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+  .danismanlik-sekme-cubugu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .danismanlik-sekme-cubugu {
+    grid-template-columns: 1fr;
+  }
+}
+
+.danismanlik-sekme-buton {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: left;
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  color: #48382a;
+  font-weight: 600;
+  font-size: 0.84rem;
+  line-height: 1.25;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.danismanlik-sekme-buton:hover {
+  border-color: #9c711c;
+  color: #1f1711;
+  transform: translateY(-2px);
+}
+
+.danismanlik-sekme-buton.active {
+  background: #382719;
+  border-color: #9c711c;
+  color: #f8f1e1;
+  box-shadow: 0 12px 28px rgba(45, 32, 21, 0.22);
+}
+
+[data-codex-theme="obsidian"] .danismanlik-sekme-buton {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-sekme-buton:hover {
+  border-color: #d6b159;
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-sekme-buton.active {
+  background: linear-gradient(135deg, #d6b159, #e8c766);
+  border-color: #d6b159;
+  color: #090b0f;
+}
+
+.sekme-roma {
+  font-size: 1.55rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 0.9;
+  color: #9c711c;
+  flex-shrink: 0;
+}
+
+.danismanlik-sekme-buton .sekme-roma {
+  font-size: 1.55rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 0.9;
+  color: #9c711c;
+  flex-shrink: 0;
+}
+
+.danismanlik-sekme-buton.active .sekme-roma {
+  color: #e6be63;
+}
+
+[data-codex-theme="obsidian"] .sekme-roma {
+  color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-sekme-buton.active .sekme-roma {
+  color: #090b0f;
+}
+
+.sekme-metin {
+  display: inline-block;
+}
+
+#consiliumDossierPanel {
+  position: relative;
+}
+
+.danismanlik-dosya-paneli {
+  background: #faf4e8;
+  border: 1.5px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+  padding: clamp(1.5rem, 3vw, 2.35rem);
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+}
+
+[data-codex-theme="obsidian"] .danismanlik-dosya-paneli {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+#dossierCode {
+  display: inline-block;
+}
+
+#dossierProgramTag {
+  display: inline-block;
+}
+
+#dossierTitle {
+  color: #1f1711;
+}
+
+[data-codex-theme="obsidian"] #dossierTitle {
+  color: #f3ead6;
+}
+
+#dossierDesc {
+  line-height: 1.65;
+}
+
+#dossierDeliverables {
+  margin: 0;
+  padding: 0;
+}
+
+.danismanlik-cikti-listesi {
+  margin: 0;
+  padding: 0;
+}
+
+.danismanlik-cikti-listesi li {
+  display: flex;
+  align-items: flex-start;
+  font-size: 0.92rem;
+  color: #48382a;
+  margin-bottom: 0.58rem;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-cikti-listesi li {
+  color: #d4cab8;
+}
+
+#dossierTargets {
+  display: flex;
+}
+
+.danismanlik-ozellik-kutu {
+  background: rgba(226, 213, 187, 0.62);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 14px;
+  padding: 1.35rem;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-ozellik-kutu {
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.ozellik-bilgi-satir {
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px dashed rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .ozellik-bilgi-satir {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+}
+
+.ozellik-bilgi-satir span {
+  display: block;
+  margin-bottom: 0.18rem;
+}
+
+.ozellik-bilgi-satir strong {
+  font-size: 0.9rem;
+  color: #1f1711;
+}
+
+[data-codex-theme="obsidian"] .ozellik-bilgi-satir strong {
+  color: #f3ead6;
+}
+
+#dossierMechanism {
+  display: block;
+}
+
+#dossierDuration {
+  display: block;
+}
+
+#dossierExample {
+  display: block;
+}
+
+#dossierImpact {
+  display: block;
+}
+
+#dossierRequestBtn {
+  width: 100%;
+}
