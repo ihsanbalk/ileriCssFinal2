@@ -5364,3 +5364,107 @@ body {
 .alt-sayfa-menusu a {
   text-decoration: none;
 }
+
+.yukari-cik-buton {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.35rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  background: #faf4e8;
+  color: #1f1711;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+  z-index: 1040;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  cursor: pointer;
+  transition: opacity 0.28s, visibility 0.28s, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s, border-color 0.2s;
+}
+
+.yukari-cik-buton.gorunur {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.yukari-cik-buton:hover {
+  border-color: #9c711c;
+  color: #9c711c;
+  transform: translateY(-2px);
+}
+
+[data-codex-theme="obsidian"] .yukari-cik-buton {
+  border-color: rgba(214, 177, 89, 0.24);
+  background: #211c18;
+  color: #f3ead6;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+[data-codex-theme="obsidian"] .yukari-cik-buton:hover {
+  border-color: #d6b159;
+  color: #d6b159;
+}
+
+.yukari-ilerleme-halka {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.yukari-ilerleme-iz {
+  fill: none;
+  stroke-width: 2.2;
+  stroke: rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .yukari-ilerleme-iz {
+  stroke: rgba(214, 177, 89, 0.24);
+}
+
+.yukari-ilerleme-daire {
+  fill: none;
+  stroke-width: 2.2;
+  stroke: #9c711c;
+  stroke-dasharray: 125.66;
+  stroke-dashoffset: 125.66;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.08s linear;
+}
+
+[data-codex-theme="obsidian"] .yukari-ilerleme-daire {
+  stroke: #d6b159;
+}
+
+.toast-container {
+  z-index: 1065;
+}
+
+.bildirim-kutusu {
+  --bs-toast-bg: #faf4e8;
+  background-color: #faf4e8 !important;
+  color: #1f1711;
+  border: 1.5px solid #526449 !important;
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+}
+
+[data-codex-theme="obsidian"] .bildirim-kutusu {
+  --bs-toast-bg: #211c18;
+  background-color: #211c18 !important;
+  color: #f3ead6;
+  border-color: #96a888 !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+[data-codex-theme="parchment"] .bildirim-kutusu .btn-close-white {
+  filter: invert(1);
+}
