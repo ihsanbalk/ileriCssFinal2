@@ -4067,3 +4067,214 @@ body {
   background: linear-gradient(135deg, #eccb77, #d6a43e);
   color: #16110b;
 }
+
+#publications {
+  position: relative;
+}
+
+.akademik-gosterge-kutu {
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .akademik-gosterge-kutu {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+#pubFilterGroup {
+  display: flex;
+}
+
+.yayin-gorunum-secici {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 99px;
+  padding: 0.2rem;
+}
+
+[data-codex-theme="obsidian"] .yayin-gorunum-secici {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.yayin-gorunum-buton {
+  border: none;
+  background: transparent;
+  color: #48382a;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  padding: 0.34rem 0.78rem;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background-color 0.22s, color 0.22s;
+}
+
+.yayin-gorunum-buton:hover {
+  color: #1f1711;
+}
+
+.yayin-gorunum-buton.active {
+  background: #1f1711;
+  color: #f3ead6;
+  font-weight: 700;
+}
+
+[data-codex-theme="obsidian"] .yayin-gorunum-buton {
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .yayin-gorunum-buton:hover {
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .yayin-gorunum-buton.active {
+  background: #d6b159;
+  color: #14110f;
+}
+
+#pubViewBookBtn {
+  display: inline-flex;
+  align-items: center;
+}
+
+#pubViewListBtn {
+  display: inline-flex;
+  align-items: center;
+}
+
+#pubVolumeStrip {
+  display: flex;
+}
+
+.yayin-cilt-buton {
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  color: #48382a;
+  border-radius: 8px;
+  padding: 0.34rem 0.62rem;
+  font-size: 0.72rem;
+  transition: all 0.2s;
+}
+
+.yayin-cilt-buton.filtrelendi {
+  opacity: 0.35;
+}
+
+.yayin-cilt-buton:hover {
+  background: #1f1711;
+  border-color: #1f1711;
+  color: #f3ead6;
+  font-weight: 700;
+}
+
+.yayin-cilt-buton.active {
+  background: #1f1711;
+  border-color: #1f1711;
+  color: #f3ead6;
+  font-weight: 700;
+}
+
+[data-codex-theme="obsidian"] .yayin-cilt-buton {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .yayin-cilt-buton:hover {
+  background: #d6b159;
+  border-color: #d6b159;
+  color: #14110f;
+}
+
+[data-codex-theme="obsidian"] .yayin-cilt-buton.active {
+  background: #d6b159;
+  border-color: #d6b159;
+  color: #14110f;
+}
+
+#codexBookStage {
+  position: relative;
+}
+
+.kitap-sahne {
+  position: relative;
+  min-height: 600px;
+}
+
+#codexPubListView {
+  width: 100%;
+}
+
+.yayin-liste-gorunum {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.yayin-liste-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-top: 3px solid #9c711c;
+  border-radius: 16px;
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 10px 26px rgba(45, 32, 21, 0.08);
+  transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.yayin-liste-kart:hover {
+  border-color: #6e553b;
+  transform: translateY(-3px);
+}
+
+[data-codex-theme="obsidian"] .yayin-liste-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  border-top-color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .yayin-liste-kart:hover {
+  border-color: #cfc3ae;
+}
+
+.yayin-liste-numara {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 0.9;
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .yayin-liste-numara {
+  color: #d6b159;
+}
+
+.yayin-liste-eylemler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .yayin-liste-eylemler {
+  border-top-color: rgba(214, 177, 89, 0.24);
+}
+
+.yayin-liste-oku-buton {
+  display: inline-flex;
+  align-items: center;
+}
+
+.yayin-liste-apa-buton {
+  display: inline-flex;
+  align-items: center;
+}
