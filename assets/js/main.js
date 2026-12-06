@@ -1679,13 +1679,13 @@
     function renderReaderSidebarList() {
       if (!readerPubList) return;
       readerPubList.innerHTML = PUBLICATIONS.map((pub, idx) => `
-        <button type="button" class="reader-pub-item ${idx === activeIndex ? "active" : ""}" data-index="${idx}">
+        <button type="button" class="okuyucu-yayin-oge ${idx === activeIndex ? "active" : ""}" data-index="${idx}">
           <span class="altin-yazi fw-bold">N°${pub.num}</span>
           <span class="text-truncate">${pub.title}</span>
         </button>
       `).join("");
 
-      readerPubList.querySelectorAll(".reader-pub-item").forEach((item) => {
+      readerPubList.querySelectorAll(".okuyucu-yayin-oge").forEach((item) => {
         item.addEventListener("click", () => {
           selectPublication(Number(item.getAttribute("data-index")));
         });
@@ -1796,7 +1796,7 @@
       viewListBtn?.classList.toggle("active", viewMode === "list");
       viewListBtn?.setAttribute("aria-pressed", String(viewMode === "list"));
 
-      readerView?.classList.remove("is-open");
+      readerView?.classList.remove("acik");
       readerView?.setAttribute("aria-hidden", "true");
 
       if (viewMode === "list") {
@@ -1815,7 +1815,7 @@
       const revealReader = () => {
         closedView?.classList.add("gizli");
         listView?.classList.add("d-none");
-        readerView.classList.add("is-open");
+        readerView.classList.add("acik");
         readerView.setAttribute("aria-hidden", "false");
         bookEl?.classList.remove("aciliyor");
       };
@@ -1830,7 +1830,7 @@
 
     function closeBookReader() {
       if (!readerView) return;
-      readerView.classList.remove("is-open");
+      readerView.classList.remove("acik");
       readerView.setAttribute("aria-hidden", "true");
       if (viewMode === "list") {
         listView?.classList.remove("d-none");
@@ -1900,20 +1900,20 @@
     closeReaderBtn?.addEventListener("click", closeBookReader);
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && readerView?.classList.contains("is-open")) {
+      if (e.key === "Escape" && readerView?.classList.contains("acik")) {
         closeBookReader();
       }
     });
 
     tocToggleBtn?.addEventListener("click", () => {
-      const collapsed = tocLinksWrap?.classList.toggle("is-collapsed");
+      const collapsed = tocLinksWrap?.classList.toggle("daraltildi");
       tocToggleBtn.setAttribute("aria-expanded", String(!collapsed));
       if (tocToggleIcon) {
         tocToggleIcon.className = collapsed ? "bi bi-plus-square me-2" : "bi bi-dash-square me-2";
       }
     });
 
-    const tocLinks = Array.from(document.querySelectorAll(".reader-toc-link"));
+    const tocLinks = Array.from(document.querySelectorAll(".okuyucu-icindekiler-link"));
     tocLinks.forEach((link) => {
       link.addEventListener("click", (e) => {
         e.preventDefault();
@@ -1925,10 +1925,10 @@
       });
     });
 
-    const readerSections = Array.from(document.querySelectorAll("#readerArticleSheet .reader-prose-block"));
+    const readerSections = Array.from(document.querySelectorAll("#readerArticleSheet .okuyucu-metin-blok"));
     if (readerSections.length && "IntersectionObserver" in window) {
       const tocSpy = new IntersectionObserver((entries) => {
-        if (!readerView?.classList.contains("is-open")) return;
+        if (!readerView?.classList.contains("acik")) return;
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             const targetId = entry.target.getAttribute("id");

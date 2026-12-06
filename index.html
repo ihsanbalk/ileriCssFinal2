@@ -1373,6 +1373,111 @@
           </div>
 
           <div id="codexPubListView" class="yayin-liste-gorunum d-none" aria-label="Akademik Yayın Listesi"></div>
+
+          <div class="yayin-okuyucu-gorunum" id="codexBookReader" aria-hidden="true">
+            <aside class="okuyucu-kenar-sutun">
+              <div class="okuyucu-icindekiler-kart">
+                <button type="button" class="okuyucu-icindekiler-ac yazi-mono" id="tocToggleBtn" aria-expanded="true">
+                  <span><i class="bi bi-dash-square me-2" id="tocToggleIcon"></i><span data-i18n="pub.toc">İÇİNDEKİLER</span></span>
+                </button>
+                <nav class="okuyucu-icindekiler-linkler yazi-mono" id="tocLinksWrap" aria-label="Bölüm İçindekiler">
+                  <a href="#reader-sec-tldr" class="okuyucu-icindekiler-link active" data-toc-target="reader-sec-tldr">
+                    <span class="icindekiler-ok">&gt;</span> <span id="readerTocTitleLink">YAYIN ÖZETİ</span>
+                  </a>
+                  <a href="#reader-sec-method" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-method">
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocMethod">METODOLOJİ VE KAPSAM</span>
+                  </a>
+                  <a href="#reader-sec-findings" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-findings">
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocFindings">TEMEL BULGULAR VE KATKI</span>
+                  </a>
+                  <a href="#reader-sec-credits" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-credits">
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocCredits">ATIF VE KAYNAKÇA</span>
+                  </a>
+                </nav>
+
+                <div class="okuyucu-cilt-secici yazi-mono">
+                  <div class="okuyucu-secici-etiket" data-i18n="pub.listLabel">YAYIN LİSTESİ (N°01 – N°08)</div>
+                  <div id="readerPubList" class="okuyucu-yayin-listesi"></div>
+                </div>
+              </div>
+            </aside>
+
+            <article class="okuyucu-makale-sayfasi" id="readerArticleSheet">
+              <div class="okuyucu-sayfa-ust yazi-mono">
+                <span id="readerSheetCategory">ALİ SAMET AYVAZ · BİLİMSEL YAYINLAR</span>
+                <span id="readerSheetCode">N°01</span>
+              </div>
+
+              <div class="okuyucu-sayfa-tarih yazi-mono" id="readerDateVenue">
+                2026 · Brno, Çekya · 35th Int. Conf. on Metallurgy and Materials
+              </div>
+
+              <h3 class="okuyucu-sayfa-baslik yazi-syne" id="readerTitle">
+                Effect of Cycling and Stirring Parameters on Surface Evolution of Ti-6Al-4V Alloys by Plasma Electrolytic Polishing
+              </h3>
+
+              <section id="reader-sec-tldr" class="okuyucu-metin-blok">
+                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secAbstract">ÖZET</div>
+                <p class="okuyucu-ozet-paragraf" id="readerTldr"></p>
+              </section>
+
+              <section id="reader-sec-method" class="okuyucu-metin-blok">
+                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secMethod">Metodoloji ve Araştırma Kapsamı</h4>
+                <p id="readerMethod"></p>
+              </section>
+
+              <section id="reader-sec-findings" class="okuyucu-metin-blok">
+                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secFindings">Temel Bulgular ve Değerlendirme</h4>
+                <ul class="okuyucu-madde-liste" id="readerFindings"></ul>
+              </section>
+
+              <section id="reader-sec-credits" class="okuyucu-metin-blok">
+                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secCredits">KAYNAKÇA VE BAĞLANTILAR</div>
+                <div class="okuyucu-kaynak-tablo yazi-mono">
+                  <div class="kaynak-satir">
+                    <span class="kaynak-anahtar" data-i18n="pub.keyAuthors">YAZARLAR</span>
+                    <span class="kaynak-deger" id="readerAuthors"></span>
+                  </div>
+                  <div class="kaynak-satir">
+                    <span class="kaynak-anahtar" data-i18n="pub.keyVenue">YAYIN YERİ</span>
+                    <span class="kaynak-deger" id="readerVenue"></span>
+                  </div>
+                  <div class="kaynak-satir">
+                    <span class="kaynak-anahtar" data-i18n="pub.keyApa">APA ATIF</span>
+                    <span class="kaynak-deger d-flex flex-column gap-2">
+                      <span id="readerCitationText" class="atif-metni"></span>
+                      <button type="button" id="readerCopyCitationBtn" class="btn kucuk-buton align-self-start">
+                        <i class="bi bi-clipboard-check me-1"></i> <span data-i18n="pub.copyApa">APA Atıfını Kopyala ↗</span>
+                      </button>
+                    </span>
+                  </div>
+                  <a id="readerScholarLink" href="https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr" target="_blank" rel="noopener noreferrer" class="kaynak-satir kaynak-satir-link">
+                    <span class="kaynak-anahtar" data-i18n="pub.keyScholar">GOOGLE SCHOLAR PROFİLİ</span>
+                    <span class="kaynak-ok"><i class="bi bi-arrow-up-right"></i></span>
+                  </a>
+                  <a href="https://avesis.samsun.edu.tr/alisamet.ayvaz" target="_blank" rel="noopener noreferrer" class="kaynak-satir kaynak-satir-link">
+                    <span class="kaynak-anahtar" data-i18n="pub.keyAvesis">SAMSUN ÜNİVERSİTESİ AVESİS ARŞİVİ</span>
+                    <span class="kaynak-ok"><i class="bi bi-arrow-up-right"></i></span>
+                  </a>
+                </div>
+              </section>
+
+              <div class="okuyucu-imza-blok">
+                <p class="yazi-ronesans fst-italic mb-2" data-i18n="pub.regards">Saygılarımla,</p>
+                <svg class="imza-vektor" viewBox="0 0 260 64" width="210" height="52" fill="none" aria-label="Ali Samet Ayvaz İmza">
+                  <path d="M12 46 C 18 16, 28 10, 32 45 M 16 32 L 36 28 M 42 18 L 40 44 C 40 46, 46 42, 52 34 C 58 26, 62 44, 72 32 C 80 24, 88 46, 98 30 M 112 22 C 102 22, 102 44, 114 42 C 122 40, 128 24, 134 38 C 140 26, 150 42, 158 30 C 166 22, 174 44, 184 30 C 194 16, 198 48, 214 34 L 246 28" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M22 52 Q 128 44, 240 48" stroke="var(--accent-gold)" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
+                </svg>
+                <div class="yazi-mono cok-kucuk-yazi soluk-yazi mt-1" data-i18n="pub.sigFooter">Öğr. Gör. Ali Samet Ayvaz · Samsun Üniversitesi</div>
+              </div>
+            </article>
+
+            <div class="okuyucu-kapat-sutun">
+              <button type="button" class="okuyucu-kapat-buton" id="closeReaderBtn" aria-label="Kitabı Kapat" title="Kitabı Kapat (ESC)">
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
