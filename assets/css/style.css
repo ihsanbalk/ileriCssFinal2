@@ -4752,3 +4752,543 @@ body {
   background: #d6b159;
   border-color: #d6b159;
 }
+
+@keyframes readerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+#codexBookReader {
+  position: relative;
+}
+
+.yayin-okuyucu-gorunum {
+  display: none;
+  grid-template-columns: 270px minmax(0, 740px) 48px;
+  gap: clamp(1.25rem, 2.8vw, 2.5rem);
+  align-items: start;
+  background: #efe5d2;
+  border: 1.5px solid rgba(156, 113, 28, 0.26);
+  border-radius: 22px;
+  padding: clamp(1.5rem, 3vw, 2.75rem);
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+  animation: readerFadeIn 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.yayin-okuyucu-gorunum.acik {
+  display: grid;
+}
+
+[data-codex-theme="obsidian"] .yayin-okuyucu-gorunum {
+  background: #151210;
+  border-color: rgba(214, 177, 89, 0.24);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+.okuyucu-kenar-sutun {
+  position: sticky;
+  top: 90px;
+}
+
+.okuyucu-icindekiler-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+#tocToggleBtn {
+  cursor: pointer;
+}
+
+.okuyucu-icindekiler-ac {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  color: #1f1711;
+  text-align: left;
+  padding: 0.8rem 1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-ac {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+  color: #f3ead6;
+}
+
+#tocToggleIcon {
+  display: inline-block;
+}
+
+#tocLinksWrap {
+  width: 100%;
+}
+
+.okuyucu-icindekiler-linkler {
+  display: flex;
+  flex-direction: column;
+  padding: 0.55rem 0.65rem;
+  gap: 0.2rem;
+}
+
+.okuyucu-icindekiler-linkler.daraltildi {
+  display: none;
+}
+
+.okuyucu-icindekiler-link {
+  text-decoration: none;
+  color: #766351;
+  font-size: 0.69rem;
+  letter-spacing: 0.05em;
+  padding: 0.42rem 0.55rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.okuyucu-icindekiler-link:hover {
+  color: #1f1711;
+  background: rgba(226, 213, 187, 0.62);
+  font-weight: 600;
+}
+
+.okuyucu-icindekiler-link.active {
+  color: #1f1711;
+  background: rgba(226, 213, 187, 0.62);
+  font-weight: 600;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-link {
+  color: #9e9383;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-link:hover {
+  color: #f3ead6;
+  background: rgba(18, 15, 12, 0.78);
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-link.active {
+  color: #f3ead6;
+  background: rgba(18, 15, 12, 0.78);
+}
+
+.icindekiler-ok {
+  display: inline-block;
+}
+
+.okuyucu-icindekiler-link.active .icindekiler-ok {
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-icindekiler-link.active .icindekiler-ok {
+  color: #d6b159;
+}
+
+#readerTocTitleLink {
+  display: inline;
+}
+
+.okuyucu-cilt-secici {
+  border-top: 1px solid rgba(156, 113, 28, 0.26);
+  padding: 0.75rem 0.65rem;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-cilt-secici {
+  border-top-color: rgba(214, 177, 89, 0.24);
+}
+
+.okuyucu-secici-etiket {
+  font-size: 0.64rem;
+  letter-spacing: 0.09em;
+  color: #766351;
+  padding: 0 0.45rem 0.45rem;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-secici-etiket {
+  color: #9e9383;
+}
+
+#readerPubList {
+  display: flex;
+}
+
+.okuyucu-yayin-listesi {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.okuyucu-yayin-oge {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.68rem;
+  color: #48382a;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: all 0.2s;
+}
+
+.okuyucu-yayin-oge:hover {
+  background: rgba(226, 213, 187, 0.62);
+  color: #1f1711;
+}
+
+.okuyucu-yayin-oge.active {
+  background: rgba(140, 100, 25, 0.16);
+  border-color: #9c711c;
+  color: #1f1711;
+  font-weight: 600;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-yayin-oge {
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-yayin-oge:hover {
+  background: rgba(18, 15, 12, 0.78);
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-yayin-oge.active {
+  border-color: #d6b159;
+  color: #f3ead6;
+}
+
+#readerArticleSheet {
+  position: relative;
+}
+
+.okuyucu-makale-sayfasi {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 12px;
+  padding: clamp(1.5rem, 3.2vw, 2.6rem);
+  color: #1f1711;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-makale-sayfasi {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #f3ead6;
+}
+
+.okuyucu-sayfa-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: #766351;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  margin-bottom: 1.5rem;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-sayfa-ust {
+  color: #9e9383;
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+}
+
+#readerSheetCategory {
+  display: inline-block;
+}
+
+#readerSheetCode {
+  display: inline-block;
+}
+
+#readerDateVenue {
+  display: block;
+}
+
+.okuyucu-sayfa-tarih {
+  font-size: 0.76rem;
+  color: #6e553b;
+  margin-bottom: 0.55rem;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-sayfa-tarih {
+  color: #cfc3ae;
+}
+
+#readerTitle {
+  color: inherit;
+}
+
+.okuyucu-sayfa-baslik {
+  font-size: clamp(1.55rem, 2.7vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.85rem;
+}
+
+.okuyucu-metin-blok {
+  margin-bottom: 2rem;
+}
+
+#reader-sec-tldr {
+  scroll-margin-top: 96px;
+}
+
+#reader-sec-method {
+  scroll-margin-top: 96px;
+}
+
+#reader-sec-findings {
+  scroll-margin-top: 96px;
+}
+
+#reader-sec-credits {
+  scroll-margin-top: 96px;
+}
+
+.okuyucu-alt-etiket {
+  font-size: 0.7rem;
+  letter-spacing: 0.11em;
+  color: #9c711c;
+  margin-bottom: 0.55rem;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-alt-etiket {
+  color: #d6b159;
+}
+
+#readerTldr {
+  margin-bottom: 0;
+}
+
+.okuyucu-ozet-paragraf {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: #1f1711;
+  background: rgba(226, 213, 187, 0.62);
+  border-left: 3px solid #9c711c;
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-ozet-paragraf {
+  color: #f3ead6;
+  background: rgba(18, 15, 12, 0.78);
+  border-left-color: #d6b159;
+}
+
+.okuyucu-alt-baslik {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+}
+
+#readerMethod {
+  line-height: 1.65;
+}
+
+#readerFindings {
+  margin-bottom: 0;
+}
+
+.okuyucu-madde-liste {
+  padding-left: 1.25rem;
+  color: #48382a;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-madde-liste {
+  color: #d4cab8;
+}
+
+.okuyucu-madde-liste li {
+  margin-bottom: 0.55rem;
+}
+
+.okuyucu-kaynak-tablo {
+  border-top: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .okuyucu-kaynak-tablo {
+  border-top-color: rgba(214, 177, 89, 0.24);
+}
+
+.kaynak-satir {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.82rem 0.45rem;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  font-size: 0.76rem;
+}
+
+[data-codex-theme="obsidian"] .kaynak-satir {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+}
+
+.kaynak-satir-link {
+  text-decoration: none;
+  color: #1f1711;
+  align-items: center;
+  transition: background-color 0.2s, padding-left 0.2s;
+}
+
+.kaynak-satir-link:hover {
+  background: rgba(226, 213, 187, 0.62);
+  padding-left: 0.85rem;
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .kaynak-satir-link {
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .kaynak-satir-link:hover {
+  background: rgba(18, 15, 12, 0.78);
+  color: #d6b159;
+}
+
+.kaynak-anahtar {
+  font-weight: 600;
+  color: #766351;
+  min-width: 115px;
+}
+
+[data-codex-theme="obsidian"] .kaynak-anahtar {
+  color: #9e9383;
+}
+
+.kaynak-deger {
+  color: #1f1711;
+  text-align: right;
+  flex: 1;
+}
+
+[data-codex-theme="obsidian"] .kaynak-deger {
+  color: #f3ead6;
+}
+
+#readerAuthors {
+  display: inline-block;
+}
+
+#readerVenue {
+  display: inline-block;
+}
+
+#readerCitationText {
+  display: block;
+}
+
+.atif-metni {
+  text-align: left;
+  font-size: 0.74rem;
+  color: #48382a;
+  background: rgba(226, 213, 187, 0.62);
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid rgba(31, 23, 17, 0.14);
+}
+
+[data-codex-theme="obsidian"] .atif-metni {
+  color: #d4cab8;
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(243, 234, 214, 0.12);
+}
+
+#readerCopyCitationBtn {
+  cursor: pointer;
+}
+
+#readerScholarLink {
+  display: flex;
+}
+
+.kaynak-ok {
+  display: inline-flex;
+  align-items: center;
+}
+
+.okuyucu-imza-blok {
+  margin-top: 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .okuyucu-imza-blok {
+  border-top-color: rgba(214, 177, 89, 0.24);
+}
+
+.imza-vektor {
+  color: #1f1711;
+  display: block;
+}
+
+[data-codex-theme="obsidian"] .imza-vektor {
+  color: #f3ead6;
+}
+
+.okuyucu-kapat-sutun {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+#closeReaderBtn {
+  cursor: pointer;
+}
+
+.okuyucu-kapat-buton {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background: #faf4e8;
+  border: 1.5px solid rgba(156, 113, 28, 0.26);
+  color: #1f1711;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  transition: all 0.25s;
+}
+
+.okuyucu-kapat-buton:hover {
+  border-color: #8c5230;
+  background: #8c5230;
+  color: #ffffff;
+  transform: rotate(90deg);
+}
+
+[data-codex-theme="obsidian"] .okuyucu-kapat-buton {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .okuyucu-kapat-buton:hover {
+  border-color: #b97d56;
+  background: #b97d56;
+}
