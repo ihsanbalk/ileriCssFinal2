@@ -1237,7 +1237,7 @@
       });
     }
 
-    document.querySelectorAll(".spotlight-card").forEach((card) => {
+    document.querySelectorAll(".isik-kart").forEach((card) => {
       card.addEventListener("mousemove", (e) => {
         const rect = card.getBoundingClientRect();
         card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
@@ -1703,11 +1703,11 @@
         const cat = currentLang === "en" ? pub.categoryLabelEn : pub.categoryLabel;
         const tldr = currentLang === "en" ? pub.tldrEn : pub.tldr;
         return `
-          <article class="pub-list-card spotlight-card">
+          <article class="pub-list-card isik-kart">
             <div>
               <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
                 <span class="pub-list-num">N°${pub.num}</span>
-                <span class="folio-badge yazi-mono">${pub.badge} · ${pub.year}</span>
+                <span class="bolum-rozet yazi-mono">${pub.badge} · ${pub.year}</span>
               </div>
               <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-1">${cat}</div>
               <h4 class="yazi-syne h5 mb-2">${pub.title}</h4>
@@ -2125,7 +2125,7 @@
 
   function initConsultancyHub() {
     let activeDomainKey = "progress";
-    const tabButtons = document.querySelectorAll("#consiliumTabs .consilium-tab-btn");
+    const tabButtons = document.querySelectorAll("#consiliumTabs .danismanlik-sekme-buton");
     const dossierCode = document.getElementById("dossierCode");
     const dossierProgramTag = document.getElementById("dossierProgramTag");
     const dossierTitle = document.getElementById("dossierTitle");
@@ -2155,7 +2155,7 @@
       }
       if (dossierTargets) {
         dossierTargets.innerHTML = data.targets
-          .map((tag) => `<span class="tech-chip">${tag}</span>`)
+          .map((tag) => `<span class="teknik-etiket">${tag}</span>`)
           .join("");
       }
       if (dossierMechanism) dossierMechanism.textContent = data.mechanism;
