@@ -1,6 +1,7 @@
 :root {
   --accent-gold: #9c711c;
   --accent-cyan: #6e553b;
+  --accent-emerald: #526449;
   --bg-surface-solid: #faf4e8;
   --text-primary: #1f1711;
 }
@@ -8,6 +9,7 @@
 [data-codex-theme="obsidian"] {
   --accent-gold: #d6b159;
   --accent-cyan: #cfc3ae;
+  --accent-emerald: #96a888;
   --bg-surface-solid: #211c18;
   --text-primary: #f3ead6;
 }
@@ -3172,4 +3174,106 @@ body {
 
 .bilgi-listesi li {
   line-height: 1.55;
+}
+
+.etkilesimli-sema-kutu {
+  background: rgba(226, 213, 187, 0.62);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .etkilesimli-sema-kutu {
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.sema-mod-cubuk {
+  display: inline-flex;
+  gap: 0.35rem;
+  background: rgba(226, 213, 187, 0.62);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 99px;
+  padding: 0.22rem;
+}
+
+[data-codex-theme="obsidian"] .sema-mod-cubuk {
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.sema-mod-buton {
+  border: none;
+  background: transparent;
+  color: #766351;
+  font-size: 0.69rem;
+  letter-spacing: 0.04em;
+  padding: 0.28rem 0.72rem;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: background-color 0.22s, color 0.22s;
+}
+
+.sema-mod-buton:hover {
+  color: #1f1711;
+}
+
+.sema-mod-buton.active {
+  background: #9c711c;
+  color: #fdf8ee;
+  font-weight: 600;
+}
+
+[data-codex-theme="obsidian"] .sema-mod-buton {
+  color: #9e9383;
+}
+
+[data-codex-theme="obsidian"] .sema-mod-buton:hover {
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .sema-mod-buton.active {
+  background: #d6b159;
+  color: #090b0f;
+}
+
+#bento-schematic {
+  display: block;
+}
+
+#schematicGroupLubrication {
+  transition: opacity 0.25s ease;
+}
+
+#schematicGroupAnn {
+  transition: opacity 0.25s ease;
+}
+
+#schematicStat1 {
+  font-weight: 500;
+}
+
+#schematicStat2 {
+  font-weight: 500;
+}
+
+#schematicStat3 {
+  font-weight: 500;
+}
+
+.baglanti-link {
+  color: #6e553b;
+  text-decoration: none;
+  transition: letter-spacing 0.25s;
+}
+
+.baglanti-link:hover {
+  letter-spacing: 0.04em;
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .baglanti-link {
+  color: #cfc3ae;
+}
+
+[data-codex-theme="obsidian"] .baglanti-link:hover {
+  color: #d6b159;
 }
