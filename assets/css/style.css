@@ -5292,3 +5292,27 @@ body {
   border-color: #b97d56;
   background: #b97d56;
 }
+
+#teaching {
+  position: relative;
+}
+
+.ders-karti {
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+}
+
+.ders-karti:hover {
+  border-color: #6e553b;
+  transform: translateY(-4px);
+}
+
+[data-codex-theme="obsidian"] .ders-karti {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .ders-karti:hover {
+  border-color: #cfc3ae;
+}
