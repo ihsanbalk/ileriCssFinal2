@@ -1204,7 +1204,7 @@
         document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
-      const interactiveSelector = "a, button, .codex-3d-book, .stack-station-card, .coverflow-slide, .pub-list-card, .referans-kart";
+      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .coverflow-slide, .pub-list-card, .referans-kart";
       const textInputSelector = "input, textarea, select";
 
       document.addEventListener("mouseover", (e) => {
@@ -1462,7 +1462,7 @@
   }
 
   function initStackingStations() {
-    const cards = Array.from(document.querySelectorAll(".stack-station-card"));
+    const cards = Array.from(document.querySelectorAll(".istasyon-karti"));
     if (!cards.length) return;
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
