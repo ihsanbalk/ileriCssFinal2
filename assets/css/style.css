@@ -3277,3 +3277,263 @@ body {
 [data-codex-theme="obsidian"] .baglanti-link:hover {
   color: #d6b159;
 }
+
+#timeline {
+  position: relative;
+}
+
+#stackingDeck {
+  position: relative;
+}
+
+.istasyon-deste {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3.25rem;
+  padding-bottom: 4.5rem;
+}
+
+.istasyon-karti {
+  position: sticky;
+  top: calc(84px + var(--stack-index, 0) * 16px);
+  z-index: calc(10 + var(--stack-index, 0));
+  background: #faf4e8;
+  border: 1.5px solid rgba(31, 23, 17, 0.22);
+  border-radius: 12px;
+  padding: clamp(1.6rem, 3.2vw, 2.75rem);
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+  transform-origin: center top;
+  will-change: transform, filter;
+  transition: border-color 0.35s ease;
+}
+
+.istasyon-karti:nth-child(1) {
+  --stack-index: 0;
+}
+
+.istasyon-karti:nth-child(2) {
+  --stack-index: 1;
+}
+
+.istasyon-karti:nth-child(3) {
+  --stack-index: 2;
+}
+
+.istasyon-karti:nth-child(4) {
+  --stack-index: 3;
+}
+
+.istasyon-karti:nth-child(5) {
+  --stack-index: 4;
+}
+
+.istasyon-karti:nth-child(6) {
+  --stack-index: 5;
+}
+
+.istasyon-karti:hover {
+  border-color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .istasyon-karti {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.28);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+[data-codex-theme="obsidian"] .istasyon-karti:hover {
+  border-color: #d6b159;
+}
+
+.istasyon-kart-ic {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: stretch;
+  min-height: 365px;
+}
+
+.istasyon-kart-sol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.istasyon-kart-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.istasyon-numara {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3rem, 4.8vw, 4.35rem);
+  line-height: 0.85;
+  color: #1f1711;
+  opacity: 0.92;
+}
+
+[data-codex-theme="obsidian"] .istasyon-numara {
+  color: #f3ead6;
+}
+
+.istasyon-donem {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: #6e553b;
+  background: rgba(226, 213, 187, 0.62);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  padding: 0.32rem 0.75rem;
+  border-radius: 99px;
+}
+
+[data-codex-theme="obsidian"] .istasyon-donem {
+  color: #cfc3ae;
+  background: rgba(18, 15, 12, 0.78);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.istasyon-kart-alt {
+  display: block;
+}
+
+.istasyon-baslik {
+  margin-bottom: 0.85rem;
+}
+
+.istasyon-ana-baslik {
+  display: block;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #1f1711;
+}
+
+[data-codex-theme="obsidian"] .istasyon-ana-baslik {
+  color: #f3ead6;
+}
+
+.istasyon-italik-baslik {
+  display: block;
+  font-size: clamp(1.45rem, 2.5vw, 2.1rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.12;
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .istasyon-italik-baslik {
+  color: #d6b159;
+}
+
+.istasyon-aciklama {
+  color: #48382a;
+  font-size: 0.95rem;
+  max-width: 54ch;
+  margin-bottom: 0;
+}
+
+[data-codex-theme="obsidian"] .istasyon-aciklama {
+  color: #d4cab8;
+}
+
+.istasyon-kart-sag {
+  display: flex;
+  align-items: stretch;
+}
+
+.istasyon-gorsel {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  background: #17120d;
+}
+
+[data-codex-theme="obsidian"] .istasyon-gorsel {
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.istasyon-gorsel-yapay-sinir {
+  background: #17120d;
+}
+
+.istasyon-gorsel-resim {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.88;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.istasyon-karti:hover .istasyon-gorsel-resim {
+  transform: scale(1.04);
+}
+
+.istasyon-gorsel-portre {
+  background: radial-gradient(circle at 50% 42%, rgba(140, 100, 25, 0.25), #eadfc8 75%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+[data-codex-theme="obsidian"] .istasyon-gorsel-portre {
+  background: radial-gradient(circle at 50% 42%, rgba(140, 100, 25, 0.25), #1c1814 75%);
+}
+
+.istasyon-gorsel-portre::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 76px;
+  background: linear-gradient(to top, rgba(24, 17, 11, 0.90) 0%, rgba(24, 17, 11, 0.48) 55%, transparent 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.istasyon-gorsel-portre .istasyon-gorsel-svg text {
+  fill: #f3ead6;
+}
+
+.istasyon-portre-resim {
+  height: 94%;
+  max-height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  position: relative;
+  z-index: 2;
+}
+
+.istasyon-gorsel-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.istasyon-gorsel-rozet {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  background: rgba(18, 14, 10, 0.82);
+  color: #f3ead6;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
