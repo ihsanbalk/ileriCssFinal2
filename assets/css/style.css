@@ -5316,3 +5316,51 @@ body {
 [data-codex-theme="obsidian"] .ders-karti:hover {
   border-color: #cfc3ae;
 }
+
+#contact {
+  position: relative;
+}
+
+.alt-bilgi {
+  padding: 84px 0 36px;
+  border-top: 1px solid rgba(156, 113, 28, 0.26);
+  background: #eadfc8;
+}
+
+[data-codex-theme="obsidian"] .alt-bilgi {
+  border-top-color: rgba(214, 177, 89, 0.24);
+  background: #1c1814;
+}
+
+.alt-bilgi-baslik {
+  font-size: clamp(1.85rem, 3.6vw, 2.9rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+#copyEmailBtn {
+  cursor: pointer;
+}
+
+#printProfileBtn {
+  cursor: pointer;
+}
+
+.iletisim-karti {
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+}
+
+[data-codex-theme="obsidian"] .iletisim-karti {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.alt-sayfa-menusu {
+  position: relative;
+}
+
+.alt-sayfa-menusu a {
+  text-decoration: none;
+}
