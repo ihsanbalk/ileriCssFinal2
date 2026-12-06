@@ -2176,3 +2176,162 @@ body {
 #dossierRequestBtn {
   width: 100%;
 }
+
+.hero-metrik-serit {
+  padding: 1.65rem 0 1.85rem;
+  background: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .hero-metrik-serit {
+  background: #14110f;
+}
+
+.hero-metrik-defter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(42, 28, 12, 0.07);
+}
+
+[data-codex-theme="obsidian"] .hero-metrik-defter {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.metrik-hucre {
+  padding: 1.1rem 1.35rem;
+  position: relative;
+  transition: background-color 0.25s ease;
+}
+
+.metrik-hucre::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #9c711c;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.metrik-hucre:hover::after {
+  transform: scaleX(1);
+}
+
+.metrik-hucre:not(:last-child) {
+  border-right: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+.metrik-hucre:hover {
+  background: rgba(156, 113, 28, 0.05);
+}
+
+[data-codex-theme="obsidian"] .metrik-hucre::after {
+  background: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .metrik-hucre:not(:last-child) {
+  border-right-color: rgba(214, 177, 89, 0.24);
+}
+
+.metrik-sira {
+  position: absolute;
+  top: 0.85rem;
+  right: 1rem;
+  font-size: 0.64rem;
+  color: #9c711c;
+  opacity: 0.7;
+}
+
+[data-codex-theme="obsidian"] .metrik-sira {
+  color: #d6b159;
+}
+
+.metrik-deger {
+  font-size: clamp(1.25rem, 1.85vw, 1.72rem);
+  font-weight: 800;
+  color: #1f1711;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+[data-codex-theme="obsidian"] .metrik-deger {
+  color: #f3ead6;
+}
+
+.metrik-deger.metrik-deger-etiket {
+  font-size: clamp(1.05rem, 1.48vw, 1.42rem);
+}
+
+.sayac {
+  display: inline;
+  font-variant-numeric: tabular-nums;
+}
+
+.metrik-etiket {
+  font-size: 0.67rem;
+  letter-spacing: 0.07em;
+  color: #766351;
+  margin-top: 0.28rem;
+}
+
+[data-codex-theme="obsidian"] .metrik-etiket {
+  color: #9e9383;
+}
+
+.kayan-yazi-serit {
+  border-top: 1px solid rgba(156, 113, 28, 0.26);
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  background: #eadfc8;
+  overflow: hidden;
+  padding: 0.85rem 0;
+  white-space: nowrap;
+}
+
+[data-codex-theme="obsidian"] .kayan-yazi-serit {
+  border-top-color: rgba(214, 177, 89, 0.24);
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+  background: #1c1814;
+}
+
+.kayan-yazi-akisi {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.75rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: #48382a;
+  animation: marqueeScroll 36s linear infinite;
+}
+
+[data-codex-theme="obsidian"] .kayan-yazi-akisi {
+  color: #d4cab8;
+}
+
+.kayan-yazi-akisi i {
+  color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .kayan-yazi-akisi i {
+  color: #d6b159;
+}
+
+.kayan-yazi-serit:hover .kayan-yazi-akisi {
+  animation-play-state: paused;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
