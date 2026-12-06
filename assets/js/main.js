@@ -1399,7 +1399,7 @@
 
     const revealEls = Array.from(document.querySelectorAll(".yukari-belir"));
     if (revealEls.length && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      document.body.classList.add("js-reveal-ready");
+      document.body.classList.add("js-belirme-hazir");
       const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
