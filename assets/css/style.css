@@ -5468,3 +5468,562 @@ body {
 [data-codex-theme="parchment"] .bildirim-kutusu .btn-close-white {
   filter: invert(1);
 }
+
+@media (max-width: 1199.98px) {
+  .yayin-okuyucu-gorunum {
+    grid-template-columns: 230px minmax(0, 1fr) 44px;
+  }
+
+  .hero-portre-sahne {
+    height: clamp(310px, 46vh, 460px);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .hero-alani {
+    padding-top: 84px;
+  }
+
+  .sayfa-bolum {
+    padding: 72px 0;
+  }
+
+  .hero-bilgi-cubugu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-bilgi-sutun.text-md-end {
+    grid-column: 1 / -1;
+    text-align: left !important;
+  }
+
+  .hero-portre-sahne {
+    height: 360px;
+    width: min(85vw, 370px);
+  }
+
+  .hero-editoryal-satir {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .monografi-zaman-ogesi {
+    grid-template-columns: 165px minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .hero-dev-isim {
+    font-size: clamp(2.6rem, 10.2vw, 6.2rem);
+  }
+
+  .vitrin-sahne {
+    padding: 0.5rem 2.85rem 1rem;
+  }
+
+  .vitrin-slayt[data-pos="-1"] {
+    transform: translate(-50%, -50%) translate3d(-48%, 0, -150px) rotateY(22deg) scale(0.8);
+  }
+
+  .vitrin-slayt[data-pos="1"] {
+    transform: translate(-50%, -50%) translate3d(48%, 0, -150px) rotateY(-22deg) scale(0.8);
+  }
+
+  .vitrin-slayt[data-pos="-2"] {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .vitrin-slayt[data-pos="2"] {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .hero-metrik-defter {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metrik-hucre:nth-child(2n) {
+    border-right: none;
+  }
+
+  .metrik-hucre:nth-child(-n+2) {
+    border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  }
+
+  [data-codex-theme="obsidian"] .metrik-hucre:nth-child(-n+2) {
+    border-bottom-color: rgba(214, 177, 89, 0.24);
+  }
+
+  .istasyon-kart-ic {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .istasyon-gorsel {
+    height: 270px;
+  }
+
+  .yayin-okuyucu-gorunum {
+    grid-template-columns: 1fr;
+    position: relative;
+  }
+
+  .okuyucu-kenar-sutun {
+    position: static;
+    order: 2;
+  }
+
+  .okuyucu-makale-sayfasi {
+    order: 1;
+  }
+
+  .okuyucu-kapat-sutun {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+  }
+
+  .yayin-liste-gorunum {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .vitrin-sahne {
+    padding: 0.25rem 0 0.75rem;
+  }
+
+  .vitrin-ok {
+    display: none;
+  }
+
+  .vitrin-mobil-yon {
+    display: inline-flex;
+  }
+
+  .vitrin-akisi {
+    height: 235px;
+  }
+
+  .vitrin-slayt {
+    width: 82vw;
+    max-width: 340px;
+  }
+
+  .vitrin-slayt[data-pos="-1"] {
+    transform: translate(-50%, -50%) translate3d(-44%, 0, -140px) rotateY(20deg) scale(0.78);
+    opacity: 0.55;
+  }
+
+  .vitrin-slayt[data-pos="1"] {
+    transform: translate(-50%, -50%) translate3d(44%, 0, -140px) rotateY(-20deg) scale(0.78);
+    opacity: 0.55;
+  }
+
+  .hero-alani {
+    min-height: 100svh;
+    padding-top: 78px;
+  }
+
+  .hero-bilgi-cubugu {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+    font-size: 0.65rem;
+  }
+
+  .hero-imza-arka-plan {
+    min-height: 310px;
+  }
+
+  .hero-imza-svg {
+    width: 122vw;
+    top: 44%;
+  }
+
+  .hero-portre-sahne {
+    height: 310px;
+    width: min(84vw, 310px);
+  }
+
+  .hero-eylem-alani {
+    flex-wrap: wrap;
+    gap: 0.85rem 1.15rem;
+  }
+
+  .monografi-zaman-ogesi {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .hero-kisa-biyografi {
+    font-size: 0.82rem;
+  }
+
+  .hero-dev-isim {
+    font-size: clamp(2.35rem, 11.4vw, 3.8rem);
+    margin-top: 0.15rem;
+  }
+
+  .istasyon-karti {
+    position: static;
+  }
+
+  .kitap-kontrol-alani {
+    gap: 0.75rem;
+  }
+
+  .kitap-yon-buton {
+    width: 38px;
+    height: 38px;
+    font-size: 0.9rem;
+  }
+
+  .kaynak-satir {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .kaynak-deger {
+    text-align: left;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .on-yukleyici-dis-yazi {
+    font-size: clamp(1.05rem, 5.1vw, 1.5rem);
+  }
+
+  .on-yukleyici-dolu-yazi {
+    font-size: clamp(1.05rem, 5.1vw, 1.5rem);
+  }
+
+  .on-yukleyici-atla-buton {
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .hero-metrik-defter {
+    grid-template-columns: 1fr;
+  }
+
+  .metrik-hucre:not(:last-child) {
+    border-right: none;
+    border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  }
+
+  [data-codex-theme="obsidian"] .metrik-hucre:not(:last-child) {
+    border-bottom-color: rgba(214, 177, 89, 0.24);
+  }
+
+  .referans-akisi .referans-oge {
+    flex: 0 0 85vw;
+    max-width: 85vw;
+  }
+
+  .yukari-cik-buton {
+    right: 0.9rem;
+    bottom: 0.9rem;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  *::before {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .kagit-dokusu {
+    display: none !important;
+  }
+
+  .imlec-nokta {
+    display: none !important;
+  }
+
+  .imlec-pergel {
+    display: none !important;
+  }
+
+  .on-yukleyici {
+    display: none !important;
+  }
+
+  .kaydirma-ilerleme-cubugu {
+    display: none !important;
+  }
+
+  .ust-menu {
+    display: none !important;
+  }
+
+  .kayan-yazi-serit {
+    display: none !important;
+  }
+
+  #vitruvian-canvas {
+    display: none !important;
+  }
+
+  .kitap-parcacik-tuval {
+    display: none !important;
+  }
+
+  .ortak-kurum-serit {
+    display: none !important;
+  }
+
+  .vitrin-sahne {
+    display: none !important;
+  }
+
+  .vitrin-sayfalama {
+    display: none !important;
+  }
+
+  .yukari-cik-buton {
+    display: none !important;
+  }
+
+  .toast-container {
+    display: none !important;
+  }
+
+  .btn {
+    display: none !important;
+  }
+
+  .sema-mod-cubuk {
+    display: none !important;
+  }
+
+  .yayin-gorunum-secici {
+    display: none !important;
+  }
+
+  #pubVolumeStrip {
+    display: none !important;
+  }
+
+  #pubFilterGroup {
+    display: none !important;
+  }
+
+  #consultFilterGroup {
+    display: none !important;
+  }
+
+  .referans-alt-cubuk {
+    display: none !important;
+  }
+
+  .hero-sahne-vigneti {
+    display: none !important;
+  }
+
+  .hero-kesfet-buton {
+    display: none !important;
+  }
+
+  .hero-ikincil-link {
+    display: none !important;
+  }
+
+  #consultancyBriefForm {
+    display: none !important;
+  }
+
+  .hero-alani {
+    background: #ffffff !important;
+    color: #111111 !important;
+    min-height: auto !important;
+    padding: 1rem 0 !important;
+  }
+
+  .hero-bilgi-etiket {
+    color: #111111 !important;
+  }
+
+  .hero-bilgi-deger {
+    color: #111111 !important;
+  }
+
+  .hero-monografi-ozet {
+    color: #111111 !important;
+  }
+
+  .hero-kisa-biyografi {
+    color: #111111 !important;
+  }
+
+  .hero-disiplin-listesi {
+    color: #111111 !important;
+  }
+
+  .hero-dev-isim {
+    color: #111111 !important;
+  }
+
+  .hero-imza-svg .imza-cizgi-ana {
+    stroke: rgba(140, 100, 25, 0.35) !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    background-image: none !important;
+  }
+
+  [data-codex-theme="obsidian"] body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    background-image: none !important;
+  }
+
+  .sayfa-bolum {
+    padding: 1.5rem 0 !important;
+    background: #ffffff !important;
+  }
+
+  .alt-bilgi {
+    padding: 1.5rem 0 !important;
+    background: #ffffff !important;
+  }
+
+  .danismanlik-sahne {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .bento-kart {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .istasyon-karti {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    position: static !important;
+    transform: none !important;
+    filter: none !important;
+    margin-bottom: 1rem;
+  }
+
+  .yayin-liste-kart {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .ders-karti {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .iletisim-karti {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .vitrin-detay-cubuk {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .hero-metrik-defter {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #cccccc !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .danismanlik-sahne-baslik {
+    color: #222222 !important;
+  }
+
+  .danismanlik-sahne-ozet {
+    color: #222222 !important;
+  }
+
+  .danismanlik-deger-karti strong {
+    color: #222222 !important;
+  }
+
+  .danismanlik-deger-karti span {
+    color: #222222 !important;
+  }
+
+  .sahne-mini-gosterge strong {
+    color: #222222 !important;
+  }
+
+  .soluk-yazi {
+    color: #222222 !important;
+  }
+
+  .bento-metin {
+    color: #222222 !important;
+  }
+
+  .istasyon-aciklama {
+    color: #222222 !important;
+  }
+
+  .referans-akisi {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    overflow: visible !important;
+  }
+
+  .referans-akisi .referans-oge {
+    flex: none !important;
+    max-width: none !important;
+  }
+
+  #codexBookClosed {
+    display: none !important;
+  }
+
+  #codexPubListView {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
