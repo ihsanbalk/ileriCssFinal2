@@ -1204,7 +1204,7 @@
         document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
-      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .vitrin-slayt, .yayin-liste-kart, .referans-kart";
+      const interactiveSelector = "a, button, .kitap-ucboyut, .istasyon-karti, .vitrin-slayt, .yayin-liste-kart, .referans-kart";
       const textInputSelector = "input, textarea, select";
 
       document.addEventListener("mouseover", (e) => {
@@ -1665,10 +1665,10 @@
 
       if (dotsWrap) {
         dotsWrap.innerHTML = PUBLICATIONS.map((pub, idx) => `
-          <button type="button" class="book-dot ${idx === activeIndex ? "active" : ""}" data-index="${idx}" aria-label="Yayın N°${pub.num}"></button>
+          <button type="button" class="kitap-nokta ${idx === activeIndex ? "active" : ""}" data-index="${idx}" aria-label="Yayın N°${pub.num}"></button>
         `).join("");
 
-        dotsWrap.querySelectorAll(".book-dot").forEach((dot) => {
+        dotsWrap.querySelectorAll(".kitap-nokta").forEach((dot) => {
           dot.addEventListener("click", () => {
             selectPublication(Number(dot.getAttribute("data-index")));
           });
@@ -1817,11 +1817,11 @@
         listView?.classList.add("d-none");
         readerView.classList.add("is-open");
         readerView.setAttribute("aria-hidden", "false");
-        bookEl?.classList.remove("is-opening");
+        bookEl?.classList.remove("aciliyor");
       };
 
       if (viewMode === "book" && bookEl && !closedView?.classList.contains("gizli")) {
-        bookEl.classList.add("is-opening");
+        bookEl.classList.add("aciliyor");
         setTimeout(revealReader, 380);
       } else {
         revealReader();

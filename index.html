@@ -1311,6 +1311,67 @@
         </div>
 
         <div class="kitap-sahne" id="codexBookStage">
+          <div class="kitap-kapali-gorunum" id="codexBookClosed">
+            <canvas id="book-particles-canvas" class="kitap-parcacik-tuval" aria-hidden="true"></canvas>
+
+            <div class="kitap-kontrol-alani">
+              <button type="button" class="btn kitap-yon-buton" id="prevBookBtn" aria-label="Önceki Yayın">
+                <i class="bi bi-arrow-left"></i>
+              </button>
+
+              <div class="kitap-ucboyut-sahne">
+                <div class="kitap-ucboyut" id="codex3DBook" role="button" tabindex="0" aria-label="Yayın kitabını aç">
+                  <div class="kitap-ic-sayfa" aria-hidden="true">
+                    <div class="ic-sayfa-ust-bilgi yazi-mono" id="bookInnerMeta">ALİ SAMET AYVAZ · YAYIN N°01</div>
+                    <div class="ic-sayfa-baslik yazi-syne" id="bookInnerTitle">Ti-6Al-4V Surface Evolution</div>
+                    <div class="ic-sayfa-satirlar">
+                      <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+
+                  <div class="kitap-sayfa-kenari" aria-hidden="true">
+                    <span class="kitap-parmak-oyugu"></span>
+                  </div>
+
+                  <div class="kitap-on-kapak">
+                    <div class="kitap-sirt-olugu" aria-hidden="true"></div>
+                    <span class="kitap-kapak-oyugu" aria-hidden="true"></span>
+
+                    <div class="kitap-kapak-ust yazi-mono">
+                      <span id="bookCoverSectionTag">METAL 2026 - N°01</span>
+                      <span id="bookCoverActiveCategory">KONGRE BİLDİRİSİ</span>
+                    </div>
+
+                    <div class="kitap-kapak-govde">
+                      <div class="kitap-kapak-numara" id="bookCoverNumber">01</div>
+                      <h3 class="kitap-kapak-baslik" id="bookCoverTitle">
+                        Effect of Cycling and Stirring Parameters on Surface Evolution of Ti-6Al-4V Alloys
+                      </h3>
+                      <p class="kitap-kapak-yazarlar yazi-mono" id="bookCoverAuthors">
+                        A. Çebi, H. Demirtaş, Ç. Bolat, A. S. Ayvaz
+                      </p>
+                    </div>
+
+                    <div class="kitap-kapak-alt yazi-mono">
+                      <span class="kitap-kapak-rozet" id="bookCoverBadge">METAL 2026</span>
+                      <span class="kitap-kapak-tarih" id="bookCoverDate">MAYIS 2026</span>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="button" class="kitap-ac-buton yazi-mono" id="openBookPillBtn">
+                  <i class="bi bi-book-half me-1"></i> <span data-i18n="pub.openBook">İncele ve Oku</span>
+                </button>
+              </div>
+
+              <button type="button" class="btn kitap-yon-buton" id="nextBookBtn" aria-label="Sonraki Yayın">
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+
+            <div class="kitap-sayfa-noktalari mt-4" id="bookPaginationDots" role="tablist" aria-label="Yayın Sayfa Noktaları"></div>
+          </div>
+
           <div id="codexPubListView" class="yayin-liste-gorunum d-none" aria-label="Akademik Yayın Listesi"></div>
         </div>
       </div>
