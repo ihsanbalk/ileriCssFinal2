@@ -1204,7 +1204,7 @@
         document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
-      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .vitrin-slayt, .pub-list-card, .referans-kart";
+      const interactiveSelector = "a, button, .codex-3d-book, .istasyon-karti, .vitrin-slayt, .yayin-liste-kart, .referans-kart";
       const textInputSelector = "input, textarea, select";
 
       document.addEventListener("mouseover", (e) => {
@@ -1653,10 +1653,10 @@
       if (volumeStrip) {
         volumeStrip.innerHTML = PUBLICATIONS.map((pub, idx) => {
           const matches = activeFilter === "all" || pub.category === activeFilter;
-          return `<button type="button" class="pub-vol-btn ${idx === activeIndex ? "active" : ""} ${matches ? "" : "is-filtered-out"}" data-index="${idx}" title="${pub.title}">N°${pub.num}</button>`;
+          return `<button type="button" class="yayin-cilt-buton ${idx === activeIndex ? "active" : ""} ${matches ? "" : "filtrelendi"}" data-index="${idx}" title="${pub.title}">N°${pub.num}</button>`;
         }).join("");
 
-        volumeStrip.querySelectorAll(".pub-vol-btn").forEach((btn) => {
+        volumeStrip.querySelectorAll(".yayin-cilt-buton").forEach((btn) => {
           btn.addEventListener("click", () => {
             selectPublication(Number(btn.getAttribute("data-index")));
           });
@@ -1703,10 +1703,10 @@
         const cat = currentLang === "en" ? pub.categoryLabelEn : pub.categoryLabel;
         const tldr = currentLang === "en" ? pub.tldrEn : pub.tldr;
         return `
-          <article class="pub-list-card isik-kart">
+          <article class="yayin-liste-kart isik-kart">
             <div>
               <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-                <span class="pub-list-num">N°${pub.num}</span>
+                <span class="yayin-liste-numara">N°${pub.num}</span>
                 <span class="bolum-rozet yazi-mono">${pub.badge} · ${pub.year}</span>
               </div>
               <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-1">${cat}</div>
@@ -1714,11 +1714,11 @@
               <div class="yazi-mono cok-kucuk-yazi soluk-yazi mb-2">${pub.authors}</div>
               <p class="small soluk-yazi mb-0">${tldr}</p>
             </div>
-            <div class="pub-list-actions">
-              <button type="button" class="btn birincil-buton btn-sm pub-list-read-btn" data-index="${idx}">
+            <div class="yayin-liste-eylemler">
+              <button type="button" class="btn birincil-buton btn-sm yayin-liste-oku-buton" data-index="${idx}">
                 <i class="bi bi-book-half me-1"></i> ${readLabel}
               </button>
-              <button type="button" class="btn kucuk-buton yazi-mono pub-list-apa-btn" data-index="${idx}">
+              <button type="button" class="btn kucuk-buton yazi-mono yayin-liste-apa-buton" data-index="${idx}">
                 <i class="bi bi-clipboard-check me-1"></i> ${copyLabel}
               </button>
             </div>
@@ -1726,14 +1726,14 @@
         `;
       }).join("");
 
-      listView.querySelectorAll(".pub-list-read-btn").forEach((btn) => {
+      listView.querySelectorAll(".yayin-liste-oku-buton").forEach((btn) => {
         btn.addEventListener("click", () => {
           selectPublication(Number(btn.getAttribute("data-index")));
           openBookReader();
         });
       });
 
-      listView.querySelectorAll(".pub-list-apa-btn").forEach((btn) => {
+      listView.querySelectorAll(".yayin-liste-apa-buton").forEach((btn) => {
         btn.addEventListener("click", async () => {
           const pub = PUBLICATIONS[Number(btn.getAttribute("data-index"))];
           if (!pub) return;

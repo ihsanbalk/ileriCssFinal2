@@ -1257,6 +1257,64 @@
         </div>
       </div>
     </section>
+
+    <section id="publications" class="sayfa-bolum sayfa-bolum-alternatif" data-folio="VI">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3 yukari-belir">
+          <div class="col-lg-7">
+            <span class="bolum-etiketi yazi-mono" data-i18n="pub.tag">BİLİMSEL YAYINLAR</span>
+            <h2 class="bolum-basligi yazi-syne mb-1" data-i18n="pub.title">Yayınlar, Bildiriler ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Yüksek Lisans Tezi</span></h2>
+            <p class="bolum-alt-baslik mb-2" data-i18n="pub.sub">Yayın kapağını seçerek özet, metodoloji ve APA atıf bilgilerini inceleyebilirsiniz.</p>
+            <a href="yayinlar.html" class="editoryal-devam-link yazi-mono">
+              <span data-i18n="pub.fullArchive">Tam Yayın Arşivini Görüntüle</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+          <div class="col-lg-5">
+            <div class="akademik-gosterge-kutu d-flex justify-content-between align-items-center p-3 rounded-3">
+              <div>
+                <div class="yazi-mono small altin-yazi" data-i18n="pub.scholarTag">GOOGLE AKADEMİK GÖSTERGELERİ</div>
+                <div class="d-flex gap-3 mt-1 yazi-mono small">
+                  <span><span data-i18n="pub.citations">Atıf</span>: <strong class="uyumlu-yazi">6</strong></span>
+                  <span>h-index: <strong class="camgobegi-yazi">2</strong></span>
+                  <span>i10-index: <strong>0</strong></span>
+                </div>
+              </div>
+              <a href="https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr" target="_blank" rel="noopener noreferrer" class="btn kucuk-buton yazi-mono">
+                <span data-i18n="pub.profileBtn">Profil</span> <i class="bi bi-box-arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="d-flex flex-column flex-xl-row justify-content-between align-items-xl-center gap-3 mb-4">
+          <div class="d-flex flex-wrap gap-2" id="pubFilterGroup" role="tablist" aria-label="Yayın Kategorileri">
+            <button type="button" class="btn filtre-buton active" data-filter="all" data-i18n="pub.fAll">Tümü <span class="yazi-mono ms-1">[8]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="rail" data-i18n="pub.fRail">Raylı Sistemler <span class="yazi-mono ms-1">[3]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="geometry" data-i18n="pub.fGeo">Trafik &amp; Geometri <span class="yazi-mono ms-1">[3]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="materials" data-i18n="pub.fMat">Malzeme <span class="yazi-mono ms-1">[1]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="thesis" data-i18n="pub.fThesis">YSA Tezi <span class="yazi-mono ms-1">[1]</span></button>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="yayin-gorunum-secici" role="group" aria-label="Yayın Görünüm Modu">
+              <button type="button" class="yayin-gorunum-buton active yazi-mono" id="pubViewBookBtn" aria-pressed="true">
+                <i class="bi bi-book me-1"></i><span data-i18n="pub.viewBook">3B Kitap</span>
+              </button>
+              <button type="button" class="yayin-gorunum-buton yazi-mono" id="pubViewListBtn" aria-pressed="false">
+                <i class="bi bi-list-ul me-1"></i><span data-i18n="pub.viewList">Akademik Liste</span>
+              </button>
+            </div>
+            <div class="d-flex flex-wrap gap-1 yazi-mono" id="pubVolumeStrip" aria-label="Cilt Seçimi">
+            </div>
+          </div>
+        </div>
+
+        <div class="kitap-sahne" id="codexBookStage">
+          <div id="codexPubListView" class="yayin-liste-gorunum d-none" aria-label="Akademik Yayın Listesi"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div class="modal fade proje-detay-pencere" id="projectDossierModal" tabindex="-1" aria-labelledby="cfModalTitle" aria-hidden="true">
