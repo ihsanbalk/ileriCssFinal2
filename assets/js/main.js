@@ -936,7 +936,7 @@
     const preloader = document.getElementById("preloader");
     const percentEl = document.getElementById("preloader-percent");
     const statusEl = document.getElementById("preloader-status");
-    const fillEl = document.getElementById("on-yukleyici-dolgu");
+    const fillEl = document.getElementById("preloader-fill");
     const skipBtn = document.getElementById("preloaderSkipBtn");
 
     if (!preloader) {
