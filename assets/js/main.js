@@ -1204,7 +1204,7 @@
         document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
-      const interactiveSelector = "a, button, .codex-3d-book, .stack-station-card, .coverflow-slide, .pub-list-card, .consilium-ledger-card";
+      const interactiveSelector = "a, button, .codex-3d-book, .stack-station-card, .coverflow-slide, .pub-list-card, .referans-kart";
       const textInputSelector = "input, textarea, select";
 
       document.addEventListener("mouseover", (e) => {
@@ -1548,7 +1548,7 @@
     let rafId = null;
 
     function tick() {
-      if (!isVisible || document.hidden || closedView?.classList.contains("is-hidden")) {
+      if (!isVisible || document.hidden || closedView?.classList.contains("gizli")) {
         rafId = null;
         return;
       }
@@ -1573,7 +1573,7 @@
     }
 
     function start() {
-      if (!rafId && isVisible && !document.hidden && !closedView?.classList.contains("is-hidden")) {
+      if (!rafId && isVisible && !document.hidden && !closedView?.classList.contains("gizli")) {
         rafId = requestAnimationFrame(tick);
       }
     }
@@ -1599,7 +1599,7 @@
     let activeIndex = 0;
     let viewMode = "book";
 
-    const filterButtons = document.querySelectorAll("#pubFilterGroup .btn-filter");
+    const filterButtons = document.querySelectorAll("#pubFilterGroup .filtre-buton");
     const volumeStrip = document.getElementById("pubVolumeStrip");
     const dotsWrap = document.getElementById("bookPaginationDots");
 
@@ -1800,12 +1800,12 @@
       readerView?.setAttribute("aria-hidden", "true");
 
       if (viewMode === "list") {
-        closedView?.classList.add("is-hidden");
+        closedView?.classList.add("gizli");
         listView?.classList.remove("d-none");
         renderListView();
       } else {
         listView?.classList.add("d-none");
-        closedView?.classList.remove("is-hidden");
+        closedView?.classList.remove("gizli");
         particlesCtrl?.resume();
       }
     }
@@ -1813,14 +1813,14 @@
     function openBookReader() {
       if (!readerView) return;
       const revealReader = () => {
-        closedView?.classList.add("is-hidden");
+        closedView?.classList.add("gizli");
         listView?.classList.add("d-none");
         readerView.classList.add("is-open");
         readerView.setAttribute("aria-hidden", "false");
         bookEl?.classList.remove("is-opening");
       };
 
-      if (viewMode === "book" && bookEl && !closedView?.classList.contains("is-hidden")) {
+      if (viewMode === "book" && bookEl && !closedView?.classList.contains("gizli")) {
         bookEl.classList.add("is-opening");
         setTimeout(revealReader, 380);
       } else {
@@ -1835,7 +1835,7 @@
       if (viewMode === "list") {
         listView?.classList.remove("d-none");
       } else {
-        closedView?.classList.remove("is-hidden");
+        closedView?.classList.remove("gizli");
         particlesCtrl?.resume();
       }
     }
@@ -2180,15 +2180,15 @@
 
     onLangChangeCallbacks.push(() => renderDomainDossier(activeDomainKey));
 
-    const filterButtons = document.querySelectorAll("#consultFilterGroup .btn-filter");
-    const items = document.querySelectorAll("#consultancyRegistry .consult-item");
+    const filterButtons = document.querySelectorAll("#consultFilterGroup .filtre-buton");
+    const items = document.querySelectorAll("#consultancyRegistry .referans-oge");
     const registryTrack = document.getElementById("consultancyRegistry");
     const prevBtn = document.getElementById("registryPrevBtn");
     const nextBtn = document.getElementById("registryNextBtn");
     const progressFill = document.getElementById("registryProgressFill");
 
     function getVisibleRegistryCards() {
-      return Array.from(items).filter((el) => !el.classList.contains("is-hidden"));
+      return Array.from(items).filter((el) => !el.classList.contains("gizli"));
     }
 
     function scrollByCards(delta) {
@@ -2249,13 +2249,13 @@
         isDown = true;
         startX = e.pageX - registryTrack.offsetLeft;
         scrollStartLeft = registryTrack.scrollLeft;
-        registryTrack.classList.add("is-dragging");
+        registryTrack.classList.add("surukleniyor");
       });
 
       const stopDrag = () => {
         if (!isDown) return;
         isDown = false;
-        registryTrack.classList.remove("is-dragging");
+        registryTrack.classList.remove("surukleniyor");
       };
 
       registryTrack.addEventListener("mouseup", stopDrag);
@@ -2289,7 +2289,7 @@
         items.forEach((item) => {
           const cat = item.getAttribute("data-consult-cat");
           const visible = filter === "all" || cat === filter;
-          item.classList.toggle("is-hidden", !visible);
+          item.classList.toggle("gizli", !visible);
         });
 
         if (registryTrack) {
@@ -2642,7 +2642,7 @@
       }
       if (modalImpact) modalImpact.textContent = proj.impact;
       if (modalTags) {
-        modalTags.innerHTML = proj.tags.map((t) => `<span class="spec-pill">${t}</span>`).join("");
+        modalTags.innerHTML = proj.tags.map((t) => `<span class="ozellik-etiket">${t}</span>`).join("");
       }
       bsModal?.show();
     }
@@ -2686,7 +2686,7 @@
         if (detailPartner) detailPartner.textContent = proj.partner;
         if (detailDesc) detailDesc.textContent = proj.desc;
         if (detailTags) {
-          detailTags.innerHTML = proj.tags.map((tag) => `<span class="spec-pill">${tag}</span>`).join("");
+          detailTags.innerHTML = proj.tags.map((tag) => `<span class="ozellik-etiket">${tag}</span>`).join("");
         }
       };
 
