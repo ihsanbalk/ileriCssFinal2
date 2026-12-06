@@ -1183,25 +1183,25 @@
       window.addEventListener("mousemove", (e) => {
         mx = e.clientX;
         my = e.clientY;
-        if (!document.body.classList.contains("cursor-visible")) {
+        if (!document.body.classList.contains("imlec-gorunur")) {
           cx = mx;
           cy = my;
-          document.body.classList.add("cursor-visible");
+          document.body.classList.add("imlec-gorunur");
         }
         dot.style.transform = `translate3d(${mx}px, ${my}px, 0) translate(-50%, -50%)`;
         if (!cursorRaf) cursorRaf = requestAnimationFrame(tickCursor);
       });
 
       window.addEventListener("mousedown", () => {
-        document.body.classList.add("cursor-down");
+        document.body.classList.add("imlec-basili");
       });
 
       window.addEventListener("mouseup", () => {
-        document.body.classList.remove("cursor-down");
+        document.body.classList.remove("imlec-basili");
       });
 
       document.addEventListener("mouseleave", () => {
-        document.body.classList.remove("cursor-visible", "cursor-hover", "cursor-down", "cursor-text");
+        document.body.classList.remove("imlec-gorunur", "imlec-uzerinde", "imlec-basili", "imlec-yazi");
       });
 
       const interactiveSelector = "a, button, .codex-3d-book, .stack-station-card, .coverflow-slide, .pub-list-card, .consilium-ledger-card";
@@ -1209,16 +1209,16 @@
 
       document.addEventListener("mouseover", (e) => {
         if (e.target.closest?.(textInputSelector)) {
-          document.body.classList.add("cursor-text");
+          document.body.classList.add("imlec-yazi");
         } else if (e.target.closest?.(interactiveSelector)) {
-          document.body.classList.add("cursor-hover");
+          document.body.classList.add("imlec-uzerinde");
         }
       });
       document.addEventListener("mouseout", (e) => {
         if (e.target.closest?.(textInputSelector)) {
-          document.body.classList.remove("cursor-text");
+          document.body.classList.remove("imlec-yazi");
         } else if (e.target.closest?.(interactiveSelector)) {
-          document.body.classList.remove("cursor-hover");
+          document.body.classList.remove("imlec-uzerinde");
         }
       });
     }
