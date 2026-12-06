@@ -2977,3 +2977,21 @@ body {
   border-left-color: #d6b159;
   color: #d4cab8;
 }
+
+#consultancyBriefAnchor {
+  position: relative;
+}
+
+.danismanlik-basvuru-serit {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 20px;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+}
+
+[data-codex-theme="obsidian"] .danismanlik-basvuru-serit {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
