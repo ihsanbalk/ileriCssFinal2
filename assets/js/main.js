@@ -1020,7 +1020,7 @@
   }
 
   function initMetricsCounters() {
-    const counters = Array.from(document.querySelectorAll(".counter[data-target]"));
+    const counters = Array.from(document.querySelectorAll(".sayac[data-target]"));
     if (!counters.length) return;
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1047,7 +1047,7 @@
       });
     }
 
-    const ledger = document.querySelector(".hero-metrics-ledger");
+    const ledger = document.querySelector(".hero-metrik-defter");
     if (!ledger || !("IntersectionObserver" in window)) {
       animateAll();
       return;
