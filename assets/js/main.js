@@ -1415,7 +1415,7 @@
   }
 
   function initAboutSchematic() {
-    const buttons = Array.from(document.querySelectorAll(".schematic-mode-btn"));
+    const buttons = Array.from(document.querySelectorAll(".sema-mod-buton"));
     const groupLub = document.getElementById("schematicGroupLubrication");
     const groupAnn = document.getElementById("schematicGroupAnn");
     const stat1 = document.getElementById("schematicStat1");
