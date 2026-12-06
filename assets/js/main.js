@@ -936,7 +936,7 @@
     const preloader = document.getElementById("preloader");
     const percentEl = document.getElementById("preloader-percent");
     const statusEl = document.getElementById("preloader-status");
-    const fillEl = document.getElementById("preloader-fill");
+    const fillEl = document.getElementById("on-yukleyici-dolgu");
     const skipBtn = document.getElementById("preloaderSkipBtn");
 
     if (!preloader) {
@@ -1353,7 +1353,7 @@
         navbar.classList.toggle("kaydirildi", scrollY >= heroLimit);
       }
       if (backToTopBtn) {
-        backToTopBtn.classList.toggle("is-visible", scrollY > 460);
+        backToTopBtn.classList.toggle("gorunur", scrollY > 460);
       }
       if (bttCircle) {
         bttCircle.style.strokeDashoffset = String(circumference * (1 - ratio));
@@ -1397,20 +1397,20 @@
       sections.forEach((sec) => spyObserver.observe(sec));
     }
 
-    const revealEls = Array.from(document.querySelectorAll(".reveal-up"));
+    const revealEls = Array.from(document.querySelectorAll(".yukari-belir"));
     if (revealEls.length && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       document.body.classList.add("js-reveal-ready");
       const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
+            entry.target.classList.add("gorunur");
             revealObserver.unobserve(entry.target);
           }
         });
       }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
       revealEls.forEach((el) => revealObserver.observe(el));
     } else {
-      revealEls.forEach((el) => el.classList.add("is-visible"));
+      revealEls.forEach((el) => el.classList.add("gorunur"));
     }
   }
 
