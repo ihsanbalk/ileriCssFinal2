@@ -4278,3 +4278,477 @@ body {
   display: inline-flex;
   align-items: center;
 }
+
+#codexBookClosed {
+  position: relative;
+}
+
+.kitap-kapali-gorunum {
+  position: relative;
+  min-height: 590px;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 22px;
+  background: radial-gradient(circle at 60% 48%, rgba(140, 100, 25, 0.12), rgba(250, 244, 232, 0.94) 72%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem 2.25rem;
+  overflow: hidden;
+  transition: opacity 0.4s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kitap-kapali-gorunum.gizli {
+  display: none;
+}
+
+[data-codex-theme="obsidian"] .kitap-kapali-gorunum {
+  border-color: rgba(214, 177, 89, 0.24);
+  background: radial-gradient(circle at 60% 48%, rgba(140, 100, 25, 0.12), rgba(33, 28, 24, 0.90) 72%);
+}
+
+#book-particles-canvas {
+  pointer-events: none;
+}
+
+.kitap-parcacik-tuval {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.kitap-kontrol-alani {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 3.5rem);
+}
+
+#prevBookBtn {
+  flex-shrink: 0;
+}
+
+#nextBookBtn {
+  flex-shrink: 0;
+}
+
+.kitap-yon-buton {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  background: #faf4e8;
+  color: #1f1711;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kitap-yon-buton:hover {
+  border-color: #9c711c;
+  background: #9c711c;
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+[data-codex-theme="obsidian"] .kitap-yon-buton {
+  border-color: rgba(214, 177, 89, 0.24);
+  background: #211c18;
+  color: #f3ead6;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+[data-codex-theme="obsidian"] .kitap-yon-buton:hover {
+  border-color: #d6b159;
+  background: #d6b159;
+  color: #14110f;
+}
+
+.kitap-ucboyut-sahne {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  perspective: 1900px;
+}
+
+#codex3DBook {
+  position: relative;
+}
+
+.kitap-ucboyut {
+  position: relative;
+  width: clamp(290px, 34vw, 365px);
+  height: clamp(395px, 46vw, 475px);
+  transform-style: preserve-3d;
+  cursor: pointer;
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kitap-ucboyut:hover {
+  transform: rotateY(-8deg) rotateX(2deg) translateY(-6px);
+}
+
+.kitap-ucboyut:focus-visible {
+  outline: 2px solid #6e553b;
+  outline-offset: 8px;
+  border-radius: 16px;
+}
+
+[data-codex-theme="obsidian"] .kitap-ucboyut:focus-visible {
+  outline-color: #cfc3ae;
+}
+
+.kitap-ucboyut.aciliyor .kitap-on-kapak {
+  transform: rotateY(-122deg);
+}
+
+.kitap-ucboyut.aciliyor .kitap-ic-sayfa {
+  opacity: 1;
+  transform: translateZ(4px) scale(1.03);
+}
+
+.kitap-ic-sayfa {
+  position: absolute;
+  inset: 8px 10px 8px 12px;
+  background: #faf4e8;
+  color: #1f1711;
+  border-radius: 6px 14px 14px 6px;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  padding: 2rem 1.5rem;
+  opacity: 0.9;
+  transform: translateZ(-2px);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s;
+  z-index: 1;
+}
+
+[data-codex-theme="obsidian"] .kitap-ic-sayfa {
+  background: #211c18;
+  color: #f3ead6;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+#bookInnerMeta {
+  display: block;
+}
+
+.ic-sayfa-ust-bilgi {
+  font-size: 0.62rem;
+  color: #9c711c;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+[data-codex-theme="obsidian"] .ic-sayfa-ust-bilgi {
+  color: #d6b159;
+}
+
+#bookInnerTitle {
+  display: block;
+}
+
+.ic-sayfa-baslik {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.ic-sayfa-satirlar span {
+  display: block;
+  height: 7px;
+  background: rgba(156, 113, 28, 0.26);
+  border-radius: 4px;
+  margin-bottom: 0.65rem;
+}
+
+[data-codex-theme="obsidian"] .ic-sayfa-satirlar span {
+  background: rgba(214, 177, 89, 0.24);
+}
+
+.ic-sayfa-satirlar span:nth-child(even) {
+  width: 82%;
+}
+
+.ic-sayfa-satirlar span:last-child {
+  width: 58%;
+}
+
+.kitap-sayfa-kenari {
+  position: absolute;
+  top: 7px;
+  bottom: 7px;
+  right: -13px;
+  left: 16px;
+  border-radius: 6px 18px 18px 6px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #ede1c9 0px,
+      #ede1c9 2px,
+      rgba(0, 0, 0, 0.28) 3px
+    );
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  box-shadow:
+    8px 14px 36px rgba(0, 0, 0, 0.28),
+    2px 4px 0 rgba(0, 0, 0, 0.14);
+  z-index: 2;
+  overflow: hidden;
+}
+
+[data-codex-theme="obsidian"] .kitap-sayfa-kenari {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #cfc3ae 0px,
+      #cfc3ae 2px,
+      rgba(0, 0, 0, 0.28) 3px
+    );
+}
+
+.kitap-parmak-oyugu {
+  position: absolute;
+  right: -1px;
+  top: 48%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 58px;
+  background: #14110e;
+  border-radius: 50% 0 0 50%;
+  box-shadow: inset 3px 0 6px rgba(0, 0, 0, 0.55);
+}
+
+[data-codex-theme="obsidian"] .kitap-parmak-oyugu {
+  background: #10141b;
+}
+
+.kitap-on-kapak {
+  position: absolute;
+  inset: 0;
+  border-radius: 7px 18px 18px 7px;
+  background-color: #261b12;
+  color: #f3ead6;
+  border: 1px solid rgba(214, 177, 89, 0.35);
+  padding: 1.55rem 1.65rem 1.35rem 2.1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform-origin: left center;
+  transform: rotateY(0deg);
+  transition: transform 0.72s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s;
+  box-shadow:
+    inset 16px 0 24px rgba(0, 0, 0, 0.26),
+    0 24px 48px rgba(0, 0, 0, 0.34);
+  backface-visibility: hidden;
+  z-index: 4;
+  overflow: hidden;
+}
+
+[data-codex-theme="obsidian"] .kitap-on-kapak {
+  background-color: #241c15;
+  border-color: rgba(214, 177, 89, 0.36);
+}
+
+.kitap-sirt-olugu {
+  position: absolute;
+  left: 16px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, transparent, rgba(212, 175, 55, 0.42), transparent);
+}
+
+.kitap-kapak-oyugu {
+  position: absolute;
+  right: -13px;
+  top: 48%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(214, 177, 89, 0.35);
+}
+
+[data-codex-theme="obsidian"] .kitap-kapak-oyugu {
+  border-color: rgba(214, 177, 89, 0.36);
+}
+
+.kitap-kapak-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.59rem;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  color: rgba(243, 234, 214, 0.68);
+}
+
+#bookCoverSectionTag {
+  display: inline-block;
+}
+
+#bookCoverActiveCategory {
+  display: inline-block;
+}
+
+.kitap-kapak-govde {
+  display: block;
+}
+
+#bookCoverNumber {
+  display: block;
+}
+
+.kitap-kapak-numara {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(4.8rem, 7.8vw, 6.5rem);
+  font-weight: 800;
+  line-height: 0.86;
+  letter-spacing: -0.05em;
+  color: #f3ead6;
+  margin-bottom: 0.85rem;
+}
+
+#bookCoverTitle {
+  display: -webkit-box;
+}
+
+.kitap-kapak-baslik {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.96rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #f3ead6;
+  margin-bottom: 0.45rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#bookCoverAuthors {
+  margin-bottom: 0;
+}
+
+.kitap-kapak-yazarlar {
+  font-size: 0.67rem;
+  color: rgba(243, 234, 214, 0.68);
+  margin-bottom: 0;
+}
+
+.kitap-kapak-alt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(214, 177, 89, 0.35);
+  font-size: 0.6rem;
+}
+
+[data-codex-theme="obsidian"] .kitap-kapak-alt {
+  border-top-color: rgba(214, 177, 89, 0.36);
+}
+
+#bookCoverBadge {
+  display: inline-block;
+}
+
+.kitap-kapak-rozet {
+  border: 1px solid rgba(214, 177, 89, 0.35);
+  padding: 0.16rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  color: #d4af37;
+}
+
+[data-codex-theme="obsidian"] .kitap-kapak-rozet {
+  color: #d6b159;
+  background: rgba(214, 177, 89, 0.12);
+  border-color: rgba(214, 177, 89, 0.36);
+}
+
+#bookCoverDate {
+  display: inline-block;
+}
+
+.kitap-kapak-tarih {
+  color: rgba(243, 234, 214, 0.68);
+  white-space: nowrap;
+  text-align: right;
+}
+
+#openBookPillBtn {
+  cursor: pointer;
+}
+
+.kitap-ac-buton {
+  margin-top: 1.35rem;
+  background: linear-gradient(135deg, #b8892b, #8f6617);
+  color: #faf4e8;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.45rem 1.05rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  box-shadow: 0 10px 24px rgba(143, 102, 23, 0.34);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s;
+}
+
+.kitap-ac-buton:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(143, 102, 23, 0.46);
+}
+
+#bookPaginationDots {
+  display: flex;
+}
+
+.kitap-sayfa-noktalari {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.kitap-nokta {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  background: #faf4e8;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.kitap-nokta.active {
+  width: 28px;
+  border-radius: 99px;
+  background: #9c711c;
+  border-color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .kitap-nokta {
+  border-color: rgba(214, 177, 89, 0.24);
+  background: #211c18;
+}
+
+[data-codex-theme="obsidian"] .kitap-nokta.active {
+  background: #d6b159;
+  border-color: #d6b159;
+}
