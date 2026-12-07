@@ -777,13 +777,50 @@ body {
 
 .hero-imza-svg {
   position: absolute;
-  top: 46%;
+  top: 52%;
   left: 50%;
   width: min(98vw, 1520px);
   height: auto;
   transform: translate(-50%, -50%);
-  z-index: 1;
+  z-index: 4;
   pointer-events: none;
+}
+
+.imza-yazi-parilti {
+  font-family: "Caveat", "Cormorant Garamond", cursive;
+  font-size: 132px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.045em;
+  fill: none;
+  stroke: rgba(243, 234, 214, 0.92);
+  stroke-width: 14px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  filter: blur(4px);
+}
+
+[data-codex-theme="obsidian"] .imza-yazi-parilti {
+  stroke: rgba(20, 17, 15, 0.90);
+}
+
+.imza-yazi-ana {
+  font-family: "Caveat", "Cormorant Garamond", cursive;
+  font-size: 132px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.045em;
+  fill: #7f5712;
+  stroke: rgba(243, 234, 214, 0.86);
+  stroke-width: 5px;
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+[data-codex-theme="obsidian"] .imza-yazi-ana {
+  fill: #e6c46f;
+  stroke: rgba(20, 17, 15, 0.86);
 }
 
 .imza-cizgi-parilti {
@@ -799,24 +836,24 @@ body {
 }
 
 .imza-cizgi-ana {
-  stroke: rgba(156, 113, 28, 0.46);
+  stroke: rgba(156, 113, 28, 0.78);
   stroke-width: 3.1;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 [data-codex-theme="obsidian"] .imza-cizgi-ana {
-  stroke: rgba(214, 177, 89, 0.44);
+  stroke: rgba(214, 177, 89, 0.82);
 }
 
 .imza-cizgi-alt {
-  stroke: rgba(156, 113, 28, 0.36);
+  stroke: rgba(156, 113, 28, 0.62);
   stroke-width: 1.85;
   stroke-linecap: round;
 }
 
 [data-codex-theme="obsidian"] .imza-cizgi-alt {
-  stroke: rgba(214, 177, 89, 0.36);
+  stroke: rgba(214, 177, 89, 0.66);
 }
 
 #heroSigNib {
@@ -915,7 +952,7 @@ body {
   z-index: 6;
   border-top: 1px solid rgba(156, 113, 28, 0.24);
   background: #f3ead6;
-  padding: 1.15rem 0 0.5rem;
+  padding: 1.35rem 0 1.35rem;
 }
 
 [data-codex-theme="obsidian"] .hero-editoryal-serit {
@@ -928,7 +965,7 @@ body {
   justify-content: space-between;
   align-items: flex-end;
   gap: 1.5rem 2.5rem;
-  padding-bottom: 0.75rem;
+  padding-bottom: 0;
 }
 
 .hero-editoryal-metin {
@@ -5637,8 +5674,8 @@ body {
   }
 
   .hero-imza-svg {
-    width: 122vw;
-    top: 44%;
+    width: 100vw;
+    top: 56%;
   }
 
   .hero-portre-sahne {
@@ -5883,6 +5920,11 @@ body {
 
   .hero-imza-svg .imza-cizgi-ana {
     stroke: rgba(140, 100, 25, 0.35) !important;
+  }
+
+  .hero-imza-svg .imza-yazi-ana {
+    fill: #111111 !important;
+    stroke: #ffffff !important;
   }
 
   body {

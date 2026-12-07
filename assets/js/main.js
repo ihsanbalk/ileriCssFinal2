@@ -2865,9 +2865,13 @@
     );
     const nibDot = document.getElementById("heroSigNib");
     const nibHalo = document.getElementById("heroSigNibHalo");
+    const clipRect = document.getElementById("heroSigTextClipRect");
     if (!segPaths.length) return { play: () => {} };
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (clipRect) {
+      clipRect.setAttribute("width", prefersReducedMotion ? "1440" : "0");
+    }
     const lengths = segPaths.map((p) => {
       try {
         return p.getTotalLength();
@@ -2899,6 +2903,7 @@
       hasPlayed = true;
 
       if (prefersReducedMotion) {
+        if (clipRect) clipRect.setAttribute("width", "1440");
         svg.classList.add("cizildi");
         return;
       }
@@ -2907,19 +2912,26 @@
         window.requestAnimationFrame(() => {
           window.setTimeout(() => {
             const windows = [
-              { start: 0, end: 620 },
-              { start: 580, end: 1300 },
-              { start: 1240, end: 1860 },
-              { start: 1780, end: 2350 }
+              { start: 1050, end: 1850 },
+              { start: 1650, end: 2250 }
             ];
-            const totalDuration = 2350;
+            const totalDuration = 2250;
+            const textDuration = 1350;
             const startTime = performance.now();
             svg.classList.add("yaziliyor");
 
             function frame(now) {
               const elapsed = now - startTime;
+              const textRaw = Math.min(Math.max(elapsed / textDuration, 0), 1);
+              const textEased = easeInOutCubic(textRaw);
+
+              if (clipRect) {
+                clipRect.setAttribute("width", (1440 * textEased).toFixed(1));
+              }
+
               let activeIdx = 0;
               let activeRatio = 0;
+              let segActive = false;
 
               segPaths.forEach((p, idx) => {
                 const win = windows[idx] || { start: idx * 550, end: (idx + 1) * 550 };
@@ -2934,31 +2946,46 @@
                 }
 
                 if (raw > 0 && (raw < 1 || idx === segPaths.length - 1)) {
+                  segActive = true;
                   activeIdx = idx;
                   activeRatio = eased;
                 }
               });
 
-              const activePath = segPaths[activeIdx];
-              if (activePath && typeof activePath.getPointAtLength === "function") {
-                try {
-                  const pt = activePath.getPointAtLength(activeRatio * lengths[activeIdx]);
-                  if (nibDot) {
-                    nibDot.setAttribute("cx", pt.x.toFixed(1));
-                    nibDot.setAttribute("cy", pt.y.toFixed(1));
-                  }
-                  if (nibHalo) {
-                    nibHalo.setAttribute("cx", pt.x.toFixed(1));
-                    nibHalo.setAttribute("cy", pt.y.toFixed(1));
-                  }
-                } catch {
+              if (segActive) {
+                const activePath = segPaths[activeIdx];
+                if (activePath && typeof activePath.getPointAtLength === "function") {
+                  try {
+                    const pt = activePath.getPointAtLength(activeRatio * lengths[activeIdx]);
+                    if (nibDot) {
+                      nibDot.setAttribute("cx", pt.x.toFixed(1));
+                      nibDot.setAttribute("cy", pt.y.toFixed(1));
+                    }
+                    if (nibHalo) {
+                      nibHalo.setAttribute("cx", pt.x.toFixed(1));
+                      nibHalo.setAttribute("cy", pt.y.toFixed(1));
+                    }
+                  } catch {
 
+                  }
+                }
+              } else {
+                const textX = 160 + textEased * 1120;
+                const textY = 342 - textEased * 34;
+                if (nibDot) {
+                  nibDot.setAttribute("cx", textX.toFixed(1));
+                  nibDot.setAttribute("cy", textY.toFixed(1));
+                }
+                if (nibHalo) {
+                  nibHalo.setAttribute("cx", textX.toFixed(1));
+                  nibHalo.setAttribute("cy", textY.toFixed(1));
                 }
               }
 
               if (elapsed < totalDuration) {
                 window.requestAnimationFrame(frame);
               } else {
+                if (clipRect) clipRect.setAttribute("width", "1440");
                 segPaths.forEach((p, idx) => {
                   p.style.strokeDashoffset = "0";
                   if (glowPaths[idx]) glowPaths[idx].style.strokeDashoffset = "0";

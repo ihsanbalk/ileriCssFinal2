@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -147,6 +147,7 @@
   </nav>
 
   <header id="hero" class="hero-alani position-relative" data-folio="I">
+    <h1 class="visually-hidden">Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi</h1>
     <canvas id="vitruvian-canvas" aria-hidden="true"></canvas>
 
     <div class="hero-sahne-vigneti" aria-hidden="true"></div>
@@ -171,19 +172,22 @@
     </div>
 
     <div class="hero-imza-arka-plan" id="heroKineticStage">
-      <svg id="heroSignatureSvg" class="hero-imza-svg" viewBox="0 0 1440 460" fill="none" aria-hidden="true">
-        <path class="imza-cizgi-parilti" data-sig-glow="1" d="M 42 322 C 96 154, 184 52, 212 246 C 220 296, 134 260, 82 244 C 194 192, 332 148, 444 152" />
-        <path class="imza-cizgi-parilti" data-sig-glow="2" d="M 444 152 C 478 154, 476 228, 526 176 C 566 134, 582 224, 636 170 C 682 124, 722 226, 788 158 C 846 98, 892 52, 916 254" />
-        <path class="imza-cizgi-parilti" data-sig-glow="3" d="M 842 194 C 934 162, 1024 130, 1082 184 C 1122 222, 1152 128, 1208 172 C 1258 212, 1302 120, 1366 164 C 1394 182, 1410 146, 1424 126" />
-        <path class="imza-cizgi-parilti" data-sig-glow="4" d="M 158 358 Q 736 270, 1362 296" />
-
-        <path class="imza-cizgi-ana" data-sig-seg="1" d="M 42 322 C 96 154, 184 52, 212 246 C 220 296, 134 260, 82 244 C 194 192, 332 148, 444 152" />
-        <path class="imza-cizgi-ana" data-sig-seg="2" d="M 444 152 C 478 154, 476 228, 526 176 C 566 134, 582 224, 636 170 C 682 124, 722 226, 788 158 C 846 98, 892 52, 916 254" />
-        <path class="imza-cizgi-ana" data-sig-seg="3" d="M 842 194 C 934 162, 1024 130, 1082 184 C 1122 222, 1152 128, 1208 172 C 1258 212, 1302 120, 1366 164 C 1394 182, 1410 146, 1424 126" />
-        <path class="imza-cizgi-alt" data-sig-seg="4" d="M 158 358 Q 736 270, 1362 296" />
-
-        <circle id="heroSigNibHalo" class="imza-kalem-hale" cx="42" cy="322" r="15" />
-        <circle id="heroSigNib" class="imza-kalem-nokta" cx="42" cy="322" r="4.2" />
+      <svg id="heroSignatureSvg" class="hero-imza-svg" viewBox="0 0 1440 460" fill="none" role="img" aria-label="ALİSAMETAYVAZ imzası">
+        <defs>
+          <clipPath id="imzaYaziKirp">
+            <rect id="heroSigTextClipRect" x="0" y="0" width="1440" height="460" />
+          </clipPath>
+        </defs>
+        <g clip-path="url(#imzaYaziKirp)">
+          <text class="imza-yazi-parilti" x="720" y="348" text-anchor="middle" transform="rotate(-2.2 720 348)">ALİSAMETAYVAZ</text>
+          <text class="imza-yazi-ana" x="720" y="348" text-anchor="middle" transform="rotate(-2.2 720 348)">ALİSAMETAYVAZ</text>
+        </g>
+        <path class="imza-cizgi-parilti" data-sig-glow="1" d="M 150 396 Q 720 344, 1295 362" />
+        <path class="imza-cizgi-parilti" data-sig-glow="2" d="M 390 412 Q 740 382, 1085 390" />
+        <path class="imza-cizgi-ana" data-sig-seg="1" d="M 150 396 Q 720 344, 1295 362" />
+        <path class="imza-cizgi-alt" data-sig-seg="2" d="M 390 412 Q 740 382, 1085 390" />
+        <circle id="heroSigNibHalo" class="imza-kalem-hale" cx="150" cy="396" r="15" />
+        <circle id="heroSigNib" class="imza-kalem-nokta" cx="150" cy="396" r="4.2" />
       </svg>
 
       <div class="hero-portre-sahne" id="heroPortraitFigure">
@@ -213,14 +217,6 @@
             </a>
           </div>
         </div>
-      </div>
-
-      <div class="hero-isim-kapsayici hero-animasyon-3">
-        <h1 class="hero-dev-isim yazi-ronesans fst-italic mb-0">
-          <span class="hero-satir-maske">
-            <span class="hero-satir-ic">Ali Samet Ayvaz</span>
-          </span>
-        </h1>
       </div>
     </div>
   </header>
