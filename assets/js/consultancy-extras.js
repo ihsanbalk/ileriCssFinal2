@@ -199,20 +199,29 @@
       "map.legendMed": "Orta",
       "map.legendHigh": "Çok",
       "map.note": "Haritadaki baloncukların üzerine gelerek proje sayısını, tıklayarak il bazlı danışmanlık özetini inceleyebilirsiniz.",
-      "ai.tag": "YAPAY ZEKÂ İLE KONUŞ",
-      "ai.title": "Bana sor; yapay zekâ versiyonum cevaplasın.",
-      "ai.desc": "Akademik yayınlarım, SAMULAŞ raylı sistem saha tecrübem, Samsun Büyükşehir ulaşım ana planları ve Samsun Üniversitesi TTO sanayi danışmanlığı birikimim üzerine yapılandırılmış dijital asistan. Her soruya kendi çalışma yaklaşımımla kaynak ve yöntem göstererek yanıt verir.",
-      "ai.askBtn": "YapayAliSamet'e Sor",
-      "ai.assistantName": "YapayAliSamet",
-      "ai.assistantSub": "Öğr. Gör. Ali Samet Ayvaz'ın akademik ve saha birikimine dayalı yapay zekâ asistanı",
-      "ai.disclaimer": "Bu asistan, Öğr. Gör. Ali Samet Ayvaz'ın akademik yayınları, ders müfredatları ve TTO sanayi danışmanlığı yaklaşımı temelinde bilgilendirme sağlar; resmi sözleşme veya kurumsal beyan yerine geçmez.",
-      "ai.chip1": "Proje İlerleyişi & Büyüme",
-      "ai.chip2": "Kurp Yağlama & Raylı Sistem",
-      "ai.chip3": "TÜBİTAK 1831 & TTO",
-      "ai.chip4": "YSA Trafik Modeli",
-      "ai.placeholder": "Sorunuzu yazın... (Enter ile gönderin, Shift+Enter yeni satır)",
-      "ai.sendBtn": "Gönder",
-      "ai.caption": "YapayAliSamet'e sorulmuş örnek bir soru ve verdiği cevap."
+      "wa.tag": "ETKİLEŞİMLİ SOHBET STÜDYOSU",
+      "wa.title": "YapayAliSamet ile Anlık Danışmanlık Sohbeti",
+      "wa.sub": "Akademik yayınlarım, SAMULAŞ raylı sistem tecrübem, Samsun Büyükşehir ulaşım ana planları ve TTO sanayi danışmanlığı yaklaşımım hakkında doğrudan mesaj gönderin.",
+      "wa.sidebarTitle": "Danışmanlık Kanalları",
+      "wa.online": "çevrimiçi · Akademik & TTO Asistanı",
+      "wa.typing": "yazıyor...",
+      "wa.today": "BUGÜN",
+      "wa.notice": "Bu sohbet, Öğr. Gör. Ali Samet Ayvaz'ın akademik arşivi ve TTO danışmanlık metodolojisine göre yanıt üretir; resmi sözleşme yerine geçmez.",
+      "wa.resetTitle": "Sohbeti Sıfırla",
+      "wa.contactTitle": "Resmi Başvuru Formuna Git",
+      "wa.officialLink": "Resmi Talep & NDA Başvurusu",
+      "wa.t1Title": "Proje İlerleyişi & Büyüme",
+      "wa.t1Prev": "WBS, darboğaz analizi, kapasite artışı",
+      "wa.t2Title": "Kurp Yağlama & Raylı Sistem",
+      "wa.t2Prev": "SAMULAŞ, 1435 mm üstyapı ve triboloji",
+      "wa.t3Title": "TÜBİTAK 1831 & TTO Süreci",
+      "wa.t3Prev": "NDA protokolü, Öz İnan Asansör",
+      "wa.t4Title": "YSA Trafik Gecikme Modeli",
+      "wa.t4Prev": "OMÜ tezi, MLP kavşak analitiği",
+      "wa.t5Title": "EU COST & METAL 2026",
+      "wa.t5Prev": "BOPALiM, Ti-6Al-4V ve akademik yayınlar",
+      "wa.placeholder": "Bir mesaj yazın... (Enter gönderir, Shift+Enter alt satır)",
+      "wa.sendAria": "Mesajı gönder"
     },
     en: {
       "map.tag": "GEOGRAPHIC CONSULTANCY FOOTPRINT",
@@ -228,20 +237,29 @@
       "map.legendMed": "Medium",
       "map.legendHigh": "High",
       "map.note": "Hover over bubbles to inspect engagement volume, or click any province marker for a sector summary.",
-      "ai.tag": "TALK WITH AI",
-      "ai.title": "Ask me; let my AI counterpart answer.",
-      "ai.desc": "A digital assistant structured around my scientific publications, SAMULAŞ rail systems field expertise, Samsun Metropolitan transportation master plans, and Samsun University TTO industrial consultancy methodology.",
-      "ai.askBtn": "Ask YapayAliSamet",
-      "ai.assistantName": "YapayAliSamet",
-      "ai.assistantSub": "AI assistant grounded in Lecturer Ali Samet Ayvaz's academic and field archive",
-      "ai.disclaimer": "This assistant provides informational answers based on Lecturer Ali Samet Ayvaz's academic publications, teaching curriculum, and TTO industrial consultancy methodology; it does not constitute an official contract.",
-      "ai.chip1": "Project Progress & Growth",
-      "ai.chip2": "Curve Lubrication & Rail",
-      "ai.chip3": "TÜBİTAK 1831 & TTO",
-      "ai.chip4": "ANN Traffic Modeling",
-      "ai.placeholder": "Write your question... (Press Enter to send, Shift+Enter for new line)",
-      "ai.sendBtn": "Send",
-      "ai.caption": "A sample question asked to YapayAliSamet and its response."
+      "wa.tag": "INTERACTIVE CHAT STUDIO",
+      "wa.title": "Instant Consultancy Chat with YapayAliSamet",
+      "wa.sub": "Send a direct message to explore my publications, SAMULAŞ light rail engineering, Samsun transport master plans, and Samsun University TTO industrial consultancy methodology.",
+      "wa.sidebarTitle": "Consultancy Channels",
+      "wa.online": "online · Academic & TTO Assistant",
+      "wa.typing": "typing...",
+      "wa.today": "TODAY",
+      "wa.notice": "Replies are generated from Lecturer Ali Samet Ayvaz's academic archive and TTO consultancy methodology; not a binding legal offer.",
+      "wa.resetTitle": "Reset Chat",
+      "wa.contactTitle": "Go to Official Inquiry Form",
+      "wa.officialLink": "Official Brief & NDA Terminal",
+      "wa.t1Title": "Project Progress & Growth",
+      "wa.t1Prev": "WBS, bottleneck audit, capacity scaling",
+      "wa.t2Title": "Curve Lubrication & Rail",
+      "wa.t2Prev": "SAMULAŞ, 1435 mm track & tribology",
+      "wa.t3Title": "TÜBİTAK 1831 & TTO Process",
+      "wa.t3Prev": "4-phase NDA protocol & Öz İnan case",
+      "wa.t4Title": "ANN Traffic Delay Model",
+      "wa.t4Prev": "OMU M.Sc. thesis, MLP analytics",
+      "wa.t5Title": "EU COST & METAL 2026",
+      "wa.t5Prev": "BOPALiM network & Ti-6Al-4V research",
+      "wa.placeholder": "Type a message... (Enter sends, Shift+Enter new line)",
+      "wa.sendAria": "Send message"
     }
   };
 
@@ -249,7 +267,7 @@
     tr: {
       soru: "Bir üretim firmasında proje ilerleyişi ve kapasite büyümesini akademik danışmanlıkla nasıl yönetirsiniz?",
       cevapParagraflar: [
-        "Bir şirkette büyümeyi ve proje ilerleyişini sürdürülebilir kılmak, sadece hedef koymakla değil, sahadaki gerçek darboğazları ölçülebilir mühendislik verisine dönüştürmekle mümkündür. Samsun Üniversitesi TTO bünyesinde verdiğim akademik danışmanlıklarda ilk adım olarak mevcut üretim hattını, iş paketlerini ve bakım-duruş kayıtlarını bilimsel bir çerçevede röntgenliyoruz.",
+        "Bir şirkette büyümeyi ve proje ilerleyişini sürdürülebilir kılmak, sadece hedef koymakla değil, sahadaki gerçek darboğazları ölçülebilir mühendislik verisine dönüştürmekle mümkündür. Samsun Üniversitesi TTO bünyesinde verdiğim akademik danışmanlıklarda ilk adım olarak mevcut üretim hattını, iş paketlerini ve bakım-duruş kayıtlarını bilimsel bir çerçevede inceliyoruz.",
         "Öncelikle projenin iş kırılım yapısını (WBS) ve faz bazlı kilometre taşlarını netleştiriyoruz. Haftalık veya aylık teknik inceleme toplantılarında tedarik, imalat ve kalite ekipleri arasındaki senkronizasyon kopukluklarını tespit ediyor; Öz İnan Asansör ve TÜBİTAK 1831 mentörlüğü çalışmalarımızda olduğu gibi enerji yoğunluğunu, çevrim sürelerini ve maliyet kayıplarını aşağı çeken somut iyileştirmeler kurguluyoruz.",
         "Süreç sonunda firma yalnızca tek seferlik bir proje teslimatı almaz; kendi mühendislik ekibinin devam ettirebileceği standart operasyon prosedürlerine (SOP), istatistiksel kalite kontrol göstergelerine (KPI) ve yeni pazarlara ölçeklenmeye hazır bir kurumsal altyapıya kavuşur."
       ]
@@ -368,11 +386,11 @@
       keywords: ["sehir", "harita", "nerede", "il", "bolge", "turkiye", "karadeniz", "map", "city", "cities", "province"],
       tr: [
         "Danışmanlık ve Ar-Ge iş birliklerim Samsun Üniversitesi TTO merkezli olmak üzere Karadeniz Bölgesi (Samsun, Trabzon, Ordu, Çorum, Amasya, Tokat, Sinop) ile Marmara, İç Anadolu, Ege, Akdeniz ve Güneydoğu Anadolu'daki 18 ilde yürütülmektedir.",
-        "Üstteki etkileşimli Türkiye haritasında herhangi bir il baloncuğunun üzerine gelerek proje yoğunluğunu, tıklayarak o ile özel çalışma özetini inceleyebilirsiniz."
+        "Türkiye haritasında herhangi bir il baloncuğunun üzerine gelerek proje yoğunluğunu, tıklayarak o ile özel çalışma özetini inceleyebilirsiniz."
       ],
       en: [
         "Anchored in Samsun via Samsun University TTO, my consultancy and R&D engagements span 18 provinces across the Black Sea, Marmara, Central Anatolia, Aegean, Mediterranean, and Southeastern regions.",
-        "You can hover over or click any province bubble on the interactive Türkiye map above to review regional engagement volume and focus."
+        "You can hover over or click any province bubble on the interactive Türkiye map to review regional engagement volume and focus."
       ]
     },
     {
@@ -401,11 +419,11 @@
       keywords: ["merhaba", "selam", "nasilsin", "hello", "hi", "hey"],
       tr: [
         "Merhaba! Ben YapayAliSamet. Öğr. Gör. Ali Samet Ayvaz'ın proje ilerleyiş takibi, şirket büyümesi danışmanlığı, raylı sistemler, YSA trafik modellemesi ve TÜBİTAK 1831 çalışmalarıyla ilgili sorularınızı yanıtlamak için buradayım.",
-        "Hızlıca bir konu seçebilir veya kendi sorunuzu aşağıya yazarak Enter tuşuna basabilirsiniz."
+        "Sol listeden hazır bir danışmanlık konusu seçebilir veya kendi mesajınızı aşağıya yazıp gönderebilirsiniz."
       ],
       en: [
         "Hello! I am YapayAliSamet. I am here to answer your questions about Lecturer Ali Samet Ayvaz's academic consultancy, rail systems maintenance, ANN traffic modeling, and TÜBİTAK 1831 industrial mentorship.",
-        "Pick a suggested topic above the input box or type your own question below."
+        "Pick a channel from the sidebar or type your own message below."
       ]
     }
   ];
@@ -456,7 +474,7 @@
 
     return [
       "Sorunuz doğrultusunda şunu paylaşabilirim: Samsun Üniversitesi TTO ve Teknik Bilimler MYO bünyesindeki tüm akademik danışmanlık, Ar-Ge ve mühendislik çalışmalarımızda temel ilkemiz; sahadan toplanan somut verilerle ölçülebilir büyüme, kalite ve verimlilik üretmektir.",
-      "Daha net bilgi için SAMULAŞ raylı sistem bakımı, TÜBİTAK 1831 yeşil dönüşüm mentörlüğü, YSA trafik modellemesi, aktif danışmanlık şehirleri veya 4 fazlı TTO sözleşme süreci hakkında doğrudan soru sorabilirsiniz."
+      "Daha net bilgi için SAMULAŞ raylı sistem bakımı, TÜBİTAK 1831 yeşil dönüşüm mentörlüğü, YSA trafik modellemesi, aktif danışmanlık şehirleri veya 4 fazlı TTO sözleşme süreci hakkında doğrudan mesaj gönderebilirsiniz."
     ];
   }
 
@@ -476,6 +494,13 @@
       : "parchment";
   }
 
+  function formatTime() {
+    const d = new Date();
+    const h = String(d.getHours()).padStart(2, "0");
+    const m = String(d.getMinutes()).padStart(2, "0");
+    return h + ":" + m;
+  }
+
   function applyExtraTranslations(lang) {
     const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
     document.querySelectorAll("[data-ek-i18n]").forEach(function (el) {
@@ -490,10 +515,16 @@
         el.setAttribute("placeholder", dict[key]);
       }
     });
-    document.querySelectorAll("[data-ek-soru]").forEach(function (btn) {
-      const q = lang === "en" ? btn.getAttribute("data-soru-en") : btn.getAttribute("data-soru-tr");
-      if (q) {
-        btn.setAttribute("data-aktif-soru", q);
+    document.querySelectorAll("[data-ek-title]").forEach(function (el) {
+      const key = el.getAttribute("data-ek-title");
+      if (key && dict[key] !== undefined) {
+        el.setAttribute("title", dict[key]);
+      }
+    });
+    document.querySelectorAll("[data-ek-aria]").forEach(function (el) {
+      const key = el.getAttribute("data-ek-aria");
+      if (key && dict[key] !== undefined) {
+        el.setAttribute("aria-label", dict[key]);
       }
     });
   }
@@ -534,24 +565,32 @@
       maxBoundsViscosity: 0.7
     });
 
-    let activeTileLayer = null;
+    let activeTileGroup = null;
     const markers = [];
 
-    function getTileUrl(theme) {
-      return theme === "obsidian"
-        ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-        : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
-    }
-
     function applyTileTheme(theme) {
-      if (activeTileLayer) {
-        map.removeLayer(activeTileLayer);
+      if (activeTileGroup) {
+        map.removeLayer(activeTileGroup);
       }
-      activeTileLayer = L.tileLayer(getTileUrl(theme), {
-        subdomains: "abcd",
-        maxZoom: 18,
-        attribution: "&copy; OpenStreetMap &copy; CARTO"
-      }).addTo(map);
+
+      const isObsidian = theme === "obsidian";
+      const baseUrl = isObsidian
+        ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+        : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+      const refUrl = isObsidian
+        ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
+        : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
+
+      const baseLayer = L.tileLayer(baseUrl, {
+        maxZoom: 16,
+        attribution: "&copy; Esri, HERE, Garmin, OpenStreetMap"
+      });
+
+      const refLayer = L.tileLayer(refUrl, {
+        maxZoom: 16
+      });
+
+      activeTileGroup = L.layerGroup([baseLayer, refLayer]).addTo(map);
     }
 
     function getRadius(item) {
@@ -564,11 +603,11 @@
       if (theme === "obsidian") {
         return hovered
           ? { fillColor: "#f3ead6", color: "#d6b159", weight: 2.5, fillOpacity: 0.96, opacity: 1 }
-          : { fillColor: "#d6b159", color: "#14110f", weight: 2, fillOpacity: 0.82, opacity: 0.95 };
+          : { fillColor: "#d6b159", color: "#14110f", weight: 2, fillOpacity: 0.84, opacity: 0.96 };
       }
       return hovered
         ? { fillColor: "#9c711c", color: "#1f1711", weight: 2.5, fillOpacity: 0.94, opacity: 1 }
-        : { fillColor: "#2c2219", color: "#faf4e8", weight: 2, fillOpacity: 0.80, opacity: 0.95 };
+        : { fillColor: "#2c2219", color: "#faf4e8", weight: 2, fillOpacity: 0.82, opacity: 0.95 };
     }
 
     function buildPopupHtml(item, lang) {
@@ -690,44 +729,116 @@
     const form = document.getElementById("yapaySohbetFormu");
     const input = document.getElementById("yapaySoruGirisi");
     const messagesBox = document.getElementById("yapayMesajAlani");
-    const chatCard = document.querySelector(".yapay-sohbet-karti");
-    const askTriggerBtn = document.getElementById("yapaySorButon");
-    const suggestionBtns = document.querySelectorAll(".yapay-oneri-buton");
+    const statusEl = document.getElementById("waDurumMetni");
+    const resetBtn = document.getElementById("waSifirlaButon");
+    const topicRows = document.querySelectorAll(".wa-konu-satir");
+    const mobileTopicBtns = document.querySelectorAll(".wa-mobil-konu-buton");
 
     if (!form || !input || !messagesBox) return null;
 
     let hasUserInteraction = false;
+    let isTyping = false;
 
     function scrollMessagesToBottom() {
       messagesBox.scrollTop = messagesBox.scrollHeight;
     }
 
-    function appendUserBubble(text) {
+    function setTypingStatus(active, lang) {
+      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      if (statusEl) {
+        statusEl.textContent = active ? dict["wa.typing"] : dict["wa.online"];
+        statusEl.classList.toggle("yaziyor-durum", active);
+      }
+    }
+
+    function appendNoticePills(lang) {
+      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+
+      const dateRow = document.createElement("div");
+      dateRow.className = "wa-tarih-satir";
+      const datePill = document.createElement("span");
+      datePill.className = "wa-tarih-etiket";
+      datePill.setAttribute("data-ek-i18n", "wa.today");
+      datePill.textContent = dict["wa.today"];
+      dateRow.appendChild(datePill);
+      messagesBox.appendChild(dateRow);
+
+      const noticeRow = document.createElement("div");
+      noticeRow.className = "wa-bilgi-satir";
+      const noticePill = document.createElement("div");
+      noticePill.className = "wa-bilgi-serit";
+      const lockIcon = document.createElement("i");
+      lockIcon.className = "bi bi-shield-lock-fill me-1";
+      lockIcon.setAttribute("aria-hidden", "true");
+      const noticeText = document.createElement("span");
+      noticeText.setAttribute("data-ek-i18n", "wa.notice");
+      noticeText.textContent = dict["wa.notice"];
+      noticePill.appendChild(lockIcon);
+      noticePill.appendChild(noticeText);
+      noticeRow.appendChild(noticePill);
+      messagesBox.appendChild(noticeRow);
+    }
+
+    function appendUserBubble(text, timeStr) {
       const row = document.createElement("div");
-      row.className = "yapay-mesaj-satir-kullanici";
+      row.className = "wa-satir-kullanici";
 
       const bubble = document.createElement("div");
-      bubble.className = "yapay-mesaj-kullanici";
-      bubble.textContent = text;
+      bubble.className = "wa-balon-kullanici";
 
+      const body = document.createElement("div");
+      body.className = "wa-balon-metin";
+      body.textContent = text;
+
+      const meta = document.createElement("div");
+      meta.className = "wa-balon-meta";
+
+      const timeSpan = document.createElement("span");
+      timeSpan.className = "wa-saat";
+      timeSpan.textContent = timeStr || formatTime();
+
+      const checkIcon = document.createElement("i");
+      checkIcon.className = "bi bi-check2-all wa-okundu-ikon";
+      checkIcon.setAttribute("aria-hidden", "true");
+
+      meta.appendChild(timeSpan);
+      meta.appendChild(checkIcon);
+      bubble.appendChild(body);
+      bubble.appendChild(meta);
       row.appendChild(bubble);
       messagesBox.appendChild(row);
       scrollMessagesToBottom();
     }
 
-    function appendAssistantBubble(paragraphs) {
+    function appendAssistantBubble(paragraphs, timeStr) {
       const row = document.createElement("div");
-      row.className = "yapay-mesaj-satir-asistan";
+      row.className = "wa-satir-asistan";
 
       const bubble = document.createElement("div");
-      bubble.className = "yapay-mesaj-asistan";
+      bubble.className = "wa-balon-asistan";
 
+      const sender = document.createElement("div");
+      sender.className = "wa-balon-gonderen";
+      sender.textContent = "YapayAliSamet";
+
+      const content = document.createElement("div");
+      content.className = "wa-balon-metin";
       paragraphs.forEach(function (pText) {
         const p = document.createElement("p");
         p.textContent = pText;
-        bubble.appendChild(p);
+        content.appendChild(p);
       });
 
+      const meta = document.createElement("div");
+      meta.className = "wa-balon-meta";
+      const timeSpan = document.createElement("span");
+      timeSpan.className = "wa-saat";
+      timeSpan.textContent = timeStr || formatTime();
+      meta.appendChild(timeSpan);
+
+      bubble.appendChild(sender);
+      bubble.appendChild(content);
+      bubble.appendChild(meta);
       row.appendChild(bubble);
       messagesBox.appendChild(row);
       scrollMessagesToBottom();
@@ -735,14 +846,14 @@
 
     function appendTypingIndicator() {
       const row = document.createElement("div");
-      row.className = "yapay-mesaj-satir-asistan";
+      row.className = "wa-satir-asistan";
 
       const box = document.createElement("div");
-      box.className = "yapay-yaziyor-kutu";
+      box.className = "wa-yaziyor-balon";
 
       for (let i = 0; i < 3; i++) {
         const dot = document.createElement("span");
-        dot.className = "yapay-yaziyor-nokta";
+        dot.className = "wa-yaziyor-nokta";
         box.appendChild(dot);
       }
 
@@ -752,23 +863,37 @@
       return row;
     }
 
+    function setActiveTopic(topicKey) {
+      topicRows.forEach(function (row) {
+        row.classList.toggle("secili", row.getAttribute("data-konu-anahtar") === topicKey);
+      });
+      mobileTopicBtns.forEach(function (btn) {
+        btn.classList.toggle("secili", btn.getAttribute("data-konu-anahtar") === topicKey);
+      });
+    }
+
     function renderInitialSample(lang) {
       if (hasUserInteraction) return;
       const sample = ORNEK_SOHBET[lang] || ORNEK_SOHBET.tr;
       messagesBox.innerHTML = "";
-      appendUserBubble(sample.soru);
-      appendAssistantBubble(sample.cevapParagraflar);
+      appendNoticePills(lang);
+      appendUserBubble(sample.soru, "09:41");
+      appendAssistantBubble(sample.cevapParagraflar, "09:41");
+      setActiveTopic("growth");
+      setTypingStatus(false, lang);
       messagesBox.scrollTop = 0;
     }
 
     function handleQuestionSubmit(rawQuestion) {
       const question = (rawQuestion || "").trim();
-      if (!question) return;
+      if (!question || isTyping) return;
 
       hasUserInteraction = true;
+      isTyping = true;
       const lang = getCurrentLang();
       appendUserBubble(question);
       input.value = "";
+      setTypingStatus(true, lang);
 
       const typingRow = appendTypingIndicator();
       setTimeout(function () {
@@ -777,7 +902,9 @@
         }
         const replyParagraphs = findAssistantReply(question, lang);
         appendAssistantBubble(replyParagraphs);
-      }, 420);
+        setTypingStatus(false, getCurrentLang());
+        isTyping = false;
+      }, 480);
     }
 
     form.addEventListener("submit", function (e) {
@@ -792,29 +919,30 @@
       }
     });
 
-    suggestionBtns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
+    function bindTopicTrigger(el) {
+      el.addEventListener("click", function () {
+        if (isTyping) return;
         const lang = getCurrentLang();
+        const key = el.getAttribute("data-konu-anahtar");
+        if (key) setActiveTopic(key);
         const q = lang === "en"
-          ? (btn.getAttribute("data-soru-en") || btn.textContent)
-          : (btn.getAttribute("data-soru-tr") || btn.textContent);
-        handleQuestionSubmit(q);
-        input.focus();
-      });
-    });
-
-    if (askTriggerBtn) {
-      askTriggerBtn.addEventListener("click", function () {
-        if (chatCard) {
-          chatCard.scrollIntoView({ behavior: "smooth", block: "center" });
-          chatCard.classList.add("odak-vurgusu");
-          setTimeout(function () {
-            chatCard.classList.remove("odak-vurgusu");
-          }, 1400);
-        }
-        setTimeout(function () {
+          ? (el.getAttribute("data-soru-en") || "")
+          : (el.getAttribute("data-soru-tr") || "");
+        if (q) {
+          handleQuestionSubmit(q);
           input.focus();
-        }, 380);
+        }
+      });
+    }
+
+    topicRows.forEach(bindTopicTrigger);
+    mobileTopicBtns.forEach(bindTopicTrigger);
+
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        if (isTyping) return;
+        hasUserInteraction = false;
+        renderInitialSample(getCurrentLang());
       });
     }
 
@@ -822,6 +950,7 @@
 
     return {
       updateLanguage: function (lang) {
+        setTypingStatus(false, lang);
         renderInitialSample(lang);
       }
     };
