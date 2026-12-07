@@ -2865,13 +2865,9 @@
     );
     const nibDot = document.getElementById("heroSigNib");
     const nibHalo = document.getElementById("heroSigNibHalo");
-    const clipRect = document.getElementById("heroSigTextClipRect");
     if (!segPaths.length) return { play: () => {} };
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (clipRect) {
-      clipRect.setAttribute("width", prefersReducedMotion ? "1440" : "0");
-    }
     const lengths = segPaths.map((p) => {
       try {
         return p.getTotalLength();
@@ -2903,7 +2899,6 @@
       hasPlayed = true;
 
       if (prefersReducedMotion) {
-        if (clipRect) clipRect.setAttribute("width", "1440");
         svg.classList.add("cizildi");
         return;
       }
@@ -2911,32 +2906,32 @@
       window.requestAnimationFrame(() => {
         window.requestAnimationFrame(() => {
           window.setTimeout(() => {
-            const windows = [
-              { start: 1050, end: 1850 },
-              { start: 1650, end: 2250 }
-            ];
-            const totalDuration = 2250;
-            const textDuration = 1350;
+            const totalDuration = 2600;
+            const weights = lengths.map((len) => Math.max(len, 42));
+            const totalWeight = weights.reduce((sum, w) => sum + w, 0) || 1;
+            const windows = [];
+            let cursorTime = 0;
+
+            weights.forEach((w, idx) => {
+              const span = (w / totalWeight) * totalDuration;
+              const start = cursorTime;
+              const end = idx === weights.length - 1 ? totalDuration : start + span;
+              windows.push({ start, end });
+              cursorTime = end;
+            });
+
             const startTime = performance.now();
             svg.classList.add("yaziliyor");
 
             function frame(now) {
               const elapsed = now - startTime;
-              const textRaw = Math.min(Math.max(elapsed / textDuration, 0), 1);
-              const textEased = easeInOutCubic(textRaw);
-
-              if (clipRect) {
-                clipRect.setAttribute("width", (1440 * textEased).toFixed(1));
-              }
-
               let activeIdx = 0;
               let activeRatio = 0;
-              let segActive = false;
 
               segPaths.forEach((p, idx) => {
-                const win = windows[idx] || { start: idx * 550, end: (idx + 1) * 550 };
+                const win = windows[idx];
                 const len = lengths[idx];
-                const raw = Math.min(Math.max((elapsed - win.start) / (win.end - win.start), 0), 1);
+                const raw = Math.min(Math.max((elapsed - win.start) / Math.max(win.end - win.start, 1), 0), 1);
                 const eased = easeInOutCubic(raw);
                 p.style.strokeDashoffset = `${(len * (1 - eased)).toFixed(2)}`;
 
@@ -2946,46 +2941,31 @@
                 }
 
                 if (raw > 0 && (raw < 1 || idx === segPaths.length - 1)) {
-                  segActive = true;
                   activeIdx = idx;
                   activeRatio = eased;
                 }
               });
 
-              if (segActive) {
-                const activePath = segPaths[activeIdx];
-                if (activePath && typeof activePath.getPointAtLength === "function") {
-                  try {
-                    const pt = activePath.getPointAtLength(activeRatio * lengths[activeIdx]);
-                    if (nibDot) {
-                      nibDot.setAttribute("cx", pt.x.toFixed(1));
-                      nibDot.setAttribute("cy", pt.y.toFixed(1));
-                    }
-                    if (nibHalo) {
-                      nibHalo.setAttribute("cx", pt.x.toFixed(1));
-                      nibHalo.setAttribute("cy", pt.y.toFixed(1));
-                    }
-                  } catch {
-
+              const activePath = segPaths[activeIdx];
+              if (activePath && typeof activePath.getPointAtLength === "function") {
+                try {
+                  const pt = activePath.getPointAtLength(activeRatio * lengths[activeIdx]);
+                  if (nibDot) {
+                    nibDot.setAttribute("cx", pt.x.toFixed(1));
+                    nibDot.setAttribute("cy", pt.y.toFixed(1));
                   }
-                }
-              } else {
-                const textX = 160 + textEased * 1120;
-                const textY = 342 - textEased * 34;
-                if (nibDot) {
-                  nibDot.setAttribute("cx", textX.toFixed(1));
-                  nibDot.setAttribute("cy", textY.toFixed(1));
-                }
-                if (nibHalo) {
-                  nibHalo.setAttribute("cx", textX.toFixed(1));
-                  nibHalo.setAttribute("cy", textY.toFixed(1));
+                  if (nibHalo) {
+                    nibHalo.setAttribute("cx", pt.x.toFixed(1));
+                    nibHalo.setAttribute("cy", pt.y.toFixed(1));
+                  }
+                } catch {
+
                 }
               }
 
               if (elapsed < totalDuration) {
                 window.requestAnimationFrame(frame);
               } else {
-                if (clipRect) clipRect.setAttribute("width", "1440");
                 segPaths.forEach((p, idx) => {
                   p.style.strokeDashoffset = "0";
                   if (glowPaths[idx]) glowPaths[idx].style.strokeDashoffset = "0";

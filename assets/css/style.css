@@ -777,50 +777,13 @@ body {
 
 .hero-imza-svg {
   position: absolute;
-  top: 52%;
+  top: 46%;
   left: 50%;
   width: min(98vw, 1520px);
   height: auto;
   transform: translate(-50%, -50%);
-  z-index: 4;
+  z-index: 1;
   pointer-events: none;
-}
-
-.imza-yazi-parilti {
-  font-family: "Caveat", "Cormorant Garamond", cursive;
-  font-size: 132px;
-  font-weight: 700;
-  font-style: italic;
-  letter-spacing: 0.045em;
-  fill: none;
-  stroke: rgba(243, 234, 214, 0.92);
-  stroke-width: 14px;
-  stroke-linejoin: round;
-  stroke-linecap: round;
-  filter: blur(4px);
-}
-
-[data-codex-theme="obsidian"] .imza-yazi-parilti {
-  stroke: rgba(20, 17, 15, 0.90);
-}
-
-.imza-yazi-ana {
-  font-family: "Caveat", "Cormorant Garamond", cursive;
-  font-size: 132px;
-  font-weight: 700;
-  font-style: italic;
-  letter-spacing: 0.045em;
-  fill: #7f5712;
-  stroke: rgba(243, 234, 214, 0.86);
-  stroke-width: 5px;
-  paint-order: stroke fill;
-  stroke-linejoin: round;
-  stroke-linecap: round;
-}
-
-[data-codex-theme="obsidian"] .imza-yazi-ana {
-  fill: #e6c46f;
-  stroke: rgba(20, 17, 15, 0.86);
 }
 
 .imza-cizgi-parilti {
@@ -836,24 +799,24 @@ body {
 }
 
 .imza-cizgi-ana {
-  stroke: rgba(156, 113, 28, 0.78);
-  stroke-width: 3.1;
+  stroke: rgba(156, 113, 28, 0.62);
+  stroke-width: 4.2;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
 [data-codex-theme="obsidian"] .imza-cizgi-ana {
-  stroke: rgba(214, 177, 89, 0.82);
+  stroke: rgba(214, 177, 89, 0.60);
 }
 
 .imza-cizgi-alt {
-  stroke: rgba(156, 113, 28, 0.62);
-  stroke-width: 1.85;
+  stroke: rgba(156, 113, 28, 0.44);
+  stroke-width: 2.2;
   stroke-linecap: round;
 }
 
 [data-codex-theme="obsidian"] .imza-cizgi-alt {
-  stroke: rgba(214, 177, 89, 0.66);
+  stroke: rgba(214, 177, 89, 0.44);
 }
 
 #heroSigNib {
@@ -5674,8 +5637,8 @@ body {
   }
 
   .hero-imza-svg {
-    width: 100vw;
-    top: 56%;
+    width: 112vw;
+    top: 44%;
   }
 
   .hero-portre-sahne {
@@ -5920,11 +5883,6 @@ body {
 
   .hero-imza-svg .imza-cizgi-ana {
     stroke: rgba(140, 100, 25, 0.35) !important;
-  }
-
-  .hero-imza-svg .imza-yazi-ana {
-    fill: #111111 !important;
-    stroke: #ffffff !important;
   }
 
   body {
