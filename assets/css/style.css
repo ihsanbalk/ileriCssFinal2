@@ -6027,3 +6027,573 @@ body {
     grid-template-columns: repeat(2, 1fr) !important;
   }
 }
+
+.camgobegi-arka-plan {
+  background: rgba(110, 85, 59, 0.14);
+  color: #6e553b;
+  border: 1px solid #6e553b;
+}
+
+[data-codex-theme="obsidian"] .camgobegi-arka-plan {
+  color: #cfc3ae;
+  border-color: #cfc3ae;
+}
+
+.zumrut-arka-plan {
+  background: rgba(82, 100, 73, 0.16);
+  color: #526449;
+  border: 1px solid #526449;
+}
+
+[data-codex-theme="obsidian"] .zumrut-arka-plan {
+  color: #96a888;
+  border-color: #96a888;
+}
+
+.danismanlik-form-kart {
+  background: rgba(250, 244, 232, 0.94);
+  border: 1px solid #9c711c;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+}
+
+[data-codex-theme="obsidian"] .danismanlik-form-kart {
+  background: rgba(33, 28, 24, 0.90);
+  border-color: #d6b159;
+}
+
+.form-alani {
+  background-color: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  color: #1f1711;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  padding: 0.6rem 0.85rem;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+[data-codex-theme="obsidian"] .form-alani {
+  background-color: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #f3ead6;
+}
+
+.form-alani::placeholder {
+  color: #766351;
+  opacity: 0.78;
+}
+
+[data-codex-theme="obsidian"] .form-alani::placeholder {
+  color: #9e9383;
+}
+
+.form-alani:focus {
+  background-color: #faf4e8;
+  color: #1f1711;
+  border-color: #9c711c;
+  box-shadow: 0 0 0 3px rgba(140, 100, 25, 0.16);
+}
+
+[data-codex-theme="obsidian"] .form-alani:focus {
+  background-color: #211c18;
+  color: #f3ead6;
+  border-color: #d6b159;
+}
+
+.danismanlik-bildirim-kutu {
+  background: rgba(22, 108, 80, 0.09);
+  border: 1px solid rgba(22, 108, 80, 0.35);
+  border-left: 3px solid #526449;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+[data-codex-theme="obsidian"] .danismanlik-bildirim-kutu {
+  background: rgba(16, 185, 129, 0.10);
+  border-color: rgba(16, 185, 129, 0.35);
+  border-left-color: #96a888;
+}
+
+.alt-sayfa-hero {
+  padding: 132px 0 56px;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+  background:
+    radial-gradient(ellipse 60% 55% at 85% 20%, rgba(156, 113, 28, 0.10), transparent 65%),
+    #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-hero {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+  background:
+    radial-gradient(ellipse 60% 55% at 85% 20%, rgba(156, 113, 28, 0.10), transparent 65%),
+    #14110f;
+}
+
+.alt-sayfa-iz {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #766351;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-iz {
+  color: #9e9383;
+}
+
+.alt-sayfa-iz a {
+  color: #9c711c;
+  text-decoration: none;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-iz a {
+  color: #d6b159;
+}
+
+.alt-sayfa-iz a:hover {
+  text-decoration: underline;
+}
+
+.alt-sayfa-baslik {
+  font-size: clamp(2.1rem, 4.8vw, 4rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+}
+
+.alt-sayfa-ozet {
+  max-width: 62ch;
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: #48382a;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-ozet {
+  color: #d4cab8;
+}
+
+.alt-sayfa-portre-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-portre-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+.alt-sayfa-portre-cerceve {
+  background: radial-gradient(circle at 50% 45%, rgba(156, 113, 28, 0.16), #eadfc8 75%);
+  padding: 1.5rem 1.5rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 290px;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-portre-cerceve {
+  background: radial-gradient(circle at 50% 45%, rgba(156, 113, 28, 0.16), #1c1814 75%);
+}
+
+.alt-sayfa-portre-cerceve img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.alt-sayfa-bilgi-listesi {
+  padding: 1.25rem 1.4rem;
+}
+
+.alt-sayfa-bilgi-satir {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(31, 23, 17, 0.14);
+  font-size: 0.78rem;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-bilgi-satir {
+  border-bottom-color: rgba(243, 234, 214, 0.12);
+}
+
+.alt-sayfa-bilgi-satir:last-child {
+  border-bottom: none;
+}
+
+.monografi-bolum {
+  padding: 68px 0;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .monografi-bolum {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+}
+
+.monografi-bolum-no {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(2.2rem, 3.6vw, 3.1rem);
+  line-height: 0.9;
+  color: #9c711c;
+  opacity: 0.85;
+}
+
+[data-codex-theme="obsidian"] .monografi-bolum-no {
+  color: #d6b159;
+}
+
+.monografi-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 16px;
+  padding: 1.65rem;
+  transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.monografi-kart:hover {
+  border-color: #9c711c;
+  transform: translateY(-2px);
+}
+
+[data-codex-theme="obsidian"] .monografi-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .monografi-kart:hover {
+  border-color: #d6b159;
+}
+
+.monografi-zaman-ogesi {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+.monografi-zaman-ogesi:first-child {
+  border-top: 1px solid rgba(156, 113, 28, 0.26);
+}
+
+[data-codex-theme="obsidian"] .monografi-zaman-ogesi {
+  border-bottom-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .monografi-zaman-ogesi:first-child {
+  border-top-color: rgba(214, 177, 89, 0.24);
+}
+
+.monografi-yayin-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-left: 3px solid #9c711c;
+  border-radius: 14px;
+  padding: 1.6rem 1.75rem;
+  transition: border-color 0.25s ease;
+}
+
+.monografi-yayin-kart:hover {
+  border-color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .monografi-yayin-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  border-left-color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .monografi-yayin-kart:hover {
+  border-color: #d6b159;
+}
+
+.monografi-yayin-detay summary {
+  cursor: pointer;
+  color: #9c711c;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.monografi-yayin-detay summary:hover {
+  color: #6e553b;
+}
+
+[data-codex-theme="obsidian"] .monografi-yayin-detay summary {
+  color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .monografi-yayin-detay summary:hover {
+  color: #cfc3ae;
+}
+
+.alt-sayfa-hap-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.5rem;
+}
+
+.alt-sayfa-hap-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 99px;
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  color: #48382a;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 0.25s ease, color 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alt-sayfa-hap-link:hover {
+  border-color: #9c711c;
+  color: #9c711c;
+  transform: translateY(-1px);
+}
+
+.alt-sayfa-hap-link.active {
+  border-color: #9c711c;
+  color: #9c711c;
+  transform: translateY(-1px);
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-hap-link {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-hap-link:hover {
+  border-color: #d6b159;
+  color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-hap-link.active {
+  border-color: #d6b159;
+  color: #d6b159;
+}
+
+.monografi-filtre-cubuk {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.alt-sayfa-proje-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.alt-sayfa-proje-kart:hover {
+  border-color: #9c711c;
+  transform: translateY(-3px);
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-proje-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-proje-kart:hover {
+  border-color: #d6b159;
+}
+
+.alt-sayfa-proje-medya {
+  position: relative;
+  height: 100%;
+  min-height: 290px;
+  background: #17120d;
+  overflow: hidden;
+}
+
+.alt-sayfa-proje-medya img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.alt-sayfa-proje-kart:hover .alt-sayfa-proje-medya img {
+  transform: scale(1.04);
+}
+
+.alt-sayfa-proje-rozet {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  padding: 0.32rem 0.78rem;
+  border-radius: 99px;
+  background: rgba(20, 15, 11, 0.84);
+  border: 1px solid rgba(214, 177, 89, 0.45);
+  color: #f3ead6;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+.kariyer-metrik-serit {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.kariyer-metrik-kutu {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 16px;
+  padding: 1.25rem 1.35rem;
+}
+
+[data-codex-theme="obsidian"] .kariyer-metrik-kutu {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+.kariyer-metrik-deger {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 800;
+  color: #9c711c;
+  line-height: 1.1;
+}
+
+[data-codex-theme="obsidian"] .kariyer-metrik-deger {
+  color: #d6b159;
+}
+
+.kariyer-matris-kart {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+  padding: 1.75rem;
+  height: 100%;
+  transition: border-color 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kariyer-matris-kart:hover {
+  border-color: #9c711c;
+  transform: translateY(-2px);
+}
+
+[data-codex-theme="obsidian"] .kariyer-matris-kart {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .kariyer-matris-kart:hover {
+  border-color: #d6b159;
+}
+
+.ders-modul-karti {
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.26);
+  border-radius: 18px;
+  padding: 1.75rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ders-modul-karti:hover {
+  border-color: #9c711c;
+  transform: translateY(-2px);
+}
+
+[data-codex-theme="obsidian"] .ders-modul-karti {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.24);
+}
+
+[data-codex-theme="obsidian"] .ders-modul-karti:hover {
+  border-color: #d6b159;
+}
+
+.ders-mufredat-listesi {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ders-mufredat-listesi li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.84rem;
+  color: #48382a;
+}
+
+[data-codex-theme="obsidian"] .ders-mufredat-listesi li {
+  color: #d4cab8;
+}
+
+.alt-sayfa-cagri-afis {
+  background: linear-gradient(135deg, #1f1711 0%, #2d2117 100%);
+  color: #f3ead6;
+  border: 1px solid rgba(214, 177, 89, 0.34);
+  border-radius: 22px;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
+}
+
+[data-codex-theme="obsidian"] .alt-sayfa-cagri-afis {
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+}
+
+.alt-sayfa-cagri-afis .soluk-yazi {
+  color: rgba(243, 234, 214, 0.74) !important;
+}
+
+.alt-sayfa-cagri-afis .cerceve-buton {
+  color: #f3ead6;
+  border-color: rgba(214, 177, 89, 0.45);
+}
+
+.alt-sayfa-cagri-afis .cerceve-buton:hover {
+  background: rgba(214, 177, 89, 0.14);
+  color: #ffffff;
+}
+
+.ozgecmis-paragraf {
+  line-height: 1.8;
+}
+
+@media (max-width: 991.98px) {
+  .kariyer-metrik-serit {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .kariyer-metrik-serit {
+    grid-template-columns: 1fr;
+  }
+}
