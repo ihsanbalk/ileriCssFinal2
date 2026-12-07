@@ -29,6 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -666,6 +667,129 @@
           <div class="gizlilik-notu yazi-mono cok-kucuk-yazi" data-i18n="consult.ndaNote">
             <i class="bi bi-shield-lock-fill altin-yazi me-2"></i>
             <strong>GİZLİLİK VE REFERANS NOTU:</strong> Yukarıda yalnızca kamuya açık olarak doğrulanabilen kurumsal ve sanayi iş birlikleri paylaşılmıştır. Ticari gizlilik sözleşmesi (NDA) kapsamında yürütülen özel sektör üretim, kapasite ve mühendislik danışmanlığı dosyaları TTO ön görüşmelerinde gizlilik esaslarına uygun biçimde sunulmaktadır.
+          </div>
+        </div>
+
+        <div class="danismanlik-harita-bolum yukari-belir mb-5" id="danismanlikHaritaAlani">
+          <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
+            <div>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-ek-i18n="map.tag">COĞRAFİ DANIŞMANLIK AĞI</div>
+              <h3 class="yazi-syne h3 mb-0" data-ek-i18n="map.title">Danışmanlık Verilen Şehirler</h3>
+            </div>
+            <p class="small soluk-yazi mb-0" data-ek-i18n="map.sub">
+              Samsun Üniversitesi TTO merkezli olmak üzere Karadeniz ve Türkiye genelindeki sanayi, belediye ve Ar-Ge iş birlikleri dağılımı.
+            </p>
+          </div>
+
+          <div class="harita-istatistik-izgara">
+            <div class="harita-istatistik-kart">
+              <div class="harita-istatistik-deger" id="haritaSehirSayisi">18</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statCities">AKTİF İL</div>
+            </div>
+            <div class="harita-istatistik-kart">
+              <div class="harita-istatistik-deger" id="haritaProjeSayisi">67+</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statProjects">PROJE &amp; DANIŞMANLIK</div>
+            </div>
+            <div class="harita-istatistik-kart">
+              <div class="harita-istatistik-deger" id="haritaBolgeSayisi">6</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statRegions">COĞRAFİ BÖLGE</div>
+            </div>
+          </div>
+
+          <div class="harita-cerceve-kart">
+            <div class="harita-ust-cubuk">
+              <h4 class="harita-kart-baslik" data-ek-i18n="map.cardTitle">Türkiye</h4>
+              <button type="button" class="harita-sifirla-buton" id="haritaSifirlaButon">
+                <i class="bi bi-arrows-fullscreen"></i>
+                <span data-ek-i18n="map.resetBtn">Görünümü Sıfırla</span>
+              </button>
+            </div>
+            <div class="harita-tuval-kapsayici">
+              <div id="danismanlikTurkiyeHaritasi" class="turkiye-harita-alani" role="region" aria-label="Danışmanlık Verilen Şehirler Haritası"></div>
+              <div class="harita-lejant-kutu">
+                <div class="harita-lejant-baslik" data-ek-i18n="map.legendTitle">Danışmanlık yoğunluğu</div>
+                <div class="harita-lejant-satir">
+                  <span class="harita-lejant-oge">
+                    <span class="lejant-daire-az" aria-hidden="true"></span>
+                    <span data-ek-i18n="map.legendLow">Az</span>
+                  </span>
+                  <span class="harita-lejant-oge">
+                    <span class="lejant-daire-orta" aria-hidden="true"></span>
+                    <span data-ek-i18n="map.legendMed">Orta</span>
+                  </span>
+                  <span class="harita-lejant-oge">
+                    <span class="lejant-daire-cok" aria-hidden="true"></span>
+                    <span data-ek-i18n="map.legendHigh">Çok</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="yazi-mono cok-kucuk-yazi soluk-yazi mt-2 mb-0" data-ek-i18n="map.note">
+            Haritadaki baloncukların üzerine gelerek proje sayısını, tıklayarak il bazlı danışmanlık özetini inceleyebilirsiniz.
+          </p>
+        </div>
+
+        <div class="yapay-asistan-bolum yukari-belir mb-5" id="yapayAliSametAlani">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <div class="yapay-ust-etiket" data-ek-i18n="ai.tag">YAPAY ZEKÂ İLE KONUŞ</div>
+              <h3 class="yapay-ana-baslik" data-ek-i18n="ai.title">Bana sor; yapay zekâ versiyonum cevaplasın.</h3>
+              <p class="yapay-aciklama" data-ek-i18n="ai.desc">
+                Akademik yayınlarım, SAMULAŞ raylı sistem saha tecrübem, Samsun Büyükşehir ulaşım ana planları ve Samsun Üniversitesi TTO sanayi danışmanlığı birikimim üzerine yapılandırılmış dijital asistan. Her soruya kendi çalışma yaklaşımımla kaynak ve yöntem göstererek yanıt verir.
+              </p>
+              <button type="button" class="yapay-sor-buton" id="yapaySorButon">
+                <i class="bi bi-chat-dots-fill"></i>
+                <span data-ek-i18n="ai.askBtn">YapayAliSamet'e Sor</span>
+              </button>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="yapay-sohbet-karti">
+                <div class="yapay-kart-baslik">
+                  <div class="yapay-avatar-cerceve">
+                    <img src="assets/image/ali-samet-ayvaz.png" alt="Öğr. Gör. Ali Samet Ayvaz" class="yapay-avatar-resim" loading="lazy">
+                  </div>
+                  <div>
+                    <div class="yapay-asistan-isim" data-ek-i18n="ai.assistantName">YapayAliSamet</div>
+                    <div class="yapay-asistan-altbaslik" data-ek-i18n="ai.assistantSub">Öğr. Gör. Ali Samet Ayvaz'ın akademik ve saha birikimine dayalı yapay zekâ asistanı</div>
+                  </div>
+                </div>
+
+                <div class="yapay-uyari-serit" data-ek-i18n="ai.disclaimer">
+                  Bu asistan, Öğr. Gör. Ali Samet Ayvaz'ın akademik yayınları, ders müfredatları ve TTO sanayi danışmanlığı yaklaşımı temelinde bilgilendirme sağlar; resmi sözleşme veya kurumsal beyan yerine geçmez.
+                </div>
+
+                <div class="yapay-mesaj-alani" id="yapayMesajAlani" aria-live="polite">
+                  <div class="yapay-mesaj-satir-kullanici">
+                    <div class="yapay-mesaj-kullanici">Bir üretim firmasında proje ilerleyişi ve kapasite büyümesini akademik danışmanlıkla nasıl yönetirsiniz?</div>
+                  </div>
+                  <div class="yapay-mesaj-satir-asistan">
+                    <div class="yapay-mesaj-asistan">
+                      <p>Bir şirkette büyümeyi ve proje ilerleyişini sürdürülebilir kılmak, sadece hedef koymakla değil, sahadaki gerçek darboğazları ölçülebilir mühendislik verisine dönüştürmekle mümkündür. Samsun Üniversitesi TTO bünyesinde verdiğim akademik danışmanlıklarda ilk adım olarak mevcut üretim hattını, iş paketlerini ve bakım-duruş kayıtlarını bilimsel bir çerçevede röntgenliyoruz.</p>
+                      <p>Öncelikle projenin iş kırılım yapısını (WBS) ve faz bazlı kilometre taşlarını netleştiriyoruz. Haftalık veya aylık teknik inceleme toplantılarında tedarik, imalat ve kalite ekipleri arasındaki senkronizasyon kopukluklarını tespit ediyor; Öz İnan Asansör ve TÜBİTAK 1831 mentörlüğü çalışmalarımızda olduğu gibi enerji yoğunluğunu, çevrim sürelerini ve maliyet kayıplarını aşağı çeken somut iyileştirmeler kurguluyoruz.</p>
+                      <p>Süreç sonunda firma yalnızca tek seferlik bir proje teslimatı almaz; kendi mühendislik ekibinin devam ettirebileceği standart operasyon prosedürlerine (SOP), istatistiksel kalite kontrol göstergelerine (KPI) ve yeni pazarlara ölçeklenmeye hazır bir kurumsal altyapıya kavuşur.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="yapay-oneri-cubugu">
+                  <button type="button" class="yapay-oneri-buton" data-ek-i18n="ai.chip1" data-ek-soru="1" data-soru-tr="Şirketlerde proje ilerleyişi ve büyüme danışmanlığını nasıl yürütüyorsunuz?" data-soru-en="How do you run project progress and growth consultancy for companies?">Proje İlerleyişi &amp; Büyüme</button>
+                  <button type="button" class="yapay-oneri-buton" data-ek-i18n="ai.chip2" data-ek-soru="1" data-soru-tr="Hafif raylı sistemlerde kurp yağlama ve üstyapı bakımı çalışmalarınız nelerdir?" data-soru-en="What is your research on light rail curve lubrication and track maintenance?">Kurp Yağlama &amp; Raylı Sistem</button>
+                  <button type="button" class="yapay-oneri-buton" data-ek-i18n="ai.chip3" data-ek-soru="1" data-soru-tr="TÜBİTAK 1831 ve TTO sanayi danışmanlığı başvurusu nasıl yapılır?" data-soru-en="How do TÜBİTAK 1831 and TTO industrial consultancy applications work?">TÜBİTAK 1831 &amp; TTO</button>
+                  <button type="button" class="yapay-oneri-buton" data-ek-i18n="ai.chip4" data-ek-soru="1" data-soru-tr="Yapay sinir ağları (YSA) ile kavşak gecikme modellemesi çalışmanızı anlatır mısınız?" data-soru-en="Could you explain your ANN intersection traffic delay modeling research?">YSA Trafik Modeli</button>
+                </div>
+
+                <div class="yapay-giris-alani">
+                  <form class="yapay-sohbet-formu" id="yapaySohbetFormu">
+                    <textarea id="yapaySoruGirisi" class="yapay-metin-kutusu" rows="2" placeholder="Sorunuzu yazın... (Enter ile gönderin, Shift+Enter yeni satır)" data-ek-placeholder="ai.placeholder" aria-label="YapayAliSamet soru girişi"></textarea>
+                    <button type="submit" class="yapay-gonder-buton" data-ek-i18n="ai.sendBtn">Gönder</button>
+                  </form>
+                </div>
+              </div>
+              <div class="yapay-kart-alt-not" data-ek-i18n="ai.caption">YapayAliSamet'e sorulmuş örnek bir soru ve verdiği cevap.</div>
+            </div>
           </div>
         </div>
 
@@ -1673,7 +1797,9 @@
   </div>
 
   <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/leaflet/leaflet.js"></script>
   <script src="assets/js/schema.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/consultancy-extras.js"></script>
 </body>
 </html>
