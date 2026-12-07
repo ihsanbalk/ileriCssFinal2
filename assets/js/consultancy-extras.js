@@ -193,6 +193,8 @@
       "map.statProjects": "PROJE & DANIŞMANLIK",
       "map.statRegions": "COĞRAFİ BÖLGE",
       "map.cardTitle": "Türkiye",
+      "map.layerStreet": "Harita",
+      "map.layerSat": "Uydu",
       "map.resetBtn": "Görünümü Sıfırla",
       "map.legendTitle": "Danışmanlık yoğunluğu",
       "map.legendLow": "Az",
@@ -231,6 +233,8 @@
       "map.statProjects": "PROJECTS & ENGAGEMENTS",
       "map.statRegions": "GEOGRAPHIC REGIONS",
       "map.cardTitle": "Türkiye",
+      "map.layerStreet": "Map",
+      "map.layerSat": "Satellite",
       "map.resetBtn": "Reset View",
       "map.legendTitle": "Consultancy density",
       "map.legendLow": "Low",
@@ -566,31 +570,31 @@
     });
 
     let activeTileGroup = null;
+    let activeLayerMode = "street";
     const markers = [];
 
-    function applyTileTheme(theme) {
+    function applyMapLayer(mode) {
+      activeLayerMode = mode === "satellite" ? "satellite" : "street";
       if (activeTileGroup) {
         map.removeLayer(activeTileGroup);
       }
 
-      const isObsidian = theme === "obsidian";
-      const baseUrl = isObsidian
-        ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
-        : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
-      const refUrl = isObsidian
-        ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
-        : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
-
-      const baseLayer = L.tileLayer(baseUrl, {
-        maxZoom: 16,
-        attribution: "&copy; Esri, HERE, Garmin, OpenStreetMap"
-      });
-
-      const refLayer = L.tileLayer(refUrl, {
-        maxZoom: 16
-      });
-
-      activeTileGroup = L.layerGroup([baseLayer, refLayer]).addTo(map);
+      if (activeLayerMode === "satellite") {
+        const satBase = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 18,
+          attribution: "&copy; Esri, Maxar, Earthstar Geographics, OpenStreetMap"
+        });
+        const satRef = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 18
+        });
+        activeTileGroup = L.layerGroup([satBase, satRef]).addTo(map);
+      } else {
+        const streetLayer = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+          maxZoom: 18,
+          attribution: "&copy; Esri, HERE, Garmin, OpenStreetMap"
+        });
+        activeTileGroup = L.layerGroup([streetLayer]).addTo(map);
+      }
     }
 
     function getRadius(item) {
@@ -599,15 +603,20 @@
       return 7 + item.count;
     }
 
-    function getMarkerStyle(theme, hovered) {
-      if (theme === "obsidian") {
+    function getMarkerStyle(level, hovered) {
+      if (level === "cok") {
         return hovered
-          ? { fillColor: "#f3ead6", color: "#d6b159", weight: 2.5, fillOpacity: 0.96, opacity: 1 }
-          : { fillColor: "#d6b159", color: "#14110f", weight: 2, fillOpacity: 0.84, opacity: 0.96 };
+          ? { fillColor: "#b91c1c", color: "#ffffff", weight: 3, fillOpacity: 0.98, opacity: 1 }
+          : { fillColor: "#d9381e", color: "#ffffff", weight: 2.6, fillOpacity: 0.88, opacity: 0.98 };
+      }
+      if (level === "orta") {
+        return hovered
+          ? { fillColor: "#c2410c", color: "#ffffff", weight: 2.8, fillOpacity: 0.98, opacity: 1 }
+          : { fillColor: "#e07a16", color: "#ffffff", weight: 2.3, fillOpacity: 0.86, opacity: 0.96 };
       }
       return hovered
-        ? { fillColor: "#9c711c", color: "#1f1711", weight: 2.5, fillOpacity: 0.94, opacity: 1 }
-        : { fillColor: "#2c2219", color: "#faf4e8", weight: 2, fillOpacity: 0.82, opacity: 0.95 };
+        ? { fillColor: "#0f766e", color: "#ffffff", weight: 2.5, fillOpacity: 0.98, opacity: 1 }
+        : { fillColor: "#0d9488", color: "#ffffff", weight: 2, fillOpacity: 0.86, opacity: 0.96 };
     }
 
     function buildPopupHtml(item, lang) {
@@ -645,15 +654,24 @@
       return item.name + " · " + item.count + " " + unit;
     }
 
-    const initialTheme = getCurrentTheme();
     const initialLang = getCurrentLang();
-    applyTileTheme(initialTheme);
+    applyMapLayer(activeLayerMode);
+
+    L.marker([41.2867, 36.33], {
+      icon: L.divIcon({
+        className: "harita-merkez-nabiz",
+        html: '<span class="harita-nabiz-halka"></span>',
+        iconSize: [44, 44],
+        iconAnchor: [22, 22]
+      }),
+      interactive: false
+    }).addTo(map);
 
     DANISMANLIK_SEHIRLERI.forEach(function (item) {
       const baseRadius = getRadius(item);
       const marker = L.circleMarker([item.lat, item.lng], Object.assign({
         radius: baseRadius
-      }, getMarkerStyle(initialTheme, false))).addTo(map);
+      }, getMarkerStyle(item.level, false))).addTo(map);
 
       marker.bindTooltip(buildTooltipText(item, initialLang), {
         direction: "top",
@@ -666,18 +684,27 @@
       });
 
       marker.on("mouseover", function () {
-        const theme = getCurrentTheme();
         marker.setRadius(baseRadius + 3);
-        marker.setStyle(getMarkerStyle(theme, true));
+        marker.setStyle(getMarkerStyle(item.level, true));
       });
 
       marker.on("mouseout", function () {
-        const theme = getCurrentTheme();
         marker.setRadius(baseRadius);
-        marker.setStyle(getMarkerStyle(theme, false));
+        marker.setStyle(getMarkerStyle(item.level, false));
       });
 
       markers.push({ item: item, marker: marker, baseRadius: baseRadius });
+    });
+
+    const layerBtns = document.querySelectorAll(".harita-katman-buton[data-harita-katman]");
+    layerBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const nextMode = btn.getAttribute("data-harita-katman") || "street";
+        layerBtns.forEach(function (b) {
+          b.classList.toggle("secili", b.getAttribute("data-harita-katman") === nextMode);
+        });
+        applyMapLayer(nextMode);
+      });
     });
 
     const resetBtn = document.getElementById("haritaSifirlaButon");
@@ -709,11 +736,10 @@
     }, 350);
 
     return {
-      updateTheme: function (theme) {
-        applyTileTheme(theme);
+      updateTheme: function () {
         markers.forEach(function (entry) {
           entry.marker.setRadius(entry.baseRadius);
-          entry.marker.setStyle(getMarkerStyle(theme, false));
+          entry.marker.setStyle(getMarkerStyle(entry.item.level, false));
         });
       },
       updateLanguage: function (lang) {

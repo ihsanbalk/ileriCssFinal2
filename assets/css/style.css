@@ -6732,6 +6732,91 @@ body {
   background: #14110f;
 }
 
+.harita-ust-kontroller {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.harita-katman-grup {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem;
+  border-radius: 99px;
+  border: 1px solid rgba(156, 113, 28, 0.28);
+  background: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .harita-katman-grup {
+  border-color: rgba(214, 177, 89, 0.28);
+  background: #181411;
+}
+
+.harita-katman-buton {
+  border: none;
+  border-radius: 99px;
+  padding: 0.28rem 0.72rem;
+  background: transparent;
+  color: #48382a;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.harita-katman-buton:hover {
+  color: #1f1711;
+}
+
+.harita-katman-buton.secili {
+  background: #1f1711;
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .harita-katman-buton {
+  color: #d4cab8;
+}
+
+[data-codex-theme="obsidian"] .harita-katman-buton:hover {
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .harita-katman-buton.secili {
+  background: #d6b159;
+  color: #14110f;
+}
+
+[data-codex-theme="obsidian"] .turkiye-harita-alani .leaflet-tile-pane {
+  filter: brightness(0.90) contrast(1.06);
+}
+
+.harita-merkez-nabiz {
+  pointer-events: none;
+}
+
+.harita-nabiz-halka {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2.5px solid #d9381e;
+  background: rgba(217, 56, 30, 0.24);
+  animation: haritaNabiz 2.1s infinite ease-out;
+}
+
+@keyframes haritaNabiz {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
 .harita-tuval-kapsayici {
   position: relative;
   width: 100%;
@@ -6800,39 +6885,33 @@ body {
 }
 
 .lejant-daire-az {
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background: #2c2219;
+  background: #0d9488;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
   display: inline-block;
-}
-
-[data-codex-theme="obsidian"] .lejant-daire-az {
-  background: #d6b159;
 }
 
 .lejant-daire-orta {
-  width: 12px;
-  height: 12px;
+  width: 13px;
+  height: 13px;
   border-radius: 50%;
-  background: #2c2219;
+  background: #e07a16;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
   display: inline-block;
-}
-
-[data-codex-theme="obsidian"] .lejant-daire-orta {
-  background: #d6b159;
 }
 
 .lejant-daire-cok {
-  width: 16px;
-  height: 16px;
+  width: 17px;
+  height: 17px;
   border-radius: 50%;
-  background: #2c2219;
+  background: #d9381e;
+  border: 1.5px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
   display: inline-block;
-}
-
-[data-codex-theme="obsidian"] .lejant-daire-cok {
-  background: #d6b159;
 }
 
 .turkiye-harita-alani .leaflet-control-zoom a {
@@ -7680,6 +7759,10 @@ body {
     display: none !important;
   }
 
+  .harita-katman-grup {
+    display: none !important;
+  }
+
   .wa-kenar-cubuk {
     display: none !important;
   }
@@ -7714,4 +7797,101 @@ body {
     border: 1px solid #cccccc !important;
     break-inside: avoid;
   }
+}
+
+.hero-sosyal-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+  margin-top: 0.85rem;
+}
+
+.sosyal-medya-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+}
+
+.sosyal-etiket {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #766351;
+  margin-right: 0.25rem;
+}
+
+[data-codex-theme="obsidian"] .sosyal-etiket {
+  color: #9e9383;
+}
+
+.sosyal-buton {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(156, 113, 28, 0.30);
+  background: #faf4e8;
+  color: #48382a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.96rem;
+  text-decoration: none;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.sosyal-buton:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+}
+
+[data-codex-theme="obsidian"] .sosyal-buton {
+  border-color: rgba(214, 177, 89, 0.28);
+  background: #211c18;
+  color: #d4cab8;
+}
+
+.sosyal-linkedin:hover {
+  background: #0a66c2;
+  border-color: #0a66c2;
+}
+
+.sosyal-instagram:hover {
+  background: #e1306c;
+  border-color: #e1306c;
+}
+
+.sosyal-x:hover {
+  background: #14171a;
+  border-color: #14171a;
+}
+
+[data-codex-theme="obsidian"] .sosyal-x:hover {
+  background: #f3ead6;
+  border-color: #f3ead6;
+  color: #14110f;
+}
+
+.sosyal-researchgate:hover {
+  background: #00ccbb;
+  border-color: #00ccbb;
+  color: #0e1e1c;
+}
+
+.sosyal-scholar:hover {
+  background: #4285f4;
+  border-color: #4285f4;
+}
+
+.sosyal-avesis:hover {
+  background: #9c711c;
+  border-color: #9c711c;
+}
+
+[data-codex-theme="obsidian"] .sosyal-avesis:hover {
+  background: #d6b159;
+  border-color: #d6b159;
+  color: #14110f;
 }
