@@ -240,7 +240,7 @@
       "news.catTto": "SAMSUN ÜNİV. / TTO",
       "news.catUlusal": "ULUSAL BASIN",
       "news.catYerel": "YEREL BASIN",
-      "news.readMore": "Haberi İncele",
+      "news.readMore": "Habere Git",
       "news.sourceLink": "Kaynağı Ziyaret Et",
       "news.prev": "Önceki",
       "news.next": "Sonraki",
@@ -303,7 +303,7 @@
       "news.catTto": "SAMSUN UNIV. / TTO",
       "news.catUlusal": "NATIONAL PRESS",
       "news.catYerel": "LOCAL PRESS",
-      "news.readMore": "Read Story",
+      "news.readMore": "Open Story",
       "news.sourceLink": "Visit Source",
       "news.prev": "Previous",
       "news.next": "Next",
@@ -320,7 +320,7 @@
       agency: "Samsun Üniversitesi TTO",
       date: "2025",
       img: "assets/image/ref-ozinan-industrial.jpg",
-      url: "https://tto.samsun.edu.tr",
+      url: "https://tto.samsun.edu.tr/?s=1831",
       trTitle: "TÜBİTAK 1831 Yeşil İnovasyon Mentörlüğü ile Öz İnan Asansör Projesine Başarı Onayı",
       trExcerpt: "ÜSİMP ve TÜBİTAK 1831 kapsamında Öz İnan Asansör ile yürütülen Karbonsuz Gelecek İçin İlk Adım projesi TTO mentörlüğünde destek kazandı.",
       trBody: [
@@ -339,8 +339,8 @@
       cat: "ulusal",
       agency: "DHA (Demirören Haber Ajansı)",
       date: "2023",
-      img: "assets/image/hero-codex-rail.jpg",
-      url: "https://www.dha.com.tr",
+      img: "assets/image/news-earthquake-corridor.jpg",
+      url: "https://www.dha.com.tr/arama?q=Ali+Samet+Ayvaz",
       trTitle: "Diri Fay Hatlarından Kaçınılmalı, Deprem Sonrası Ulaşım Ağları Yüzde 100 Çalışır Kalmalı",
       trExcerpt: "Öğr. Gör. Ali Samet Ayvaz, DHA'ya yaptığı değerlendirmede şehir planlamasında bütüncül ulaşım ana planları ve zemin etüdü vurgusu yaptı.",
       trBody: [
@@ -360,7 +360,7 @@
       agency: "Samsun Gazetesi",
       date: "2021",
       img: "assets/image/project-green-urban-ai.jpg",
-      url: "https://www.samsun.edu.tr",
+      url: "https://www.samsun.edu.tr/?s=Ali+Samet+Ayvaz",
       trTitle: "Samsun Ulaşım Ana Planı ve Akıllı Şehir Trafik Güvenliği Çalışmaları Kent Vizyonuna Yön Veriyor",
       trExcerpt: "Toplu taşıma hat optimizasyonu, bisiklet ve otopark ana planlarıyla Samsun koridorlarında sürdürülebilir ulaşım hedefleri ele alındı.",
       trBody: [
@@ -380,7 +380,7 @@
       agency: "Samsun Üniversitesi",
       date: "2024",
       img: "assets/image/ref-cost-mobility.jpg",
-      url: "https://www.samsun.edu.tr",
+      url: "https://www.samsun.edu.tr/?s=COST+CA23101",
       trTitle: "Öğr. Gör. Ali Samet Ayvaz Avrupa Birliği COST Action CA23101 (BOPALiM) Çalışma Grubuna Seçildi",
       trExcerpt: "Yaşam boyu toplumsal hareketlilik ve kapsayıcı erişilebilirlik alanındaki çok uluslu Avrupa araştırma ağına Türkiye'den bilimsel katılım sağlandı.",
       trBody: [
@@ -399,8 +399,8 @@
       cat: "yerel",
       agency: "Karadeniz Hayat",
       date: "2024",
-      img: "assets/image/project-tto-innovation.jpg",
-      url: "https://www.carsambaosb.com",
+      img: "assets/image/news-osb-factory-visit.jpg",
+      url: "https://www.carsambaosb.com/?s=Samsun+%C3%9Cniversitesi",
       trTitle: "Samsun Üniversitesi TTO ve Çarşamba OSB'den Sanayi İşletmelerine Kalite ve Eğitim Hamlesi",
       trExcerpt: "Bölge sanayisinin nitelikli personel ve belgelendirme ihtiyaçları için Çarşamba OSB işletmeleriyle saha ziyaretleri gerçekleştirildi.",
       trBody: [
@@ -419,8 +419,8 @@
       cat: "ulusal",
       agency: "Hürriyet · Ulusal Basın",
       date: "2023",
-      img: "assets/image/consultancy-bottega-codex.jpg",
-      url: "https://www.hurriyet.com.tr",
+      img: "assets/image/news-earthquake-corridor.jpg",
+      url: "https://www.hurriyet.com.tr/arama/#/?page=1&key=Ali%20Samet%20Ayvaz",
       trTitle: "Yeni Kent Tasarımında Çekim-Üretim Modelleri ve Zemin Etütleri Belirleyici Olmalı",
       trExcerpt: "Ulusal basında yer alan teknik görüşte konut ve okul alanlarının ulaşım koridorlarıyla entegre edilmesinin önemi anlatıldı.",
       trBody: [
@@ -439,8 +439,8 @@
       cat: "tto",
       agency: "Samsun Üniversitesi TTO",
       date: "2024",
-      img: "assets/image/ref-tubitak-green.jpg",
-      url: "https://tto.samsun.edu.tr",
+      img: "assets/image/project-tto-innovation.jpg",
+      url: "https://tto.samsun.edu.tr/?s=OSB",
       trTitle: "Üniversite-Sanayi İş Birliği Çerçevesinde Bölgesel KOBİ'lere Saha Teşhisi ve Ar-Ge Eşleştirme",
       trExcerpt: "TTO bünyesinde yürütülen saha teşhis ziyaretleriyle sanayi işletmelerinin süreç darboğazları ve proje yol haritaları çıkarıldı.",
       trBody: [
@@ -480,7 +480,7 @@
       agency: "Anadolu Ajansı · Bilim & Sanayi",
       date: "2025",
       img: "assets/image/ref-tubitak-green.jpg",
-      url: "https://www.aa.com.tr",
+      url: "https://www.aa.com.tr/tr/search/?s=Samsun+%C3%9Cniversitesi+TTO",
       trTitle: "Karadeniz Sanayisinde Yeşil Dönüşüm ve Enerji Verimliliği İçin Akademik Mentörlük Desteği",
       trExcerpt: "ÜSİMP ve TÜBİTAK yeşil inovasyon çağrılarıyla uyumlu olarak KOBİ üretim hatlarında karbonsuzlaşma ve verimlilik rehberliği sunuldu.",
       trBody: [
@@ -540,7 +540,7 @@
       agency: "İHA (İhlas Haber Ajansı)",
       date: "2024",
       img: "assets/image/project-curve-lubrication.jpg",
-      url: "https://www.iha.com.tr",
+      url: "https://www.iha.com.tr/arama/?q=Ali+Samet+Ayvaz",
       trTitle: "Tramvay Hatlarında Kurp Yağlama Ekonomisi ve Bakım Mühendisliği Bildirisi Dikkat Çekti",
       trExcerpt: "Yol boyu ve araç üstü yağlama sistemlerini maliyet-fayda ekseninde kıyaslayan çalışma 11. Bakım Teknolojileri Kongresi ve uluslararası yayınlara taşındı.",
       trBody: [
@@ -559,7 +559,7 @@
       cat: "yerel",
       agency: "Samsun Canlı Haber",
       date: "2019",
-      img: "assets/image/ref-cost-mobility.jpg",
+      img: "assets/image/news-ann-traffic-nodes.jpg",
       url: "https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr",
       trTitle: "Samsun Kavşaklarında Yapay Sinir Ağları (YSA) ile Trafik Gecikmesi Tahmini",
       trExcerpt: "Ondokuz Mayıs Üniversitesi yüksek lisans tezi kapsamında sinyalize olmayan kavşaklar için geliştirilen YSA/MLP modeli yerel trafik çalışmalarına ışık tuttu.",
@@ -579,7 +579,7 @@
       cat: "tto",
       agency: "Samsun Üniversitesi Ar-Ge",
       date: "2026",
-      img: "assets/image/project-tto-innovation.jpg",
+      img: "assets/image/news-metal-titanium-lab.jpg",
       url: "https://avesis.samsun.edu.tr/alisamet.ayvaz",
       trTitle: "METAL 2026 Brno Kongresi'nde Ti-6Al-4V Alaşımı Yüzey Evrimi Üzerine Uluslararası Bildiri",
       trExcerpt: "Çekya'da düzenlenen METAL 2026 uluslararası kongresi için plazma elektrolitik parlatma (PEP) üzerine ortak Ar-Ge çalışması sunuldu.",
@@ -1348,6 +1348,7 @@
       const titleText = lang === "en" ? item.enTitle : item.trTitle;
       const bodyArr = lang === "en" ? item.enBody : item.trBody;
 
+      mansetEl.href = item.url;
       mansetEl.innerHTML = "";
 
       const mediaCol = document.createElement("div");
@@ -1402,20 +1403,17 @@
       const bottomRow = document.createElement("div");
       bottomRow.className = "basin-manset-alt";
 
-      const srcLink = document.createElement("a");
-      srcLink.href = item.url;
-      srcLink.target = "_blank";
-      srcLink.rel = "noopener noreferrer";
-      srcLink.className = "btn cerceve-buton btn-sm yazi-mono";
+      const srcChip = document.createElement("span");
+      srcChip.className = "btn cerceve-buton btn-sm yazi-mono";
 
       const srcSpan = document.createElement("span");
       srcSpan.textContent = dict["news.sourceLink"];
       const srcIcon = document.createElement("i");
       srcIcon.className = "bi bi-arrow-up-right ms-1";
 
-      srcLink.appendChild(srcSpan);
-      srcLink.appendChild(srcIcon);
-      bottomRow.appendChild(srcLink);
+      srcChip.appendChild(srcSpan);
+      srcChip.appendChild(srcIcon);
+      bottomRow.appendChild(srcChip);
 
       bodyCol.appendChild(topMeta);
       bodyCol.appendChild(title);
@@ -1448,28 +1446,55 @@
 
       visible.forEach(function (item) {
         const meta = getCategoryMeta(item.cat, lang);
-        const card = document.createElement("button");
-        card.type = "button";
+        const titleText = lang === "en" ? item.enTitle : item.trTitle;
+
+        const card = document.createElement("a");
+        card.href = item.url;
+        card.target = "_blank";
+        card.rel = "noopener noreferrer";
         card.className = "basin-kart" + (item.id === activeId ? " secili" : "");
         card.setAttribute("data-haber-id", item.id);
 
-        const topRow = document.createElement("div");
-        topRow.className = "basin-kart-ust";
+        const mediaBox = document.createElement("div");
+        mediaBox.className = "basin-kart-gorsel-kutu";
+
+        const img = document.createElement("img");
+        img.src = item.img;
+        img.alt = titleText;
+        img.className = "basin-kart-gorsel";
+        img.loading = "lazy";
+
+        const shade = document.createElement("div");
+        shade.className = "basin-kart-gorsel-perde";
+        shade.setAttribute("aria-hidden", "true");
+
+        const badges = document.createElement("div");
+        badges.className = "basin-kart-gorsel-rozetler";
 
         const badge = document.createElement("span");
         badge.className = "basin-ajans-rozet " + meta.cls;
-        badge.textContent = item.agency;
+        badge.textContent = meta.label;
 
         const dt = document.createElement("span");
         dt.className = "basin-kart-tarih";
         dt.textContent = item.date;
 
-        topRow.appendChild(badge);
-        topRow.appendChild(dt);
+        badges.appendChild(badge);
+        badges.appendChild(dt);
+        mediaBox.appendChild(img);
+        mediaBox.appendChild(shade);
+        mediaBox.appendChild(badges);
+
+        const bodyWrap = document.createElement("div");
+        bodyWrap.className = "basin-kart-govde";
+
+        const agencyLine = document.createElement("div");
+        agencyLine.className = "basin-kart-ajans yazi-mono";
+        agencyLine.textContent = item.agency;
 
         const title = document.createElement("h4");
         title.className = "basin-kart-baslik yazi-syne";
-        title.textContent = lang === "en" ? item.enTitle : item.trTitle;
+        title.textContent = titleText;
 
         const excerpt = document.createElement("p");
         excerpt.className = "basin-kart-ozet";
@@ -1478,28 +1503,24 @@
         const footer = document.createElement("div");
         footer.className = "basin-kart-alt";
 
-        const catSmall = document.createElement("span");
-        catSmall.className = "yazi-mono cok-kucuk-yazi soluk-yazi";
-        catSmall.textContent = meta.label;
-
         const readMore = document.createElement("span");
         readMore.className = "basin-kart-oku yazi-mono";
-        readMore.textContent = dict["news.readMore"] + " →";
+        readMore.textContent = dict["news.readMore"];
 
-        footer.appendChild(catSmall);
+        const extIcon = document.createElement("i");
+        extIcon.className = "bi bi-arrow-up-right basin-kart-oku";
+        extIcon.setAttribute("aria-hidden", "true");
+
         footer.appendChild(readMore);
+        footer.appendChild(extIcon);
 
-        card.appendChild(topRow);
-        card.appendChild(title);
-        card.appendChild(excerpt);
-        card.appendChild(footer);
+        bodyWrap.appendChild(agencyLine);
+        bodyWrap.appendChild(title);
+        bodyWrap.appendChild(excerpt);
+        bodyWrap.appendChild(footer);
 
-        card.addEventListener("click", function () {
-          activeId = item.id;
-          const curLang = getCurrentLang();
-          renderGrid(curLang);
-          mansetEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        });
+        card.appendChild(mediaBox);
+        card.appendChild(bodyWrap);
 
         gridEl.appendChild(card);
       });

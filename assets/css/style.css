@@ -8311,12 +8311,27 @@ body[data-page] textarea:focus-visible {
   overflow: hidden;
   box-shadow: 0 22px 54px rgba(38, 25, 14, 0.14);
   margin-bottom: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.basin-manset-kart:hover {
+  transform: translateY(-3px);
+  border-color: #9c711c;
+  color: inherit;
 }
 
 [data-codex-theme="obsidian"] .basin-manset-kart {
   background: rgba(33, 28, 24, 0.94);
   border-color: rgba(214, 177, 89, 0.26);
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+  color: inherit;
+}
+
+[data-codex-theme="obsidian"] .basin-manset-kart:hover {
+  border-color: #d6b159;
+  color: inherit;
 }
 
 .basin-manset-gorsel-kutu {
@@ -8460,13 +8475,16 @@ body[data-page] textarea:focus-visible {
 .basin-kart {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   text-align: left;
   width: 100%;
   background: rgba(250, 244, 232, 0.94);
   border: 1px solid rgba(156, 113, 28, 0.24);
   border-radius: 16px;
-  padding: 1.25rem 1.35rem;
+  padding: 0;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
   cursor: pointer;
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -8474,7 +8492,77 @@ body[data-page] textarea:focus-visible {
 .basin-kart:hover {
   transform: translateY(-3px);
   border-color: #9c711c;
+  color: inherit;
   box-shadow: 0 14px 32px rgba(38, 25, 14, 0.10);
+}
+
+.basin-kart-gorsel-kutu {
+  position: relative;
+  width: 100%;
+  height: 162px;
+  background: #17120d;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.basin-kart-gorsel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.basin-kart:hover .basin-kart-gorsel {
+  transform: scale(1.05);
+}
+
+.basin-kart-gorsel-perde {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 15, 11, 0.12) 0%, rgba(20, 15, 11, 0.72) 100%);
+  pointer-events: none;
+}
+
+.basin-kart-gorsel-rozetler {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  z-index: 2;
+}
+
+.basin-kart-gorsel-rozetler .basin-kart-tarih {
+  background: rgba(20, 15, 11, 0.84);
+  color: #f3ead6;
+  padding: 0.18rem 0.55rem;
+  border-radius: 99px;
+}
+
+.basin-kart-gorsel-rozetler .basin-ajans-rozet {
+  background: rgba(20, 15, 11, 0.86);
+}
+
+.basin-kart-govde {
+  padding: 1.15rem 1.25rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.basin-kart-ajans {
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9c711c;
+  margin-bottom: 0.42rem;
+}
+
+[data-codex-theme="obsidian"] .basin-kart-ajans {
+  color: #d6b159;
 }
 
 .basin-kart.secili {
