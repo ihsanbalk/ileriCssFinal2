@@ -201,10 +201,13 @@
       "map.legendMed": "Orta",
       "map.legendHigh": "Çok",
       "map.note": "Haritadaki baloncukların üzerine gelerek proje sayısını, tıklayarak il bazlı danışmanlık özetini inceleyebilirsiniz.",
+      "map.viewAria": "Harita görünümü",
+      "map.regionAria": "Danışmanlık Verilen Şehirler Haritası",
       "wa.tag": "ETKİLEŞİMLİ SOHBET STÜDYOSU",
       "wa.title": "YapayAliSamet ile Anlık Danışmanlık Sohbeti",
       "wa.sub": "Akademik yayınlarım, SAMULAŞ raylı sistem tecrübem, Samsun Büyükşehir ulaşım ana planları ve TTO sanayi danışmanlığı yaklaşımım hakkında doğrudan mesaj gönderin.",
       "wa.sidebarTitle": "Danışmanlık Kanalları",
+      "wa.activeBadge": "5 AKTİF",
       "wa.online": "çevrimiçi · Akademik & TTO Asistanı",
       "wa.typing": "yazıyor...",
       "wa.today": "BUGÜN",
@@ -223,7 +226,27 @@
       "wa.t5Title": "EU COST & METAL 2026",
       "wa.t5Prev": "BOPALiM, Ti-6Al-4V ve akademik yayınlar",
       "wa.placeholder": "Bir mesaj yazın... (Enter gönderir, Shift+Enter alt satır)",
-      "wa.sendAria": "Mesajı gönder"
+      "wa.sendAria": "Mesajı gönder",
+      "wa.topicsAria": "Danışmanlık Konuları",
+      "wa.avatarAlt": "Öğr. Gör. Ali Samet Ayvaz",
+      "news.tag": "BASIN & TTO HABER ARŞİVİ",
+      "news.titleA": "Basında &",
+      "news.titleB": "TTO Haberlerinde",
+      "news.sub": "Samsun yerel haber ajansları, ulusal basın kuruluşları ve Samsun Üniversitesi TTO bültenlerinde yer alan proje, demeç ve akademik iş birliği haberleri.",
+      "news.fAll": "Tümü",
+      "news.fTto": "Samsun Üniv. & TTO",
+      "news.fUlusal": "Ulusal Ajanslar",
+      "news.fYerel": "Samsun Yerel Basın",
+      "news.catTto": "SAMSUN ÜNİV. / TTO",
+      "news.catUlusal": "ULUSAL BASIN",
+      "news.catYerel": "YEREL BASIN",
+      "news.readMore": "Haberi İncele",
+      "news.sourceLink": "Kaynağı Ziyaret Et",
+      "news.prev": "Önceki",
+      "news.next": "Sonraki",
+      "news.showAll": "Tümünü Gör (14)",
+      "news.showPaged": "Sayfalı Görünüme Dön",
+      "news.pageWord": "Sayfa"
     },
     en: {
       "map.tag": "GEOGRAPHIC CONSULTANCY FOOTPRINT",
@@ -241,10 +264,13 @@
       "map.legendMed": "Medium",
       "map.legendHigh": "High",
       "map.note": "Hover over bubbles to inspect engagement volume, or click any province marker for a sector summary.",
+      "map.viewAria": "Map layer view",
+      "map.regionAria": "Map of Cities Where Consultancy Is Provided",
       "wa.tag": "INTERACTIVE CHAT STUDIO",
       "wa.title": "Instant Consultancy Chat with YapayAliSamet",
       "wa.sub": "Send a direct message to explore my publications, SAMULAŞ light rail engineering, Samsun transport master plans, and Samsun University TTO industrial consultancy methodology.",
       "wa.sidebarTitle": "Consultancy Channels",
+      "wa.activeBadge": "5 ACTIVE",
       "wa.online": "online · Academic & TTO Assistant",
       "wa.typing": "typing...",
       "wa.today": "TODAY",
@@ -263,9 +289,312 @@
       "wa.t5Title": "EU COST & METAL 2026",
       "wa.t5Prev": "BOPALiM network & Ti-6Al-4V research",
       "wa.placeholder": "Type a message... (Enter sends, Shift+Enter new line)",
-      "wa.sendAria": "Send message"
+      "wa.sendAria": "Send message",
+      "wa.topicsAria": "Consultancy Topics",
+      "wa.avatarAlt": "Lecturer Ali Samet Ayvaz",
+      "news.tag": "PRESS & TTO NEWS ARCHIVE",
+      "news.titleA": "In the Press &",
+      "news.titleB": "TTO Bulletins",
+      "news.sub": "Curated news coverage, expert interviews, and university-industry bulletins from Samsun local press, national news agencies, and Samsun University TTO.",
+      "news.fAll": "All",
+      "news.fTto": "Samsun Univ. & TTO",
+      "news.fUlusal": "National Agencies",
+      "news.fYerel": "Samsun Local Press",
+      "news.catTto": "SAMSUN UNIV. / TTO",
+      "news.catUlusal": "NATIONAL PRESS",
+      "news.catYerel": "LOCAL PRESS",
+      "news.readMore": "Read Story",
+      "news.sourceLink": "Visit Source",
+      "news.prev": "Previous",
+      "news.next": "Next",
+      "news.showAll": "View All (14)",
+      "news.showPaged": "Back to Paged View",
+      "news.pageWord": "Page"
     }
   };
+
+  const BASIN_HABERLERI = [
+    {
+      id: "tto-tubitak-1831",
+      cat: "tto",
+      agency: "Samsun Üniversitesi TTO",
+      date: "2025",
+      img: "assets/image/ref-ozinan-industrial.jpg",
+      url: "https://tto.samsun.edu.tr",
+      trTitle: "TÜBİTAK 1831 Yeşil İnovasyon Mentörlüğü ile Öz İnan Asansör Projesine Başarı Onayı",
+      trExcerpt: "ÜSİMP ve TÜBİTAK 1831 kapsamında Öz İnan Asansör ile yürütülen Karbonsuz Gelecek İçin İlk Adım projesi TTO mentörlüğünde destek kazandı.",
+      trBody: [
+        "Samsun Üniversitesi Teknoloji Transfer Ofisi (TTO) koordinasyonunda ve Öğr. Gör. Ali Samet Ayvaz'ın akademik mentörlüğünde Öz İnan Asansör San. Tic. Ltd. Şti. ile yürütülen 'Karbonsuz Gelecek İçin İlk Adım' projesi, TÜBİTAK 1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı kapsamında başarı elde etti.",
+        "Üretim hattında enerji yoğunluğunun düşürülmesi, atık yönetimi ve yeşil mutabakata uyumlu kalite standartlarının yapılandırılmasıyla bölge sanayisine örnek bir üniversite-sanayi dönüşüm modeli kazandırıldı."
+      ],
+      enTitle: "TÜBİTAK 1831 Green Innovation Mentorship Milestone with Öz İnan Elevator",
+      enExcerpt: "Co-developed under ÜSİMP and Samsun University TTO mentorship, the decarbonization project secured TÜBİTAK 1831 recognition.",
+      enBody: [
+        "Under the mentorship of Lecturer Ali Samet Ayvaz and coordination of Samsun University Technology Transfer Office (TTO), the 'First Step Toward a Carbon-Free Future' industrial project with Öz İnan Elevator achieved approval under the TÜBİTAK 1831 Green Innovation Technology Mentorship Call.",
+        "The collaboration established measurable factory energy-intensity targets, streamlined production milestones, and aligned operations with European Green Deal benchmarks."
+      ]
+    },
+    {
+      id: "ulusal-dha-deprem",
+      cat: "ulusal",
+      agency: "DHA (Demirören Haber Ajansı)",
+      date: "2023",
+      img: "assets/image/hero-codex-rail.jpg",
+      url: "https://www.dha.com.tr",
+      trTitle: "Diri Fay Hatlarından Kaçınılmalı, Deprem Sonrası Ulaşım Ağları Yüzde 100 Çalışır Kalmalı",
+      trExcerpt: "Öğr. Gör. Ali Samet Ayvaz, DHA'ya yaptığı değerlendirmede şehir planlamasında bütüncül ulaşım ana planları ve zemin etüdü vurgusu yaptı.",
+      trBody: [
+        "Demirören Haber Ajansı'na (DHA) konuşan Samsun Üniversitesi Öğretim Görevlisi ve İnşaat Mühendisi Ali Samet Ayvaz, kentlerin afetlere dirençli biçimde yeniden planlanmasında jeolojik mikro bölgelendirmenin ve diri fay hatlarından uzak durulmasının hayati önem taşıdığını vurguladı.",
+        "Ayvaz, konut, eğitim ve sağlık alanlarının ulaşım ana planlarıyla birlikte tasarlanması gerektiğini belirterek; arama-kurtarma lojistiğinin aksamaması için karayolu, demiryolu ve havayolu yapılarının yüzde 100 hizmet verebilir düzeyde tutulmasının şart olduğunu ifade etti."
+      ],
+      enTitle: "Active Fault Zones Must Be Avoided and Post-Quake Transport Corridors Kept 100% Operational",
+      enExcerpt: "Speaking to DHA, Lecturer Ali Samet Ayvaz stressed integrated transport master planning and rigorous geotechnical design.",
+      enBody: [
+        "In an interview distributed nationwide by Demirören News Agency (DHA), Lecturer and Civil Engineer Ali Samet Ayvaz emphasized that geological micro-zonation and avoiding active fault zones are non-negotiable in disaster-resilient city planning.",
+        "He highlighted that housing, schools, and hospitals must be co-planned with integrated transport networks so highways, railways, and airports remain fully operational for search-and-rescue logistics."
+      ]
+    },
+    {
+      id: "yerel-samsun-ulasim",
+      cat: "yerel",
+      agency: "Samsun Gazetesi",
+      date: "2021",
+      img: "assets/image/project-green-urban-ai.jpg",
+      url: "https://www.samsun.edu.tr",
+      trTitle: "Samsun Ulaşım Ana Planı ve Akıllı Şehir Trafik Güvenliği Çalışmaları Kent Vizyonuna Yön Veriyor",
+      trExcerpt: "Toplu taşıma hat optimizasyonu, bisiklet ve otopark ana planlarıyla Samsun koridorlarında sürdürülebilir ulaşım hedefleri ele alındı.",
+      trBody: [
+        "Samsun Büyükşehir Belediyesi Ulaşım Dairesi Başkanlığı bünyesinde yürütülen Samsun Ulaşım Ana Planı, Toplu Taşıma Hat Optimizasyonu, Bisiklet Ana Planı ve Otopark Ana Planı projelerinde mühendislik ve idari ekip görevlerinde bulunan Ali Samet Ayvaz'ın çalışmaları yerel basında öne çıktı.",
+        "Kent ölçekli çekim-üretim modelleriyle toplu taşıma entegrasyonu ve kavşak güvenliği kapasitesinin artırılması hedeflendi."
+      ],
+      enTitle: "Samsun Transportation Master Plan & Smart Traffic Safety Shape Urban Mobility",
+      enExcerpt: "Public transit optimization, cycling, and parking master plans advanced sustainable corridor flow across Samsun.",
+      enBody: [
+        "Featured in Samsun local press, engineering contributions by Ali Samet Ayvaz within Samsun Metropolitan Municipality's Department of Transportation covered the Transportation Master Plan, Public Transit Line Optimization, Cycling, and Parking Master Plans.",
+        "Corridor-level trip generation and distribution modeling boosted public transit integration and intersection capacity."
+      ]
+    },
+    {
+      id: "tto-eu-cost",
+      cat: "tto",
+      agency: "Samsun Üniversitesi",
+      date: "2024",
+      img: "assets/image/ref-cost-mobility.jpg",
+      url: "https://www.samsun.edu.tr",
+      trTitle: "Öğr. Gör. Ali Samet Ayvaz Avrupa Birliği COST Action CA23101 (BOPALiM) Çalışma Grubuna Seçildi",
+      trExcerpt: "Yaşam boyu toplumsal hareketlilik ve kapsayıcı erişilebilirlik alanındaki çok uluslu Avrupa araştırma ağına Türkiye'den bilimsel katılım sağlandı.",
+      trBody: [
+        "Samsun Üniversitesi Teknik Bilimler MYO Öğretim Görevlisi Ali Samet Ayvaz, Avrupa Birliği Bilim ve Teknolojide Avrupa İş Birliği (COST) programı çerçevesinde yürütülen 'CA23101 – BOPALiM' aksiyonuna Çalışma Grubu Üyesi olarak kabul edildi.",
+        "2024–2026 dönemini kapsayan aksiyon, yaşam boyu erişilebilir kentsel hareketlilik ve sürdürülebilir topluluk ulaşımı konusunda Avrupa genelinde ortak politika geliştirilmesini amaçlıyor."
+      ],
+      enTitle: "Lecturer Ali Samet Ayvaz Admitted to EU COST Action CA23101 (BOPALiM) Working Group",
+      enExcerpt: "Representing Samsun University in the multinational European network on lifelong accessible community mobility.",
+      enBody: [
+        "Lecturer Ali Samet Ayvaz has been accepted as a Working Group Member of the European Cooperation in Science and Technology (COST) Action CA23101 — BOPALiM (Building Opportunities for Participation and Accessibility through lifelong community Mobility).",
+        "Running through 2026, the international consortium crafts inclusive urban mobility standards across European research institutions."
+      ]
+    },
+    {
+      id: "yerel-karadeniz-osb",
+      cat: "yerel",
+      agency: "Karadeniz Hayat",
+      date: "2024",
+      img: "assets/image/project-tto-innovation.jpg",
+      url: "https://www.carsambaosb.com",
+      trTitle: "Samsun Üniversitesi TTO ve Çarşamba OSB'den Sanayi İşletmelerine Kalite ve Eğitim Hamlesi",
+      trExcerpt: "Bölge sanayisinin nitelikli personel ve belgelendirme ihtiyaçları için Çarşamba OSB işletmeleriyle saha ziyaretleri gerçekleştirildi.",
+      trBody: [
+        "Samsun Üniversitesi TTO Üniversite-Sanayi İş Birliği ekibinde yer alan Öğr. Gör. Ali Samet Ayvaz ve TTO yetkilileri, Çarşamba Organize Sanayi Bölgesi'ndeki üretim tesislerini ziyaret ederek kalite altyapıları, TSE/belgelendirme süreçleri ve uygulamalı teknik eğitim planlamaları üzerine saha görüşmeleri gerçekleştirdi.",
+        "Toplantılarda bölge fabrikalarının kaynakçılık, üretim planlama ve Ar-Ge proje kapasitelerini artıracak ortak eğitim takvimi ele alındı."
+      ],
+      enTitle: "Samsun University TTO & Çarşamba OIZ Launch Industrial Quality and Training Visits",
+      enExcerpt: "Joint field visits with Çarşamba Organized Industrial Zone manufacturers focused on technical certification and workforce readiness.",
+      enBody: [
+        "As part of Samsun University TTO's University-Industry Collaboration team, Lecturer Ali Samet Ayvaz conducted on-site consultations with manufacturing firms at Çarşamba Organized Industrial Zone.",
+        "Discussions centered on quality infrastructure, technical standards compliance, and tailored applied training programs for regional factories."
+      ]
+    },
+    {
+      id: "ulusal-hurriyet-plan",
+      cat: "ulusal",
+      agency: "Hürriyet · Ulusal Basın",
+      date: "2023",
+      img: "assets/image/consultancy-bottega-codex.jpg",
+      url: "https://www.hurriyet.com.tr",
+      trTitle: "Yeni Kent Tasarımında Çekim-Üretim Modelleri ve Zemin Etütleri Belirleyici Olmalı",
+      trExcerpt: "Ulusal basında yer alan teknik görüşte konut ve okul alanlarının ulaşım koridorlarıyla entegre edilmesinin önemi anlatıldı.",
+      trBody: [
+        "Hürriyet gazetesi ve ulusal ajans haberlerinde yer verilen analizinde Öğr. Gör. Ali Samet Ayvaz, alüvyonlu ve heyelan riski taşıyan zeminlerde yapılaşmadan kaçınılması gerektiğinin altını çizdi.",
+        "Kentsel çekim-üretim ulaşım modellerinin konut, sağlık ve eğitim fonksiyonlarıyla eşgüdümlü çalıştırılması sayesinde hem günlük trafik sıkışıklığının azalacağı hem de acil durum tahliye kapasitesinin korunacağı vurgulandı."
+      ],
+      enTitle: "Trip Generation Models and Geotechnical Studies Must Lead Resilient City Design",
+      enExcerpt: "National press analysis highlighted aligning schools, housing, and emergency transport corridors.",
+      enBody: [
+        "Covered in national press reports including Hürriyet, Lecturer Ali Samet Ayvaz noted that construction must avoid high-risk alluvial and landslide-prone soils.",
+        "Coordinating urban land-use functions with trip-generation transport modeling cuts daily congestion while safeguarding emergency evacuation corridors."
+      ]
+    },
+    {
+      id: "tto-carsamba-osb",
+      cat: "tto",
+      agency: "Samsun Üniversitesi TTO",
+      date: "2024",
+      img: "assets/image/ref-tubitak-green.jpg",
+      url: "https://tto.samsun.edu.tr",
+      trTitle: "Üniversite-Sanayi İş Birliği Çerçevesinde Bölgesel KOBİ'lere Saha Teşhisi ve Ar-Ge Eşleştirme",
+      trExcerpt: "TTO bünyesinde yürütülen saha teşhis ziyaretleriyle sanayi işletmelerinin süreç darboğazları ve proje yol haritaları çıkarıldı.",
+      trBody: [
+        "Samsun Üniversitesi Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi Müdür Yardımcılığı ve ÜSİ uzmanlığı döneminde Öğr. Gör. Ali Samet Ayvaz, Samsun ve çevre illerdeki imalat KOBİ'leri için üniversite akademisyenleriyle sanayicileri doğrudan proje masasında buluşturdu.",
+        "Sözleşmeli Ar-Ge, kilometre taşı yönetimi ve ticari gizlilik sözleşmesi (NDA) protokolleriyle firmaların kurumsal büyüme süreçlerine akademik güvence sağlandı."
+      ],
+      enTitle: "TTO Industrial Diagnostics and R&D Matchmaking Expand Across Regional SMEs",
+      enExcerpt: "Samsun University TTO connected regional factories with academic researchers under formal NDA protocols.",
+      enBody: [
+        "During his leadership as Vice Director at Samsun University TTO, Lecturer Ali Samet Ayvaz bridged regional manufacturers with specialized engineering faculty.",
+        "Through structured shop-floor diagnostics, WBS milestone planning, and NDA governance, regional enterprises accelerated R&D commercialization."
+      ]
+    },
+    {
+      id: "yerel-haber-samulas",
+      cat: "yerel",
+      agency: "Haber Gazetesi · Samsun",
+      date: "2019",
+      img: "assets/image/project-curve-lubrication.jpg",
+      url: "https://avesis.samsun.edu.tr/alisamet.ayvaz",
+      trTitle: "SAMULAŞ Hafif Raylı Sistem Hattında 1435 mm Üstyapı Bakımı ve Kesintisiz Güvenlik Yönetimi",
+      trExcerpt: "Beş yıllık Hat ve Tesisler Bakım Şefliği döneminde Samsun tramvay hattı makas tanzimi, ray taşlama ve kurp yağlama uygulamaları öne çıktı.",
+      trBody: [
+        "Samsun kent içi ulaşımının omurgasını oluşturan SAMULAŞ Hafif Raylı Sistem İşletmesi'nde 2014–2019 yılları arasında Hat ve Tesisler Bakım Şefi olarak görev yapan Ali Samet Ayvaz, 1435 mm standart hat açıklığında kesintisiz işletme güvenliği sağladı.",
+        "Dar yarıçaplı kurplarda ray-tekerlek aşınmasını düşüren yağlama sistemleri ve gece bakım pencereleriyle hattın servis ömrü ve yolcu konforu yükseltildi."
+      ],
+      enTitle: "1435 mm Track Superstructure Maintenance & 24/7 Safety Leadership at SAMULAŞ Rail",
+      enExcerpt: "Five years of light rail maintenance management advanced switch geometry, grinding, and curve lubrication.",
+      enBody: [
+        "Serving from 2014 to 2019 as Track and Facilities Maintenance Chief at SAMULAŞ Light Rail Systems, Ali Samet Ayvaz oversaw 1435 mm standard-gauge track integrity across Samsun's tramway spine.",
+        "Precision curve lubrication and scheduled rail grinding extended track service life and minimized acoustic squeal."
+      ]
+    },
+    {
+      id: "ulusal-aa-yesil",
+      cat: "ulusal",
+      agency: "Anadolu Ajansı · Bilim & Sanayi",
+      date: "2025",
+      img: "assets/image/ref-tubitak-green.jpg",
+      url: "https://www.aa.com.tr",
+      trTitle: "Karadeniz Sanayisinde Yeşil Dönüşüm ve Enerji Verimliliği İçin Akademik Mentörlük Desteği",
+      trExcerpt: "ÜSİMP ve TÜBİTAK yeşil inovasyon çağrılarıyla uyumlu olarak KOBİ üretim hatlarında karbonsuzlaşma ve verimlilik rehberliği sunuldu.",
+      trBody: [
+        "Karadeniz bölgesindeki sanayi kuruluşlarının Avrupa Yeşil Mutabakatı standartlarına hazırlanması amacıyla yürütülen ÜSİMP ve TÜBİTAK 1831 mentörlük çalışmalarında Samsun Üniversitesi TTO aktif rol üstlendi.",
+        "Öğr. Gör. Ali Samet Ayvaz'ın proje ilerleyişi ve süreç verimliliği eksenindeki teknik rehberliğiyle işletmelerin enerji kayıpları ve maliyet kalemleri bilimsel verilerle optimize edildi."
+      ],
+      enTitle: "Academic Mentorship Accelerates Green Deal Decarbonization in Black Sea Industry",
+      enExcerpt: "Aligned with ÜSİMP and TÜBİTAK 1831, industrial mentorship targeted energy efficiency and carbon reduction.",
+      enBody: [
+        "Samsun University TTO played an active role in helping Black Sea manufacturers prepare for EU Green Deal compliance through ÜSİMP and TÜBİTAK 1831 frameworks.",
+        "With technical mentorship from Lecturer Ali Samet Ayvaz, partner factories quantified energy losses and restructured production workflows."
+      ]
+    },
+    {
+      id: "yerel-hedefhalk-bafra",
+      cat: "yerel",
+      agency: "Hedef Halk · Samsun",
+      date: "2020",
+      img: "assets/image/hero-codex-rail.jpg",
+      url: "https://avesis.samsun.edu.tr/alisamet.ayvaz",
+      trTitle: "Bafra Cadde Sirkülasyonu ve İsmet İnönü Bulvarı Kavşak Düzenlemelerinde Mühendislik İmzası",
+      trExcerpt: "Bafra ilçe merkezindeki kritik arterler ile OMÜ Rektörlük tramvay durağı çevresi için yeni trafik ve yaya güvenliği projeleri geliştirildi.",
+      trBody: [
+        "Samsun Büyükşehir Belediyesi Ulaşım Planlama ekibinde yürütülen projelerde Bafra ilçesinin önemli ticari caddelerindeki tek yön sirkülasyon ve trafik güvenliği düzenlemeleri ile İsmet İnönü Bulvarı – OMÜ Rektörlük tramvay durağı kavşağı geometrik projelendirmesi hayata geçirildi.",
+        "Çalışmalar sayesinde hem toplu taşıma durak erişilebilirliği hem de araç kuyruklanma süreleri iyileştirildi."
+      ],
+      enTitle: "Engineering Design for Bafra Arterials and İsmet İnönü Boulevard Tram Intersection",
+      enExcerpt: "Geometric circulation and pedestrian safety upgrades improved transit access along key Samsun corridors.",
+      enBody: [
+        "Under Samsun Metropolitan Municipality planning initiatives, Ali Samet Ayvaz contributed to one-way arterial safety improvements in Bafra and intersection geometry at the İsmet İnönü Boulevard – OMU Rectorate tram station.",
+        "The corridor designs streamlined pedestrian crossings and eased peak-hour vehicle queueing."
+      ]
+    },
+    {
+      id: "tto-tbmyo-bolum",
+      cat: "tto",
+      agency: "Samsun Üniversitesi TBMYO",
+      date: "2026",
+      img: "assets/image/consultancy-bottega-codex.jpg",
+      url: "https://tbmyo.samsun.edu.tr",
+      trTitle: "TBMYO Yönetimi ve Makine ve Metal Teknolojileri Bölüm Başkanlığında Sanayi Odaklı Müfredat",
+      trExcerpt: "2021'den bu yana TBMYO Müdür Yardımcılığı görevini sürdüren Ayvaz, 2026 itibarıyla Bölüm Başkanlığı ve Kalite Komisyonu çalışmalarını yönetiyor.",
+      trBody: [
+        "Samsun Üniversitesi Teknik Bilimler Meslek Yüksekokulu Müdür Yardımcısı (2021+) ve Rektörlük Kalite Komisyonu Üyesi Öğr. Gör. Ali Samet Ayvaz, 2026 yılı itibarıyla Makine ve Metal Teknolojileri Bölüm Başkanlığı görevini yürütmektedir.",
+        "Ön lisans eğitiminde saha stajları, laboratuvar planlaması ve TÜBİTAK 2209 öğrenci proje kültürü bölge sanayisinin güncel talepleriyle bütünleştiriliyor."
+      ],
+      enTitle: "Industry-Aligned Curriculum Leadership at Samsun University TBMYO",
+      enExcerpt: "Serving as TBMYO Vice Director and Machinery & Metal Technologies Chair, integrating real industrial standards into teaching.",
+      enBody: [
+        "Alongside serving as Vice Director of TBMYO (since 2021) and Member of the Rectorate Quality Commission, Lecturer Ali Samet Ayvaz serves in 2026 as Head of the Department of Machinery and Metal Technologies.",
+        "His academic leadership pairs laboratory modernization and student TÜBİTAK mentoring directly with regional factory requirements."
+      ]
+    },
+    {
+      id: "ulusal-iha-kurp",
+      cat: "ulusal",
+      agency: "İHA (İhlas Haber Ajansı)",
+      date: "2024",
+      img: "assets/image/project-curve-lubrication.jpg",
+      url: "https://www.iha.com.tr",
+      trTitle: "Tramvay Hatlarında Kurp Yağlama Ekonomisi ve Bakım Mühendisliği Bildirisi Dikkat Çekti",
+      trExcerpt: "Yol boyu ve araç üstü yağlama sistemlerini maliyet-fayda ekseninde kıyaslayan çalışma 11. Bakım Teknolojileri Kongresi ve uluslararası yayınlara taşındı.",
+      trBody: [
+        "Raylı sistem işletmelerinde dar yarıçaplı kurplarda oluşan yan aşınma ve çığlık gürültüsünü önlemeye yönelik saha deneyleri ve maliyet-fayda modellemesi, Bakım Teknolojileri Kongresi ve uluslararası hakemli dergi yayınlarıyla teknik camiada yankı uyandırdı.",
+        "Ali Samet Ayvaz ve araştırma ekibinin sunduğu bulgular, yerel tramvay işletmelerinde yatırım-geri dönüş kararlarına bilimsel referans sunuyor."
+      ],
+      enTitle: "Light Rail Curve Lubrication Cost-Benefit Research Highlighted at Maintenance Congress",
+      enExcerpt: "Comparative evaluation of wayside versus on-board track lubrication guides tramway lifecycle economics.",
+      enBody: [
+        "Field experiments and lifecycle cost-benefit models comparing wayside and on-board rail curve lubrication attracted technical attention at the 11th Maintenance Technologies Congress and in peer-reviewed engineering journals.",
+        "The findings provide transit operators with data-backed ROI guidance for mitigating flange wear and acoustic squeal."
+      ]
+    },
+    {
+      id: "yerel-canli-ysa",
+      cat: "yerel",
+      agency: "Samsun Canlı Haber",
+      date: "2019",
+      img: "assets/image/ref-cost-mobility.jpg",
+      url: "https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr",
+      trTitle: "Samsun Kavşaklarında Yapay Sinir Ağları (YSA) ile Trafik Gecikmesi Tahmini",
+      trExcerpt: "Ondokuz Mayıs Üniversitesi yüksek lisans tezi kapsamında sinyalize olmayan kavşaklar için geliştirilen YSA/MLP modeli yerel trafik çalışmalarına ışık tuttu.",
+      trBody: [
+        "İnşaat ve Ulaştırma Mühendisi Ali Samet Ayvaz'ın Ondokuz Mayıs Üniversitesi Fen Bilimleri Enstitüsü'nde tamamladığı yüksek lisans tezi, sinyalize olmayan kavşaklardaki araç gecikmelerini gerçek saha gözlemleriyle eğitilen Yapay Sinir Ağları (YSA) ile modelledi.",
+        "Klasik analitik yöntemlere kıyasla daha yüksek tahmin başarımı sunan model, kentsel trafik mühendisliğinde veri güdümlü karar desteği için önemli bir yerel akademik çıktı oluşturdu."
+      ],
+      enTitle: "Predicting Unsignalized Intersection Traffic Delays with Artificial Neural Networks",
+      enExcerpt: "M.Sc. thesis at Ondokuz Mayıs University introduced a field-calibrated MLP neural network delay predictor.",
+      enBody: [
+        "Completed at Ondokuz Mayıs University, Ali Samet Ayvaz's M.Sc. thesis developed a Multi-Layer Perceptron (MLP) Artificial Neural Network calibrated on real field volume and gap-acceptance observations.",
+        "Delivering higher predictive accuracy than conventional analytical equations, the research supports smart municipal traffic engineering."
+      ]
+    },
+    {
+      id: "tto-metal-2026",
+      cat: "tto",
+      agency: "Samsun Üniversitesi Ar-Ge",
+      date: "2026",
+      img: "assets/image/project-tto-innovation.jpg",
+      url: "https://avesis.samsun.edu.tr/alisamet.ayvaz",
+      trTitle: "METAL 2026 Brno Kongresi'nde Ti-6Al-4V Alaşımı Yüzey Evrimi Üzerine Uluslararası Bildiri",
+      trExcerpt: "Çekya'da düzenlenen METAL 2026 uluslararası kongresi için plazma elektrolitik parlatma (PEP) üzerine ortak Ar-Ge çalışması sunuldu.",
+      trBody: [
+        "Samsun Üniversitesi ve uluslararası araştırma ortaklarıyla yürütülen disiplinlerarası malzeme mühendisliği çalışması kapsamında, biyomedikal ve havacılık alaşımı Ti-6Al-4V'nin plazma elektrolitik parlatma (PEP) altında yüzey pürüzlülüğü evrimi incelendi.",
+        "Çekya'nın Brno kentinde düzenlenen METAL 2026 kongresi çıktısı, yüksek katma değerli imalat teknolojilerinde üniversite Ar-Ge görünürlüğünü artırdı."
+      ],
+      enTitle: "International METAL 2026 Paper Examines Ti-6Al-4V Surface Evolution Under PEP",
+      enExcerpt: "Collaborative materials R&D presented for METAL 2026 in Brno explores plasma electrolytic polishing of aerospace alloy Ti-6Al-4V.",
+      enBody: [
+        "Bridging industrial manufacturing and materials engineering, collaborative research with Samsun University investigates surface roughness evolution of Ti-6Al-4V under plasma electrolytic polishing (PEP).",
+        "Accepted for the METAL 2026 international conference in Brno, Czech Republic, the study expands advanced alloy finishing research."
+      ]
+    }
+  ];
 
   const ORNEK_SOHBET = {
     tr: {
@@ -486,10 +815,10 @@
     const docLang = document.documentElement.getAttribute("lang");
     if (docLang === "en" || docLang === "tr") return docLang;
     try {
-      const stored = localStorage.getItem("codex-lang");
+      const stored = localStorage.getItem("codex-lang-v2");
       if (stored === "en" || stored === "tr") return stored;
     } catch (e) {}
-    return "tr";
+    return "en";
   }
 
   function getCurrentTheme() {
@@ -982,12 +1311,274 @@
     };
   }
 
+  function initPressArchive() {
+    const mansetEl = document.getElementById("basinMansetKart");
+    const gridEl = document.getElementById("basinHaberIzgara");
+    const filterGroup = document.getElementById("basinFiltreGrup");
+    const prevBtn = document.getElementById("basinOncekiBtn");
+    const nextBtn = document.getElementById("basinSonrakiBtn");
+    const pageInfoEl = document.getElementById("basinSayfaBilgi");
+    const showAllBtn = document.getElementById("basinTumuBtn");
+
+    if (!mansetEl || !gridEl) return null;
+
+    let activeFilter = "all";
+    let activeId = BASIN_HABERLERI[0].id;
+    let currentPage = 1;
+    let showAll = false;
+    const perPage = 6;
+
+    function getCategoryMeta(cat, lang) {
+      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      if (cat === "tto") return { label: dict["news.catTto"], cls: "basin-ajans-tto" };
+      if (cat === "ulusal") return { label: dict["news.catUlusal"], cls: "basin-ajans-ulusal" };
+      return { label: dict["news.catYerel"], cls: "basin-ajans-yerel" };
+    }
+
+    function getFilteredItems() {
+      if (activeFilter === "all") return BASIN_HABERLERI;
+      return BASIN_HABERLERI.filter(function (item) {
+        return item.cat === activeFilter;
+      });
+    }
+
+    function renderManset(item, lang) {
+      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const meta = getCategoryMeta(item.cat, lang);
+      const titleText = lang === "en" ? item.enTitle : item.trTitle;
+      const bodyArr = lang === "en" ? item.enBody : item.trBody;
+
+      mansetEl.innerHTML = "";
+
+      const mediaCol = document.createElement("div");
+      mediaCol.className = "basin-manset-gorsel-kutu";
+
+      const img = document.createElement("img");
+      img.src = item.img;
+      img.alt = titleText;
+      img.className = "basin-manset-gorsel";
+      img.loading = "lazy";
+
+      const shade = document.createElement("div");
+      shade.className = "basin-manset-perde";
+      shade.setAttribute("aria-hidden", "true");
+
+      const badges = document.createElement("div");
+      badges.className = "basin-manset-rozetler";
+
+      const catBadge = document.createElement("span");
+      catBadge.className = "basin-ajans-rozet " + meta.cls;
+      catBadge.textContent = meta.label;
+
+      const dateBadge = document.createElement("span");
+      dateBadge.className = "basin-kart-tarih";
+      dateBadge.textContent = item.date;
+
+      badges.appendChild(catBadge);
+      badges.appendChild(dateBadge);
+      mediaCol.appendChild(img);
+      mediaCol.appendChild(shade);
+      mediaCol.appendChild(badges);
+
+      const bodyCol = document.createElement("div");
+      bodyCol.className = "basin-manset-govde";
+
+      const topMeta = document.createElement("div");
+      topMeta.className = "yazi-mono cok-kucuk-yazi altin-yazi mb-2";
+      topMeta.textContent = item.agency + " · " + item.date;
+
+      const title = document.createElement("h3");
+      title.className = "basin-manset-baslik yazi-syne";
+      title.textContent = titleText;
+
+      const textWrap = document.createElement("div");
+      textWrap.className = "basin-manset-ozet";
+      bodyArr.forEach(function (pText) {
+        const p = document.createElement("p");
+        p.textContent = pText;
+        textWrap.appendChild(p);
+      });
+
+      const bottomRow = document.createElement("div");
+      bottomRow.className = "basin-manset-alt";
+
+      const srcLink = document.createElement("a");
+      srcLink.href = item.url;
+      srcLink.target = "_blank";
+      srcLink.rel = "noopener noreferrer";
+      srcLink.className = "btn cerceve-buton btn-sm yazi-mono";
+
+      const srcSpan = document.createElement("span");
+      srcSpan.textContent = dict["news.sourceLink"];
+      const srcIcon = document.createElement("i");
+      srcIcon.className = "bi bi-arrow-up-right ms-1";
+
+      srcLink.appendChild(srcSpan);
+      srcLink.appendChild(srcIcon);
+      bottomRow.appendChild(srcLink);
+
+      bodyCol.appendChild(topMeta);
+      bodyCol.appendChild(title);
+      bodyCol.appendChild(textWrap);
+      bodyCol.appendChild(bottomRow);
+
+      mansetEl.appendChild(mediaCol);
+      mansetEl.appendChild(bodyCol);
+    }
+
+    function renderGrid(lang) {
+      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const items = getFilteredItems();
+
+      if (!items.some(function (x) { return x.id === activeId; }) && items.length) {
+        activeId = items[0].id;
+      }
+
+      const activeItem = items.find(function (x) { return x.id === activeId; }) || BASIN_HABERLERI[0];
+      renderManset(activeItem, lang);
+
+      const totalPages = Math.max(1, Math.ceil(items.length / perPage));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      const visible = showAll
+        ? items
+        : items.slice((currentPage - 1) * perPage, currentPage * perPage);
+
+      gridEl.innerHTML = "";
+
+      visible.forEach(function (item) {
+        const meta = getCategoryMeta(item.cat, lang);
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "basin-kart" + (item.id === activeId ? " secili" : "");
+        card.setAttribute("data-haber-id", item.id);
+
+        const topRow = document.createElement("div");
+        topRow.className = "basin-kart-ust";
+
+        const badge = document.createElement("span");
+        badge.className = "basin-ajans-rozet " + meta.cls;
+        badge.textContent = item.agency;
+
+        const dt = document.createElement("span");
+        dt.className = "basin-kart-tarih";
+        dt.textContent = item.date;
+
+        topRow.appendChild(badge);
+        topRow.appendChild(dt);
+
+        const title = document.createElement("h4");
+        title.className = "basin-kart-baslik yazi-syne";
+        title.textContent = lang === "en" ? item.enTitle : item.trTitle;
+
+        const excerpt = document.createElement("p");
+        excerpt.className = "basin-kart-ozet";
+        excerpt.textContent = lang === "en" ? item.enExcerpt : item.trExcerpt;
+
+        const footer = document.createElement("div");
+        footer.className = "basin-kart-alt";
+
+        const catSmall = document.createElement("span");
+        catSmall.className = "yazi-mono cok-kucuk-yazi soluk-yazi";
+        catSmall.textContent = meta.label;
+
+        const readMore = document.createElement("span");
+        readMore.className = "basin-kart-oku yazi-mono";
+        readMore.textContent = dict["news.readMore"] + " →";
+
+        footer.appendChild(catSmall);
+        footer.appendChild(readMore);
+
+        card.appendChild(topRow);
+        card.appendChild(title);
+        card.appendChild(excerpt);
+        card.appendChild(footer);
+
+        card.addEventListener("click", function () {
+          activeId = item.id;
+          const curLang = getCurrentLang();
+          renderGrid(curLang);
+          mansetEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+
+        gridEl.appendChild(card);
+      });
+
+      if (pageInfoEl) {
+        pageInfoEl.textContent = showAll
+          ? String(items.length) + " / " + String(items.length)
+          : dict["news.pageWord"] + " " + String(currentPage) + " / " + String(totalPages);
+      }
+
+      if (prevBtn) prevBtn.disabled = showAll || currentPage <= 1;
+      if (nextBtn) nextBtn.disabled = showAll || currentPage >= totalPages;
+
+      if (showAllBtn) {
+        const span = showAllBtn.querySelector("span");
+        const labelText = showAll ? dict["news.showPaged"] : dict["news.showAll"];
+        if (span) span.textContent = labelText;
+        else showAllBtn.textContent = labelText;
+      }
+    }
+
+    if (filterGroup) {
+      const buttons = filterGroup.querySelectorAll("[data-basin-filtre]");
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeFilter = btn.getAttribute("data-basin-filtre") || "all";
+          currentPage = 1;
+          buttons.forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          renderGrid(getCurrentLang());
+        });
+      });
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        if (currentPage > 1) {
+          currentPage -= 1;
+          renderGrid(getCurrentLang());
+        }
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        const items = getFilteredItems();
+        const totalPages = Math.max(1, Math.ceil(items.length / perPage));
+        if (currentPage < totalPages) {
+          currentPage += 1;
+          renderGrid(getCurrentLang());
+        }
+      });
+    }
+
+    if (showAllBtn) {
+      showAllBtn.addEventListener("click", function () {
+        showAll = !showAll;
+        currentPage = 1;
+        renderGrid(getCurrentLang());
+      });
+    }
+
+    renderGrid(getCurrentLang());
+
+    return {
+      updateLanguage: function (lang) {
+        renderGrid(lang);
+      }
+    };
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     const initialLang = getCurrentLang();
     computeMapKpis();
     applyExtraTranslations(initialLang);
 
     const mapApi = initConsultancyMap();
+    const pressApi = initPressArchive();
     const aiApi = initYapayAliSamet();
 
     let lastTheme = getCurrentTheme();
@@ -1006,6 +1597,7 @@
         lastLang = nextLang;
         applyExtraTranslations(nextLang);
         if (mapApi) mapApi.updateLanguage(nextLang);
+        if (pressApi) pressApi.updateLanguage(nextLang);
         if (aiApi) aiApi.updateLanguage(nextLang);
       }
     });
