@@ -2,11 +2,11 @@
   var schemaData = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Öğr. Gör. Ali Samet Ayvaz",
-    "jobTitle": "Öğretim Görevlisi, TBMYO Müdür Yardımcısı, Makine ve Metal Teknolojileri Bölüm Başkanı",
+    "name": "Lecturer Ali Samet Ayvaz",
+    "jobTitle": "Lecturer, Vice Director of TSVS, Chair of Machinery and Metal Technologies",
     "affiliation": {
       "@type": "CollegeOrUniversity",
-      "name": "Samsun Üniversitesi"
+      "name": "Samsun University"
     },
     "email": "mailto:alisamet.ayvaz@samsun.edu.tr",
     "telephone": "+90-362-313-0055",
@@ -19,7 +19,7 @@
     ],
     "sameAs": [
       "https://avesis.samsun.edu.tr/alisamet.ayvaz",
-      "https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr"
+      "https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=en"
     ]
   };
   var scriptEl = document.createElement("script");

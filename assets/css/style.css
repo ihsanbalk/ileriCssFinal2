@@ -8799,3 +8799,159 @@ body[data-page] textarea:focus-visible {
     break-inside: avoid;
   }
 }
+
+.dil-secici {
+  position: relative;
+}
+
+.dil-secici .dropdown-toggle::after {
+  margin-left: 0.32rem;
+  vertical-align: 0.14em;
+}
+
+.dil-menu {
+  min-width: 11.5rem;
+  padding: 0.42rem;
+  border-radius: 14px;
+  background: #faf4e8;
+  border: 1px solid rgba(156, 113, 28, 0.28);
+  box-shadow: 0 18px 40px rgba(31, 23, 17, 0.18);
+}
+
+[data-codex-theme="obsidian"] .dil-menu {
+  background: #211c18;
+  border-color: rgba(214, 177, 89, 0.28);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.56);
+}
+
+.dil-secenek {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.48rem 0.72rem;
+  border-radius: 9px;
+  color: #1f1711;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.dil-secenek:hover {
+  background: #eadfc8;
+  color: #3a2417;
+}
+
+.dil-secenek.active {
+  background: #3a2417;
+  color: #fbf6ec;
+}
+
+[data-codex-theme="obsidian"] .dil-secenek {
+  color: #f3ead6;
+}
+
+[data-codex-theme="obsidian"] .dil-secenek:hover {
+  background: #322116;
+  color: #f0d799;
+}
+
+[data-codex-theme="obsidian"] .dil-secenek.active {
+  background: #6b462b;
+  color: #fbf6ec;
+}
+
+.dil-kod {
+  display: inline-block;
+  min-width: 1.8rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #9c711c;
+}
+
+.dil-secenek.active .dil-kod {
+  color: #f0d799;
+}
+
+[data-codex-theme="obsidian"] .dil-kod {
+  color: #d6b159;
+}
+
+[data-codex-theme="obsidian"] .dil-secenek.active .dil-kod {
+  color: #fbf6ec;
+}
+
+.dil-ad {
+  flex: 1 1 auto;
+}
+
+[dir="rtl"] body {
+  font-family: "Cairo", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[dir="rtl"] .yazi-syne {
+  font-family: "Cairo", "Plus Jakarta Sans", sans-serif;
+}
+
+[dir="rtl"] .wa-kenar-cubuk {
+  border-right: none;
+  border-left: 1px solid rgba(74, 48, 30, 0.16);
+}
+
+[dir="rtl"][data-codex-theme="obsidian"] .wa-kenar-cubuk {
+  border-right: none;
+  border-left: 1px solid rgba(214, 177, 89, 0.12);
+}
+
+[dir="rtl"] .wa-konu-satir {
+  text-align: right;
+}
+
+[dir="rtl"] .wa-konu-satir.secili {
+  border-left: none;
+  border-right: 3px solid #4a2f1d;
+}
+
+[dir="rtl"][data-codex-theme="obsidian"] .wa-konu-satir.secili {
+  border-left: none;
+  border-right: 3px solid #c99a45;
+}
+
+[dir="rtl"] .wa-balon-kullanici {
+  border-radius: 0 10px 10px 10px;
+}
+
+[dir="rtl"] .wa-balon-kullanici::before {
+  right: auto;
+  left: -8px;
+  border-right: none;
+  border-left: 9px solid transparent;
+}
+
+[dir="rtl"] .wa-balon-asistan {
+  border-radius: 10px 0 10px 10px;
+}
+
+[dir="rtl"] .wa-balon-asistan::before {
+  left: auto;
+  right: -8px;
+  border-left: none;
+  border-right: 9px solid transparent;
+}
+
+[dir="rtl"] .hero-imza-svg {
+  direction: ltr;
+}
+
+[dir="rtl"] .turkiye-harita-alani {
+  direction: ltr;
+}
+
+[dir="rtl"] .vitrin-sahne {
+  direction: ltr;
+}
+
+[dir="rtl"] .kitap-sahne {
+  direction: ltr;
+}

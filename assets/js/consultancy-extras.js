@@ -246,7 +246,17 @@
       "news.next": "Sonraki",
       "news.showAll": "Tümünü Gör (14)",
       "news.showPaged": "Sayfalı Görünüme Dön",
-      "news.pageWord": "Sayfa"
+      "news.pageWord": "Sayfa",
+      "map.unitLong": "proje / danışmanlık",
+      "map.unitShort": "proje",
+      "map.cta": "Bu il için talep oluştur",
+      "wa.qGrowth": "Şirketlerde proje ilerleyişi ve büyüme danışmanlığını nasıl yürütüyorsunuz?",
+      "wa.qRail": "Hafif raylı sistemlerde kurp yağlama ve üstyapı bakımı çalışmalarınız nelerdir?",
+      "wa.qTubitak": "TÜBİTAK 1831 ve TTO sanayi danışmanlığı başvurusu nasıl yapılır?",
+      "wa.qYsa": "Yapay sinir ağları (YSA) ile kavşak gecikme modellemesi çalışmanızı anlatır mısınız?",
+      "wa.qCost": "EU COST CA23101 ve METAL 2026 uluslararası çalışmalarınız nelerdir?",
+      "wa.fallback1": "Sorunuz doğrultusunda şunu paylaşabilirim: Samsun Üniversitesi TTO ve Teknik Bilimler MYO bünyesindeki tüm akademik danışmanlık, Ar-Ge ve mühendislik çalışmalarımızda temel ilkemiz; sahadan toplanan somut verilerle ölçülebilir büyüme, kalite ve verimlilik üretmektir.",
+      "wa.fallback2": "Daha net bilgi için SAMULAŞ raylı sistem bakımı, TÜBİTAK 1831 yeşil dönüşüm mentörlüğü, YSA trafik modellemesi, aktif danışmanlık şehirleri veya 4 fazlı TTO sözleşme süreci hakkında doğrudan mesaj gönderebilirsiniz."
     },
     en: {
       "map.tag": "GEOGRAPHIC CONSULTANCY FOOTPRINT",
@@ -309,7 +319,17 @@
       "news.next": "Next",
       "news.showAll": "View All (14)",
       "news.showPaged": "Back to Paged View",
-      "news.pageWord": "Page"
+      "news.pageWord": "Page",
+      "map.unitLong": "engagements",
+      "map.unitShort": "projects",
+      "map.cta": "Request consultancy",
+      "wa.qGrowth": "How do you run project progress and growth consultancy for companies?",
+      "wa.qRail": "What is your research on light rail curve lubrication and track maintenance?",
+      "wa.qTubitak": "How do TÜBİTAK 1831 and TTO industrial consultancy applications work?",
+      "wa.qYsa": "Could you explain your ANN intersection traffic delay modeling research?",
+      "wa.qCost": "What are your EU COST CA23101 and METAL 2026 international projects?",
+      "wa.fallback1": "This question touches on areas connected to industrial consultancy, transportation engineering, or academic R&D. At Samsun University TTO and TSVS, we structure each collaboration around measurable field data, milestone governance, and NDA protection.",
+      "wa.fallback2": "For detailed project scoping, you can submit your inquiry through the Contact page or ask specifically about SAMULAŞ rail maintenance, ANN intersection modeling, TÜBİTAK 1831 green transformation, or TTO corporate consultancy."
     }
   };
 
@@ -761,62 +781,88 @@
     }
   ];
 
+  const SUPPORTED_LANGS = ["en", "tr", "de", "ru", "ar", "fr", "es"];
+
+  function getPack(lang) {
+    return (window.CODEX_I18N_PACKS && window.CODEX_I18N_PACKS[lang]) || null;
+  }
+
+  function getExtraDict(lang) {
+    const base = EK_CEVIRILER.en;
+    if (lang === "tr") return Object.assign({}, base, EK_CEVIRILER.tr);
+    if (lang === "en") return base;
+    const pack = getPack(lang);
+    return pack && pack.extras ? Object.assign({}, base, pack.extras) : base;
+  }
+
   function normalizeText(text) {
-    return (text || "")
-      .toLowerCase()
+    let s = (text || "").normalize("NFKC").toLowerCase();
+    s = s
       .replace(/ç/g, "c")
       .replace(/ğ/g, "g")
-      .replace(/ı/g, "i")
-      .replace(/İ/g, "i")
+      .replace(/[ıİ]/g, "i")
       .replace(/ö/g, "o")
       .replace(/ş/g, "s")
       .replace(/ü/g, "u")
-      .replace(/[^a-z0-9\s]/g, " ");
+      .replace(/ß/g, "ss")
+      .replace(/ä/g, "a")
+      .replace(/[éèêë]/g, "e")
+      .replace(/[àâá]/g, "a")
+      .replace(/[îïí]/g, "i")
+      .replace(/[ôó]/g, "o")
+      .replace(/[ûú]/g, "u")
+      .replace(/ñ/g, "n");
+    return s.replace(/[^a-z0-9\u0400-\u04ff\u0600-\u06ff\s]/g, " ");
   }
 
   function findAssistantReply(question, lang) {
     const clean = normalizeText(question);
-    let bestEntry = null;
+    let bestIndex = -1;
     let bestScore = 0;
 
     for (let i = 0; i < BILGI_BANKASI.length; i++) {
       const entry = BILGI_BANKASI[i];
       let score = 0;
-      for (let j = 0; j < entry.keywords.length; j++) {
-        const kw = entry.keywords[j];
-        if (clean.indexOf(kw) !== -1) {
+      const allKeywords = entry.keywords.slice();
+      SUPPORTED_LANGS.forEach(function (code) {
+        const pk = getPack(code);
+        const extraKws = pk && pk.chat && pk.chat.kb && pk.chat.kb[String(i)] && pk.chat.kb[String(i)].keywords;
+        if (Array.isArray(extraKws)) {
+          for (let k = 0; k < extraKws.length; k++) {
+            allKeywords.push(extraKws[k]);
+          }
+        }
+      });
+
+      for (let j = 0; j < allKeywords.length; j++) {
+        const kw = normalizeText(allKeywords[j]).trim();
+        if (kw && clean.indexOf(kw) !== -1) {
           score += kw.length > 5 ? 3 : 2;
         }
       }
       if (score > bestScore) {
         bestScore = score;
-        bestEntry = entry;
+        bestIndex = i;
       }
     }
 
-    if (bestEntry) {
-      return lang === "en" ? bestEntry.en : bestEntry.tr;
+    if (bestIndex !== -1) {
+      const pack = getPack(lang);
+      const packReply = pack && pack.chat && pack.chat.kb && pack.chat.kb[String(bestIndex)] && pack.chat.kb[String(bestIndex)].reply;
+      if (Array.isArray(packReply) && packReply.length) return packReply;
+      return lang === "tr" ? BILGI_BANKASI[bestIndex].tr : BILGI_BANKASI[bestIndex].en;
     }
 
-    if (lang === "en") {
-      return [
-        "This question touches on areas connected to industrial consultancy, transportation engineering, or academic R&D. At Samsun University TTO and TBMYO, we structure each collaboration around measurable field data, milestone governance, and NDA protection.",
-        "For detailed project scoping, you can submit your inquiry through the Contact page or ask specifically about SAMULAŞ rail maintenance, ANN intersection modeling, TÜBİTAK 1831 green transformation, or TTO corporate consultancy."
-      ];
-    }
-
-    return [
-      "Sorunuz doğrultusunda şunu paylaşabilirim: Samsun Üniversitesi TTO ve Teknik Bilimler MYO bünyesindeki tüm akademik danışmanlık, Ar-Ge ve mühendislik çalışmalarımızda temel ilkemiz; sahadan toplanan somut verilerle ölçülebilir büyüme, kalite ve verimlilik üretmektir.",
-      "Daha net bilgi için SAMULAŞ raylı sistem bakımı, TÜBİTAK 1831 yeşil dönüşüm mentörlüğü, YSA trafik modellemesi, aktif danışmanlık şehirleri veya 4 fazlı TTO sözleşme süreci hakkında doğrudan mesaj gönderebilirsiniz."
-    ];
+    const dict = getExtraDict(lang);
+    return [dict["wa.fallback1"], dict["wa.fallback2"]];
   }
 
   function getCurrentLang() {
     const docLang = document.documentElement.getAttribute("lang");
-    if (docLang === "en" || docLang === "tr") return docLang;
+    if (SUPPORTED_LANGS.indexOf(docLang) !== -1) return docLang;
     try {
-      const stored = localStorage.getItem("codex-lang-v2");
-      if (stored === "en" || stored === "tr") return stored;
+      const stored = localStorage.getItem("codex-lang-v3");
+      if (SUPPORTED_LANGS.indexOf(stored) !== -1) return stored;
     } catch (e) {}
     return "en";
   }
@@ -835,7 +881,7 @@
   }
 
   function applyExtraTranslations(lang) {
-    const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+    const dict = getExtraDict(lang);
     document.querySelectorAll("[data-ek-i18n]").forEach(function (el) {
       const key = el.getAttribute("data-ek-i18n");
       if (key && dict[key] !== undefined) {
@@ -858,6 +904,12 @@
       const key = el.getAttribute("data-ek-aria");
       if (key && dict[key] !== undefined) {
         el.setAttribute("aria-label", dict[key]);
+      }
+    });
+    document.querySelectorAll("[data-ek-alt]").forEach(function (el) {
+      const key = el.getAttribute("data-ek-alt");
+      if (key && dict[key] !== undefined) {
+        el.setAttribute("alt", dict[key]);
       }
     });
   }
@@ -949,9 +1001,11 @@
     }
 
     function buildPopupHtml(item, lang) {
-      const unitLabel = lang === "en" ? "engagements" : "proje / danışmanlık";
-      const summary = lang === "en" ? item.enSummary : item.trSummary;
-      const ctaText = lang === "en" ? "Request consultancy" : "Bu il için talep oluştur";
+      const dict = getExtraDict(lang);
+      const pack = getPack(lang);
+      const unitLabel = dict["map.unitLong"];
+      const summary = (pack && pack.cities && pack.cities[item.name]) || (lang === "tr" ? item.trSummary : item.enSummary);
+      const ctaText = dict["map.cta"];
 
       const wrapper = document.createElement("div");
       const title = document.createElement("div");
@@ -979,7 +1033,7 @@
     }
 
     function buildTooltipText(item, lang) {
-      const unit = lang === "en" ? "projects" : "proje";
+      const unit = getExtraDict(lang)["map.unitShort"];
       return item.name + " · " + item.count + " " + unit;
     }
 
@@ -1099,7 +1153,7 @@
     }
 
     function setTypingStatus(active, lang) {
-      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const dict = getExtraDict(lang);
       if (statusEl) {
         statusEl.textContent = active ? dict["wa.typing"] : dict["wa.online"];
         statusEl.classList.toggle("yaziyor-durum", active);
@@ -1107,7 +1161,7 @@
     }
 
     function appendNoticePills(lang) {
-      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const dict = getExtraDict(lang);
 
       const dateRow = document.createElement("div");
       dateRow.className = "wa-tarih-satir";
@@ -1229,7 +1283,8 @@
 
     function renderInitialSample(lang) {
       if (hasUserInteraction) return;
-      const sample = ORNEK_SOHBET[lang] || ORNEK_SOHBET.tr;
+      const pack = getPack(lang);
+      const sample = (pack && pack.chat && pack.chat.sample) || (lang === "tr" ? ORNEK_SOHBET.tr : ORNEK_SOHBET.en);
       messagesBox.innerHTML = "";
       appendNoticePills(lang);
       appendUserBubble(sample.soru, "09:41");
@@ -1274,15 +1329,23 @@
       }
     });
 
+    const topicQuestionKeys = {
+      growth: "wa.qGrowth",
+      rail: "wa.qRail",
+      tubitak: "wa.qTubitak",
+      ysa: "wa.qYsa",
+      cost: "wa.qCost"
+    };
+
     function bindTopicTrigger(el) {
       el.addEventListener("click", function () {
         if (isTyping) return;
         const lang = getCurrentLang();
         const key = el.getAttribute("data-konu-anahtar");
         if (key) setActiveTopic(key);
-        const q = lang === "en"
-          ? (el.getAttribute("data-soru-en") || "")
-          : (el.getAttribute("data-soru-tr") || "");
+        const dict = getExtraDict(lang);
+        const qKey = key ? topicQuestionKeys[key] : null;
+        const q = (qKey && dict[qKey]) || (lang === "tr" ? el.getAttribute("data-soru-tr") : el.getAttribute("data-soru-en")) || "";
         if (q) {
           handleQuestionSubmit(q);
           input.focus();
@@ -1329,10 +1392,20 @@
     const perPage = 6;
 
     function getCategoryMeta(cat, lang) {
-      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const dict = getExtraDict(lang);
       if (cat === "tto") return { label: dict["news.catTto"], cls: "basin-ajans-tto" };
       if (cat === "ulusal") return { label: dict["news.catUlusal"], cls: "basin-ajans-ulusal" };
       return { label: dict["news.catYerel"], cls: "basin-ajans-yerel" };
+    }
+
+    function getNewsLocalized(item, lang) {
+      const pack = getPack(lang);
+      const custom = pack && pack.news && pack.news[item.id];
+      if (custom) return custom;
+      if (lang === "tr") {
+        return { title: item.trTitle, excerpt: item.trExcerpt, body: item.trBody };
+      }
+      return { title: item.enTitle, excerpt: item.enExcerpt, body: item.enBody };
     }
 
     function getFilteredItems() {
@@ -1343,10 +1416,11 @@
     }
 
     function renderManset(item, lang) {
-      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const dict = getExtraDict(lang);
       const meta = getCategoryMeta(item.cat, lang);
-      const titleText = lang === "en" ? item.enTitle : item.trTitle;
-      const bodyArr = lang === "en" ? item.enBody : item.trBody;
+      const loc = getNewsLocalized(item, lang);
+      const titleText = loc.title;
+      const bodyArr = loc.body;
 
       mansetEl.href = item.url;
       mansetEl.innerHTML = "";
@@ -1425,7 +1499,7 @@
     }
 
     function renderGrid(lang) {
-      const dict = EK_CEVIRILER[lang] || EK_CEVIRILER.tr;
+      const dict = getExtraDict(lang);
       const items = getFilteredItems();
 
       if (!items.some(function (x) { return x.id === activeId; }) && items.length) {
@@ -1446,7 +1520,8 @@
 
       visible.forEach(function (item) {
         const meta = getCategoryMeta(item.cat, lang);
-        const titleText = lang === "en" ? item.enTitle : item.trTitle;
+        const loc = getNewsLocalized(item, lang);
+        const titleText = loc.title;
 
         const card = document.createElement("a");
         card.href = item.url;
@@ -1498,7 +1573,7 @@
 
         const excerpt = document.createElement("p");
         excerpt.className = "basin-kart-ozet";
-        excerpt.textContent = lang === "en" ? item.enExcerpt : item.trExcerpt;
+        excerpt.textContent = loc.excerpt;
 
         const footer = document.createElement("div");
         footer.className = "basin-kart-alt";

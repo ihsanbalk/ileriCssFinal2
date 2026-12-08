@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-codex-theme="parchment">
+<html lang="en" dir="ltr" data-codex-theme="parchment">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,12 +28,12 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Great+Vibes&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Great+Vibes&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <a href="#main-content" class="icerige-gec-link yazi-mono" data-i18n="a11y.skip">İçeriğe geç</a>
+  <a href="#main-content" class="icerige-gec-link yazi-mono" data-i18n="a11y.skip">Skip to content</a>
   <div class="kaydirma-ilerleme-cubugu" id="scrollProgressBar" aria-hidden="true"></div>
 
   <div class="kagit-dokusu" aria-hidden="true"></div>
@@ -63,7 +63,7 @@
           <path class="cizim-iz" d="M68 102 H112" stroke="var(--accent-gold)" stroke-width="2" stroke-linecap="round" />
           <path d="M90 66 L99 82 L90 98 L81 82 Z" fill="var(--accent-gold)" fill-opacity="0.92" />
         </svg>
-        <div class="on-yukleyici-ust-etiket yazi-mono mt-2" data-i18n="preloader.tag">SAMSUN ÜNİVERSİTESİ · AKADEMİK PORTFOLYO</div>
+        <div class="on-yukleyici-ust-etiket yazi-mono mt-2" data-i18n="preloader.tag">SAMSUN UNIVERSITY · ACADEMIC PORTFOLIO</div>
       </div>
 
       <div class="on-yukleyici-baslik-sahne" id="preloaderTitleStage">
@@ -72,14 +72,12 @@
         <span class="on-yukleyici-tarama-cizgi" id="preloaderScanline" aria-hidden="true"></span>
       </div>
 
-      <p class="on-yukleyici-alt-baslik yazi-ronesans fst-italic mt-3 mb-4" data-i18n="preloader.sub">
-        Öğretim Görevlisi · İnşaat &amp; Ulaştırma Mühendisi · Teknik Bilimler MYO &amp; TTO
-      </p>
+      <p class="on-yukleyici-alt-baslik yazi-ronesans fst-italic mt-3 mb-4" data-i18n="preloader.sub">Lecturer · Civil &amp; Transportation Engineer · TSVS &amp; TTO</p>
 
       <div class="on-yukleyici-bilgi mx-auto">
         <div class="on-yukleyici-bilgi-satir yazi-mono">
-          <span data-i18n="preloader.inst">SAMSUN ÜNİVERSİTESİ · TBMYO</span>
-          <span><span id="preloader-status" data-i18n="preloader.status">YÜKLENİYOR</span> · <strong id="preloader-percent">000</strong>%</span>
+          <span data-i18n="preloader.inst">SAMSUN UNIVERSITY · TSVS</span>
+          <span><span id="preloader-status" data-i18n="preloader.status">LOADING</span> · <strong id="preloader-percent">000</strong>%</span>
         </div>
         <div class="on-yukleyici-cubuk mt-2">
           <div id="preloader-fill" class="on-yukleyici-dolgu"></div>
@@ -87,9 +85,7 @@
       </div>
     </div>
 
-    <button type="button" id="preloaderSkipBtn" class="on-yukleyici-atla-buton yazi-mono" data-i18n="preloader.skip">
-      Atla →
-    </button>
+    <button type="button" id="preloaderSkipBtn" class="on-yukleyici-atla-buton yazi-mono" data-i18n="preloader.skip">Skip →</button>
   </div>
 
   <nav class="navbar navbar-expand-xl ust-menu hero-ustunde fixed-top" id="mainNav">
@@ -107,36 +103,47 @@
         </span>
         <span class="d-flex flex-column lh-1">
           <span class="marka-baslik yazi-syne">A.S. AYVAZ</span>
-          <span class="marka-alt-baslik yazi-mono" data-i18n="nav.brandSub">SAMSUN ÜNİVERSİTESİ</span>
+          <span class="marka-alt-baslik yazi-mono" data-i18n="nav.brandSub">SAMSUN UNIVERSITY</span>
         </span>
       </a>
 
-      <button class="navbar-toggler menu-ac-buton" type="button" data-bs-toggle="collapse" data-bs-target="#codexNavMenu" aria-controls="codexNavMenu" aria-expanded="false" aria-label="Menüyü aç/kapat" data-i18n-aria="nav.toggleAria">
+      <button class="navbar-toggler menu-ac-buton" type="button" data-bs-toggle="collapse" data-bs-target="#codexNavMenu" aria-controls="codexNavMenu" aria-expanded="false" aria-label="Toggle navigation menu" data-i18n-aria="nav.toggleAria">
         <i class="bi bi-grid-3x3-gap"></i>
       </button>
 
       <div class="collapse navbar-collapse" id="codexNavMenu">
         <ul class="navbar-nav mx-auto mb-2 mb-xl-0 gap-xl-1">
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html" data-i18n="nav.folio1">Ana Sayfa</a></li>
-          <li class="nav-item"><a class="nav-link one-cikan-link" href="danismanlik.html" data-i18n="nav.folio2">Danışmanlık</a></li>
-          <li class="nav-item"><a class="nav-link" href="hakkinda.html" data-i18n="nav.folio3">Hakkında</a></li>
-          <li class="nav-item"><a class="nav-link" href="kariyer.html" data-i18n="nav.folio4">Kariyer</a></li>
-          <li class="nav-item"><a class="nav-link" href="projeler.html" data-i18n="nav.folio5">Projeler</a></li>
-          <li class="nav-item"><a class="nav-link" href="yayinlar.html" data-i18n="nav.folio6">Yayınlar</a></li>
-          <li class="nav-item"><a class="nav-link" href="dersler.html" data-i18n="nav.folio7">Dersler</a></li>
-          <li class="nav-item"><a class="nav-link" href="iletisim.html" data-i18n="nav.folio8">İletişim</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html" data-i18n="nav.folio1">Home</a></li>
+          <li class="nav-item"><a class="nav-link one-cikan-link" href="danismanlik.html" data-i18n="nav.folio2">Consultancy</a></li>
+          <li class="nav-item"><a class="nav-link" href="hakkinda.html" data-i18n="nav.folio3">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="kariyer.html" data-i18n="nav.folio4">Career</a></li>
+          <li class="nav-item"><a class="nav-link" href="projeler.html" data-i18n="nav.folio5">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="yayinlar.html" data-i18n="nav.folio6">Publications</a></li>
+          <li class="nav-item"><a class="nav-link" href="dersler.html" data-i18n="nav.folio7">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="iletisim.html" data-i18n="nav.folio8">Contact</a></li>
         </ul>
 
         <div class="d-flex align-items-center gap-2 flex-wrap mt-2 mt-xl-0">
-          <button type="button" id="themeToggle" class="btn hap-buton" title="Görünüm Temasını Değiştir" data-i18n-title="btn.themeAria" data-i18n-aria="btn.themeAria">
+          <button type="button" id="themeToggle" class="btn hap-buton" title="Switch visual theme" data-i18n-title="btn.themeAria" data-i18n-aria="btn.themeAria">
             <i class="bi bi-moon-stars-fill" id="icon-obsidian"></i>
             <i class="bi bi-sun-fill d-none" id="icon-parchment"></i>
-            <span id="theme-label" data-i18n="btn.themeObsidian">Koyu Tema</span>
+            <span id="theme-label" data-i18n="btn.themeObsidian">Dark Theme</span>
           </button>
 
-          <button type="button" id="langToggle" class="btn hap-buton yazi-mono" aria-label="Dil Değiştir" data-i18n-aria="btn.langAria">
-            <i class="bi bi-translate"></i> <span id="lang-label">TR</span>
-          </button>
+          <div class="dropdown dil-secici">
+            <button type="button" id="langToggle" class="btn hap-buton yazi-mono dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Switch language" data-i18n-aria="btn.langAria">
+              <i class="bi bi-translate"></i> <span id="lang-label">EN</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end dil-menu" aria-labelledby="langToggle">
+              <li><button type="button" class="dropdown-item dil-secenek active" data-lang-select="en" aria-current="true"><span class="dil-kod yazi-mono">EN</span><span class="dil-ad">English</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="tr"><span class="dil-kod yazi-mono">TR</span><span class="dil-ad">Türkçe</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="de"><span class="dil-kod yazi-mono">DE</span><span class="dil-ad">Deutsch</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="ru"><span class="dil-kod yazi-mono">RU</span><span class="dil-ad">Русский</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="ar"><span class="dil-kod yazi-mono">AR</span><span class="dil-ad">العربية</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="fr"><span class="dil-kod yazi-mono">FR</span><span class="dil-ad">Français</span></button></li>
+              <li><button type="button" class="dropdown-item dil-secenek" data-lang-select="es"><span class="dil-kod yazi-mono">ES</span><span class="dil-ad">Español</span></button></li>
+            </ul>
+          </div>
 
           <a href="https://avesis.samsun.edu.tr/alisamet.ayvaz" target="_blank" rel="noopener noreferrer" class="btn birincil-buton">
             <span>AVESİS</span> <i class="bi bi-arrow-up-right"></i>
@@ -147,7 +154,7 @@
   </nav>
 
   <header id="hero" class="hero-alani position-relative" data-folio="I">
-    <h1 class="visually-hidden" data-i18n="hero.srTitle">Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi</h1>
+    <h1 class="visually-hidden" data-i18n="hero.srTitle">Lecturer Ali Samet Ayvaz — Samsun University</h1>
     <canvas id="vitruvian-canvas" aria-hidden="true"></canvas>
 
     <div class="hero-sahne-vigneti" aria-hidden="true"></div>
@@ -155,18 +162,18 @@
     <div class="container position-relative z-3 pt-2">
       <div class="hero-bilgi-cubugu yazi-mono hero-animasyon-1">
         <div class="hero-bilgi-sutun">
-          <span class="hero-bilgi-etiket" data-i18n="hero.metaRoleLabel">Görev:</span>
-          <span class="hero-bilgi-deger" data-i18n="hero.metaRoleVal">TBMYO Müdür Yrd. · Bölüm Başkanı</span>
+          <span class="hero-bilgi-etiket" data-i18n="hero.metaRoleLabel">Currently:</span>
+          <span class="hero-bilgi-deger" data-i18n="hero.metaRoleVal">Vice Director TSVS · Dept. Chair</span>
         </div>
         <div class="hero-bilgi-sutun">
-          <span class="hero-bilgi-etiket" data-i18n="hero.metaLocLabel">Konum:</span>
+          <span class="hero-bilgi-etiket" data-i18n="hero.metaLocLabel">Based in:</span>
           <span class="hero-bilgi-deger">
             <span data-i18n="hero.metaLocVal">Samsun, Türkiye</span> (<span id="heroLiveTime">14:38</span>)
           </span>
         </div>
         <div class="hero-bilgi-sutun text-md-end">
-          <span class="hero-bilgi-etiket" data-i18n="hero.metaInstLabel">Kurum:</span>
-          <span class="hero-bilgi-deger" data-i18n="hero.metaInstVal">Samsun Üniversitesi · TTO</span>
+          <span class="hero-bilgi-etiket" data-i18n="hero.metaInstLabel">Affiliation:</span>
+          <span class="hero-bilgi-deger" data-i18n="hero.metaInstVal">Samsun University · TTO</span>
         </div>
       </div>
     </div>
@@ -202,7 +209,7 @@
 
       <div class="hero-portre-sahne" id="heroPortraitFigure">
         <div class="hero-portre-hale" aria-hidden="true"></div>
-        <img src="assets/image/ali-samet-ayvaz.png" alt="Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi" data-i18n-alt="hero.portraitAlt" id="heroPortraitImg" class="hero-portre-gorsel">
+        <img src="assets/image/ali-samet-ayvaz.png" alt="Lecturer Ali Samet Ayvaz — Samsun University" data-i18n-alt="hero.portraitAlt" id="heroPortraitImg" class="hero-portre-gorsel">
       </div>
     </div>
 
@@ -210,12 +217,10 @@
       <div class="container">
         <div class="hero-editoryal-satir hero-animasyon-2">
           <div class="hero-editoryal-metin">
-            <span class="hero-monografi-etiket yazi-mono" data-i18n="hero.monographTag">AKADEMİK PROFİL · İNŞAAT &amp; ULAŞTIRMA MÜHENDİSLİĞİ</span>
-            <p class="hero-kisa-biyografi mb-0" data-i18n="hero.bioShort">
-              Hafif raylı sistem mühendisliği, büyükşehir ulaşım ana planları ve yapay sinir ağları araştırmaları. <a href="#consultancy" class="hero-biyografi-link">Samsun Üniversitesi TTO</a> bünyesinde kurumsal Ar-Ge danışmanlığı.
-            </p>
-            <div class="hero-sosyal-bar" aria-label="Sosyal Medya ve Akademik Hesaplar" data-i18n-aria="hero.socialAria">
-              <span class="sosyal-etiket" data-i18n="hero.socialLabel">Ağlar:</span>
+            <span class="hero-monografi-etiket yazi-mono" data-i18n="hero.monographTag">ACADEMIC PROFILE · CIVIL &amp; TRANSPORTATION ENGINEERING</span>
+            <p class="hero-kisa-biyografi mb-0" data-i18n="hero.bioShort">Light-rail engineering, urban transportation master plans, and neural network traffic modeling. Corporate R&amp;D advisory via <a href="#consultancy" class="hero-biyografi-link">Samsun University TTO</a>.</p>
+            <div class="hero-sosyal-bar" aria-label="Social Media &amp; Academic Profiles" data-i18n-aria="hero.socialAria">
+              <span class="sosyal-etiket" data-i18n="hero.socialLabel">Networks:</span>
               <a href="https://www.linkedin.com/search/results/all/?keywords=Ali%20Samet%20Ayvaz" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-linkedin" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
               <a href="https://www.instagram.com/explore/tags/alisametayvaz/" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-instagram" title="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
               <a href="https://x.com/search?q=Ali%20Samet%20Ayvaz" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-x" title="X (Twitter)" aria-label="X"><i class="bi bi-twitter-x"></i></a>
@@ -227,11 +232,11 @@
 
           <div class="hero-eylem-alani">
             <a href="#consultancy" class="hero-kesfet-buton miknatis-buton">
-              <span data-i18n="hero.exploreCta">Çalışmaları Keşfet</span>
+              <span data-i18n="hero.exploreCta">Explore the work</span>
               <span class="kesfet-ok-daire"><i class="bi bi-arrow-down"></i></span>
             </a>
             <a href="hakkinda.html" class="hero-ikincil-link yazi-mono">
-              <span data-i18n="about.readMore">Devamını Gör</span>
+              <span data-i18n="about.readMore">Read Full Biography</span>
               <i class="bi bi-arrow-right"></i>
             </a>
           </div>
@@ -246,22 +251,22 @@
         <div class="metrik-hucre">
           <span class="metrik-sira yazi-mono">01</span>
           <div class="metrik-deger yazi-syne"><span class="sayac" data-target="12">12</span>+</div>
-          <div class="metrik-etiket yazi-mono" data-i18n="metric.m1">YIL AKADEMİK VE SEKTÖREL DENEYİM</div>
+          <div class="metrik-etiket yazi-mono" data-i18n="metric.m1">YEARS FIELD & ACADEMIC EXPERIENCE</div>
         </div>
         <div class="metrik-hucre">
           <span class="metrik-sira yazi-mono">02</span>
           <div class="metrik-deger yazi-syne"><span class="sayac" data-target="8">8</span></div>
-          <div class="metrik-etiket yazi-mono" data-i18n="metric.m2">BİLİMSEL YAYIN, BİLDİRİ VE TEZ</div>
+          <div class="metrik-etiket yazi-mono" data-i18n="metric.m2">PUBLICATIONS, PROCEEDINGS & THESIS</div>
         </div>
         <div class="metrik-hucre">
           <span class="metrik-sira yazi-mono">03</span>
           <div class="metrik-deger yazi-syne"><span class="sayac" data-target="5">5</span>+</div>
-          <div class="metrik-etiket yazi-mono" data-i18n="metric.m3">KENTSEL ULAŞIM ANA PLANI</div>
+          <div class="metrik-etiket yazi-mono" data-i18n="metric.m3">URBAN MOBILITY MASTER PLANS</div>
         </div>
         <div class="metrik-hucre">
           <span class="metrik-sira yazi-mono">04</span>
           <div class="metrik-deger metrik-deger-etiket yazi-syne">COST · TÜBİTAK</div>
-          <div class="metrik-etiket yazi-mono" data-i18n="metric.m4">ULUSLARARASI AR-GE VE MENTÖRLÜK</div>
+          <div class="metrik-etiket yazi-mono" data-i18n="metric.m4">INTERNATIONAL R&D & MENTORSHIP</div>
         </div>
       </div>
     </div>
@@ -269,17 +274,17 @@
 
   <div class="kayan-yazi-serit" aria-hidden="true">
     <div class="kayan-yazi-akisi">
-      <span data-i18n="ticker.rail">RAYLI SİSTEMLER MÜHENDİSLİĞİ</span> <i class="bi bi-compass-fill"></i>
-      <span data-i18n="ticker.ann">YAPAY SİNİR AĞLARI TRAFİK MODELLEMESİ</span> <i class="bi bi-diagram-3-fill"></i>
-      <span data-i18n="ticker.masterplan">SAMSUN ULAŞIM ANA PLANI</span> <i class="bi bi-signpost-split-fill"></i>
+      <span data-i18n="ticker.rail">RAILWAY SYSTEMS ENGINEERING</span> <i class="bi bi-compass-fill"></i>
+      <span data-i18n="ticker.ann">NEURAL NETWORK TRAFFIC MODELING</span> <i class="bi bi-diagram-3-fill"></i>
+      <span data-i18n="ticker.masterplan">SAMSUN TRANSPORTATION MASTER PLAN</span> <i class="bi bi-signpost-split-fill"></i>
       <span>EU COST ACTION CA23101 BOPALiM</span> <i class="bi bi-globe-europe-africa"></i>
-      <span data-i18n="ticker.tubitak">TÜBİTAK 1831 YEŞİL İNOVASYON MENTÖRLÜĞÜ</span> <i class="bi bi-leaf-fill"></i>
+      <span data-i18n="ticker.tubitak">TÜBİTAK 1831 GREEN INNOVATION MENTORSHIP</span> <i class="bi bi-leaf-fill"></i>
       <span>PLASMA ELECTROLYTIC POLISHING (Ti-6Al-4V)</span> <i class="bi bi-cpu-fill"></i>
-      <span data-i18n="ticker.rail">RAYLI SİSTEMLER MÜHENDİSLİĞİ</span> <i class="bi bi-compass-fill"></i>
-      <span data-i18n="ticker.ann">YAPAY SİNİR AĞLARI TRAFİK MODELLEMESİ</span> <i class="bi bi-diagram-3-fill"></i>
-      <span data-i18n="ticker.masterplan">SAMSUN ULAŞIM ANA PLANI</span> <i class="bi bi-signpost-split-fill"></i>
+      <span data-i18n="ticker.rail">RAILWAY SYSTEMS ENGINEERING</span> <i class="bi bi-compass-fill"></i>
+      <span data-i18n="ticker.ann">NEURAL NETWORK TRAFFIC MODELING</span> <i class="bi bi-diagram-3-fill"></i>
+      <span data-i18n="ticker.masterplan">SAMSUN TRANSPORTATION MASTER PLAN</span> <i class="bi bi-signpost-split-fill"></i>
       <span>EU COST ACTION CA23101 BOPALiM</span> <i class="bi bi-globe-europe-africa"></i>
-      <span data-i18n="ticker.tubitak">TÜBİTAK 1831 YEŞİL İNOVASYON MENTÖRLÜĞÜ</span> <i class="bi bi-leaf-fill"></i>
+      <span data-i18n="ticker.tubitak">TÜBİTAK 1831 GREEN INNOVATION MENTORSHIP</span> <i class="bi bi-leaf-fill"></i>
       <span>PLASMA ELECTROLYTIC POLISHING (Ti-6Al-4V)</span> <i class="bi bi-cpu-fill"></i>
     </div>
   </div>
@@ -289,19 +294,15 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-i18n="consult.tag">ÜNİVERSİTE-SANAYİ İŞ BİRLİĞİ</span>
-            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="consult.title">
-              Akademik Danışmanlık ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Sanayi Ortaklıkları</span>
-            </h2>
+            <span class="bolum-etiketi yazi-mono" data-i18n="consult.tag">UNIVERSITY-INDUSTRY COLLABORATION</span>
+            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="consult.title">Academic Consultancy &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Industry Partnerships</span></h2>
           </div>
-          <p class="bolum-alt-baslik mb-0" data-i18n="consult.sub">
-            Samsun Üniversitesi Teknoloji Transfer Ofisi (TTO) ve akademik danışmanlık çerçevesinde sanayi kuruluşlarına sunulan bilimsel Ar-Ge, proje yönetimi ve kurumsal büyüme hizmetleri.
-          </p>
+          <p class="bolum-alt-baslik mb-0" data-i18n="consult.sub">Scientific R&D, project management, and corporate growth advisory delivered to industrial partners through Samsun University Technology Transfer Office (TTO).</p>
         </div>
 
         <div class="d-flex justify-content-end mb-4 yukari-belir">
           <a href="danismanlik.html" class="editoryal-devam-link yazi-mono">
-            <span data-i18n="consult.fullDossier">Detaylı Danışmanlık Dosyası</span>
+            <span data-i18n="consult.fullDossier">Full Consultancy Dossier</span>
             <i class="bi bi-arrow-right"></i>
           </a>
         </div>
@@ -315,48 +316,44 @@
           <div class="row align-items-center g-4">
             <div class="col-lg-7">
               <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
-                <span class="danismanlik-altin-rozet yazi-mono" data-i18n="consult.badge1"><i class="bi bi-patch-check-fill me-1"></i>DANIŞMANLIK ALANLARI VE REFERANSLAR</span>
-                <span class="danismanlik-zumrut-rozet yazi-mono" data-i18n="consult.badge2"><i class="bi bi-graph-up-arrow me-1"></i>SAMSUN ÜNİVERSİTESİ TTO &amp; SANAYİ</span>
+                <span class="danismanlik-altin-rozet yazi-mono" data-i18n="consult.badge1"><i class="bi bi-patch-check-fill me-1"></i>CONSULTANCY DOMAINS &amp; REFERENCES</span>
+                <span class="danismanlik-zumrut-rozet yazi-mono" data-i18n="consult.badge2"><i class="bi bi-graph-up-arrow me-1"></i>SAMSUN UNIVERSITY TTO &amp; INDUSTRY</span>
               </div>
 
-              <h3 class="danismanlik-sahne-baslik yazi-syne mb-3" data-i18n="consult.bannerTitle">
-                Şirketlerde Proje İlerleyişi, Kapasite Büyümesi &amp; Operasyonel Mükemmellik İçin Akademik Danışmanlık
-              </h3>
+              <h3 class="danismanlik-sahne-baslik yazi-syne mb-3" data-i18n="consult.bannerTitle">Academic Consultancy for Project Progression, Capacity Growth &amp; Operational Excellence</h3>
 
-              <p class="danismanlik-sahne-ozet mb-4" data-i18n="consult.bannerText">
-                Samsun Üniversitesi bünyesinde danışmanlık alan ve talep eden şirketlere; devam eden projelerin kilometre taşı takibi, darboğazların giderilmesi, fabrika kapasite büyümesi, maliyet düşürme ve kurumsal süreçlerin bilimsel yöntemlerle yapılandırılması konularında uçtan uca stratejik ve mühendislik danışmanlığı sağlanmaktadır.
-              </p>
+              <p class="danismanlik-sahne-ozet mb-4" data-i18n="consult.bannerText">At Samsun University, partner and incoming companies receive end-to-end engineering and strategic advisory on milestone tracking, bottleneck elimination, capacity expansion, unit-cost reduction, and scientific structuring of corporate workflows.</p>
 
               <div class="row g-3 mb-4">
                 <div class="col-sm-4">
                   <div class="danismanlik-deger-karti">
                     <div class="kart-ikon altin-yazi"><i class="bi bi-kanban"></i></div>
-                    <strong class="d-block yazi-syne" data-i18n="consult.chip1Title">Proje İlerleyiş Takibi</strong>
-                    <span data-i18n="consult.chip1Desc">Faz planlama, kilometre taşı kontrolü ve zamanında teslimat</span>
+                    <strong class="d-block yazi-syne" data-i18n="consult.chip1Title">Project Progress Tracking</strong>
+                    <span data-i18n="consult.chip1Desc">Phase planning, milestone control &amp; on-time delivery</span>
                   </div>
                 </div>
                 <div class="col-sm-4">
                   <div class="danismanlik-deger-karti">
                     <div class="kart-ikon zumrut-yazi"><i class="bi bi-graph-up-arrow"></i></div>
-                    <strong class="d-block yazi-syne" data-i18n="consult.chip2Title">Şirket Büyümesi</strong>
-                    <span data-i18n="consult.chip2Desc">Kapasite artışı, maliyet avantajı ve yeni pazar ölçeklenmesi</span>
+                    <strong class="d-block yazi-syne" data-i18n="consult.chip2Title">Company Growth</strong>
+                    <span data-i18n="consult.chip2Desc">Capacity expansion, cost advantage &amp; market scaling</span>
                   </div>
                 </div>
                 <div class="col-sm-4">
                   <div class="danismanlik-deger-karti">
                     <div class="kart-ikon camgobegi-yazi"><i class="bi bi-shield-check"></i></div>
-                    <strong class="d-block yazi-syne" data-i18n="consult.chip3Title">Resmi Üniversite &amp; NDA</strong>
-                    <span data-i18n="consult.chip3Desc">Samsun Üniv. TTO güvencesi ve ticari gizlilik sözleşmesi</span>
+                    <strong class="d-block yazi-syne" data-i18n="consult.chip3Title">Official University &amp; NDA</strong>
+                    <span data-i18n="consult.chip3Desc">Samsun Univ. TTO framework &amp; strict confidentiality</span>
                   </div>
                 </div>
               </div>
 
               <div class="d-flex flex-wrap gap-3">
                 <a href="#consultancyDomainsAnchor" class="btn danismanlik-altin-buton btn-lg">
-                  <span data-i18n="consult.ctaDomains">Danışmanlık Alanları &amp; Referanslar</span> <i class="bi bi-arrow-down-right ms-1"></i>
+                  <span data-i18n="consult.ctaDomains">Consultancy Areas &amp; References</span> <i class="bi bi-arrow-down-right ms-1"></i>
                 </a>
                 <a href="iletisim.html#talep" class="btn danismanlik-cerceve-buton btn-lg">
-                  <span data-i18n="consult.ctaBrief">Kurumsal Talep Oluştur</span> <i class="bi bi-arrow-up-right ms-1"></i>
+                  <span data-i18n="consult.ctaBrief">Submit Corporate Brief</span> <i class="bi bi-arrow-up-right ms-1"></i>
                 </a>
               </div>
             </div>
@@ -364,30 +361,30 @@
             <div class="col-lg-5">
               <div class="danismanlik-gorsel-kapsayici">
                 <div class="danismanlik-gorsel-cerceve">
-                  <img src="assets/image/consultancy-bottega-codex.jpg" alt="Leonardo da Vinci mühendislik mirası ile modern sanayi büyümesi ve Ar-Ge danışmanlığı illüstrasyonu" data-i18n-alt="consult.artAlt" class="danismanlik-gorsel-resim" loading="lazy">
+                  <img src="assets/image/consultancy-bottega-codex.jpg" alt="Illustration combining Da Vinci engineering heritage with modern industrial growth and R&amp;D consultancy" data-i18n-alt="consult.artAlt" class="danismanlik-gorsel-resim" loading="lazy">
                   <div class="danismanlik-gorsel-serit yazi-mono">
-                    <span data-i18n="consult.artLeft">ÜNİVERSİTE-SANAYİ İŞ BİRLİĞİ</span>
-                    <span class="altin-yazi">TTO VE TBMYO</span>
+                    <span data-i18n="consult.artLeft">UNIVERSITY-INDUSTRY PARTNERSHIP</span>
+                    <span class="altin-yazi" data-i18n="consult.cardOrg">TTO & TSVS</span>
                   </div>
                 </div>
 
                 <div class="row g-2 mt-2">
                   <div class="col-4">
                     <div class="sahne-mini-gosterge">
-                      <span class="yazi-mono" data-i18n="consult.kpi1Label">ODAK</span>
-                      <strong data-i18n="consult.kpi1Val">Büyüme &amp; Süreç</strong>
+                      <span class="yazi-mono" data-i18n="consult.kpi1Label">FOCUS</span>
+                      <strong data-i18n="consult.kpi1Val">Growth &amp; Process</strong>
                     </div>
                   </div>
                   <div class="col-4">
                     <div class="sahne-mini-gosterge">
-                      <span class="yazi-mono" data-i18n="consult.kpi2Label">UZMANLIK</span>
-                      <strong data-i18n="consult.kpi2Val">4 Ana Alan</strong>
+                      <span class="yazi-mono" data-i18n="consult.kpi2Label">EXPERTISE</span>
+                      <strong data-i18n="consult.kpi2Val">4 Core Areas</strong>
                     </div>
                   </div>
                   <div class="col-4">
                     <div class="sahne-mini-gosterge">
-                      <span class="yazi-mono" data-i18n="consult.kpi3Label">PORTFÖY</span>
-                      <strong data-i18n="consult.kpi3Val">Şirket &amp; Kurum</strong>
+                      <span class="yazi-mono" data-i18n="consult.kpi3Label">PORTFOLIO</span>
+                      <strong data-i18n="consult.kpi3Val">Industry &amp; Public</strong>
                     </div>
                   </div>
                 </div>
@@ -399,27 +396,27 @@
         <div id="consultancyDomainsAnchor" class="danismanlik-dosya-kapsayici yukari-belir mb-5">
           <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-3">
             <div>
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi" data-i18n="consult.pillarsTag">DANIŞMANLIK ALANLARI</div>
-              <h3 class="yazi-syne h3 mb-0" data-i18n="consult.pillarsTitle">Hangi Konularda Danışmanlık Veriliyor? (Proje İlerleyişi &amp; Şirket Büyümesi)</h3>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi" data-i18n="consult.pillarsTag">CONSULTANCY DOMAINS</div>
+              <h3 class="yazi-syne h3 mb-0" data-i18n="consult.pillarsTitle">Advisory Scope: Project Progression &amp; Company Growth</h3>
             </div>
           </div>
 
-          <div class="danismanlik-sekme-cubugu mb-3" id="consiliumTabs" role="tablist" aria-label="Danışmanlık Alanları Sekmeleri" data-i18n-aria="consult.tabsAria">
+          <div class="danismanlik-sekme-cubugu mb-3" id="consiliumTabs" role="tablist" aria-label="Consultancy Domains Tabs" data-i18n-aria="consult.tabsAria">
             <button type="button" class="danismanlik-sekme-buton active" data-domain="progress" role="tab" aria-selected="true">
               <span class="sekme-roma yazi-ronesans">I</span>
-              <span class="sekme-metin" data-i18n="consult.tab1">Proje İlerleyişi &amp; Süreç Yönetimi</span>
+              <span class="sekme-metin" data-i18n="consult.tab1">Project Progress &amp; Process Management</span>
             </button>
             <button type="button" class="danismanlik-sekme-buton" data-domain="growth" role="tab" aria-selected="false">
               <span class="sekme-roma yazi-ronesans">II</span>
-              <span class="sekme-metin" data-i18n="consult.tab2">Şirket Büyümesi &amp; Ölçeklenme</span>
+              <span class="sekme-metin" data-i18n="consult.tab2">Company Growth &amp; Scaling</span>
             </button>
             <button type="button" class="danismanlik-sekme-buton" data-domain="operations" role="tab" aria-selected="false">
               <span class="sekme-roma yazi-ronesans">III</span>
-              <span class="sekme-metin" data-i18n="consult.tab3">Üretim Verimliliği &amp; Kalite</span>
+              <span class="sekme-metin" data-i18n="consult.tab3">Production Efficiency &amp; Quality</span>
             </button>
             <button type="button" class="danismanlik-sekme-buton" data-domain="rd" role="tab" aria-selected="false">
               <span class="sekme-roma yazi-ronesans">IV</span>
-              <span class="sekme-metin" data-i18n="consult.tab4">Ar-Ge, Teknoloji &amp; Kurumsallaşma</span>
+              <span class="sekme-metin" data-i18n="consult.tab4">R&amp;D, Technology &amp; Institutionalization</span>
             </button>
           </div>
 
@@ -428,29 +425,29 @@
               <div class="col-lg-7 d-flex flex-column justify-content-between">
                 <div>
                   <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                    <span class="bolum-rozet yazi-mono" id="dossierCode">PROJE İLERLEYİŞİ VE SÜREÇ YÖNETİMİ</span>
-                    <span class="yazi-mono cok-kucuk-yazi zumrut-yazi" id="dossierProgramTag">ZAMANINDA TESLİMAT · RİSK &amp; DARBOĞAZ KONTROLÜ</span>
+                    <span class="bolum-rozet yazi-mono" id="dossierCode">PROJECT PROGRESS &amp; PROCESS GOVERNANCE</span>
+                    <span class="yazi-mono cok-kucuk-yazi zumrut-yazi" id="dossierProgramTag">ON-TIME DELIVERY · RISK &amp; BOTTLENECK CONTROL</span>
                   </div>
-                  <h4 class="yazi-syne h3 mb-3" id="dossierTitle">Devam Eden Şirket Projelerinde İlerleyiş Takibi, Faz Kontrolü ve Darboğaz Çözümü</h4>
+                  <h4 class="yazi-syne h3 mb-3" id="dossierTitle">Progress Tracking, Phase Control &amp; Bottleneck Resolution in Ongoing Corporate Projects</h4>
                   <p class="bento-metin mb-4" id="dossierDesc">
-                    Şirketlerin sahada veya fabrikada yürüttüğü yatırım, üretim ve dönüşüm projelerinin gecikmeden ilerlemesi için haftalık kilometre taşı takibi, teknik ekipler arası koordinasyon, iş paketi yapılandırması ve yönetici ilerleyiş raporlaması kurulur.
+                    Weekly milestone governance, cross-team technical synchronization, work package structuring, and executive progress reporting to keep factory, investment, and engineering projects strictly on schedule.
                   </p>
 
-                  <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.deliverablesLabel">ŞİRKETLERE SAĞLANAN SOMUT DANIŞMANLIK ÇIKTILARI:</div>
+                  <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.deliverablesLabel">CONCRETE DELIVERABLES FOR PARTNER COMPANIES:</div>
                   <ul class="danismanlik-cikti-listesi list-unstyled mb-4" id="dossierDeliverables">
-                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Proje iş kırılım yapısı (WBS) ve gerçekçi kilometre taşı takviminin oluşturulması</li>
-                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Üretim, tedarik ve mühendislik ekipleri arasındaki darboğazların anlık tespiti</li>
-                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Yönetim kurulu için aylık ölçülebilir ilerleyiş ve performans (KPI) karnesi</li>
-                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Faz geçişlerinde teknik doğrulama ve zamanında proje teslim güvencesi</li>
+                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Structured Work Breakdown Structure (WBS) and realistic milestone scheduling</li>
+                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Real-time bottleneck detection across production, procurement, and engineering teams</li>
+                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Monthly board-ready measurable progress and KPI scorecards</li>
+                    <li><i class="bi bi-check2-circle zumrut-yazi me-2"></i>Phase-gate technical verification guaranteeing timely project delivery</li>
                   </ul>
                 </div>
 
                 <div>
-                  <div class="yazi-mono cok-kucuk-yazi soluk-yazi mb-2" data-i18n="consult.targetsLabel">HANGİ ŞİRKETLER TERCİH EDİYOR?</div>
+                  <div class="yazi-mono cok-kucuk-yazi soluk-yazi mb-2" data-i18n="consult.targetsLabel">IDEAL PARTNER PROFILES:</div>
                   <div class="d-flex flex-wrap gap-2" id="dossierTargets">
-                    <span class="teknik-etiket">Yatırım Sürecindeki Firmalar</span>
-                    <span class="teknik-etiket">Çoklu Saha Projeleri</span>
-                    <span class="teknik-etiket">Mühendislik &amp; Taahhüt Şirketleri</span>
+                    <span class="teknik-etiket">Scaling Manufacturers</span>
+                    <span class="teknik-etiket">Multi-Site Operations</span>
+                    <span class="teknik-etiket">Engineering &amp; Contracting Firms</span>
                   </div>
                 </div>
               </div>
@@ -458,27 +455,27 @@
               <div class="col-lg-5">
                 <div class="danismanlik-ozellik-kutu h-100 d-flex flex-column justify-content-between">
                   <div>
-                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-3" data-i18n="consult.specTitle">ÇALIŞMA MODELİ VE KAZANIMLAR</div>
+                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-3" data-i18n="consult.specTitle">ENGAGEMENT MODEL & OUTCOMES</div>
                     <div class="ozellik-bilgi-satir">
-                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specMech">DANIŞMANLIK MODELİ</span>
-                      <strong id="dossierMechanism">Sözleşmeli Akademik Danışmanlık &amp; Düzenli Proje Takibi</strong>
+                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specMech">ADVISORY MODEL</span>
+                      <strong id="dossierMechanism">Contracted Academic Consultancy &amp; Structured Monitoring</strong>
                     </div>
                     <div class="ozellik-bilgi-satir">
-                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specDur">SÜREÇ RİTMİ</span>
-                      <strong id="dossierDuration">Haftalık / Aylık Kilometre Taşı İncelemesi + Saha Ziyareti</strong>
+                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specDur">ENGAGEMENT CADENCE</span>
+                      <strong id="dossierDuration">Weekly / Monthly Milestone Reviews + On-Site Audits</strong>
                     </div>
                     <div class="ozellik-bilgi-satir">
-                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specProb">ODAK PROBLEM</span>
-                      <strong id="dossierExample">Takvim Sapmaları, Ekip Senkronizasyonu &amp; Teslim Gecikmeleri</strong>
+                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specProb">TARGET CHALLENGE</span>
+                      <strong id="dossierExample">Schedule Drift, Team Silos &amp; Delivery Slippage</strong>
                     </div>
                     <div class="ozellik-bilgi-satir border-0 pb-0">
-                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specImpact">ÖLÇÜLEBİLİR SONUÇ</span>
-                      <strong class="zumrut-yazi" id="dossierImpact">Planlanan Takvime Uyum, Şeffaf İlerleme &amp; Düşük Operasyon Riski</strong>
+                      <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="consult.specImpact">MEASURABLE OUTCOME</span>
+                      <strong class="zumrut-yazi" id="dossierImpact">Full Schedule Compliance, Transparent Tracking &amp; Lower Operational Risk</strong>
                     </div>
                   </div>
 
                   <button type="button" id="dossierRequestBtn" class="btn birincil-buton w-100 mt-4" data-select-domain="Proje İlerleyişi & Süreç Yönetimi Danışmanlığı">
-                    <span data-i18n="consult.requestBtn">Bu Alanda Danışmanlık İste</span> <i class="bi bi-arrow-right ms-1"></i>
+                    <span data-i18n="consult.requestBtn">Request Consultancy in This Domain</span> <i class="bi bi-arrow-right ms-1"></i>
                   </button>
                 </div>
               </div>
@@ -487,57 +484,55 @@
         </div>
 
         <div class="mb-5 yukari-belir" id="consultancyRegistryAnchor">
-          <div class="ortak-kurum-serit mb-4" aria-label="Doğrulanmış Kurumsal İş Birlikleri" data-i18n-aria="consult.partnersAria">
+          <div class="ortak-kurum-serit mb-4" aria-label="Verified Institutional Collaborations" data-i18n-aria="consult.partnersAria">
             <div class="ortak-serit-akisi yazi-mono">
               <span>ÖZİNAN ASANSÖR SAN. TİC. LTD. ŞTİ.</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerTto">SAMSUN ÜNİVERSİTESİ TTO</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerTto">SAMSUN UNIVERSITY TTO</span> <i class="bi bi-diamond-fill"></i>
               <span>TÜBİTAK 1831 &amp; ÜSİMP</span> <i class="bi bi-diamond-fill"></i>
               <span>EU COST ACTION CA23101 (BOPALiM)</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerSamulas">SAMULAŞ A.Ş. HAFİF RAYLI SİSTEMLER</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerSbb">SAMSUN BÜYÜKŞEHİR BELEDİYESİ</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerSamulas">SAMULAŞ LIGHT RAIL SYSTEMS</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerSbb">SAMSUN METROPOLITAN MUNICIPALITY</span> <i class="bi bi-diamond-fill"></i>
               <span>ÖZİNAN ASANSÖR SAN. TİC. LTD. ŞTİ.</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerTto">SAMSUN ÜNİVERSİTESİ TTO</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerTto">SAMSUN UNIVERSITY TTO</span> <i class="bi bi-diamond-fill"></i>
               <span>TÜBİTAK 1831 &amp; ÜSİMP</span> <i class="bi bi-diamond-fill"></i>
               <span>EU COST ACTION CA23101 (BOPALiM)</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerSamulas">SAMULAŞ A.Ş. HAFİF RAYLI SİSTEMLER</span> <i class="bi bi-diamond-fill"></i>
-              <span data-i18n="consult.partnerSbb">SAMSUN BÜYÜKŞEHİR BELEDİYESİ</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerSamulas">SAMULAŞ LIGHT RAIL SYSTEMS</span> <i class="bi bi-diamond-fill"></i>
+              <span data-i18n="consult.partnerSbb">SAMSUN METROPOLITAN MUNICIPALITY</span> <i class="bi bi-diamond-fill"></i>
             </div>
           </div>
 
           <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
             <div>
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-i18n="consult.registryTag">DOĞRULANMIŞ KURUMSAL İŞ BİRLİKLERİ</div>
-              <h3 class="yazi-syne h3 mb-0" data-i18n="consult.registryTitle">Referanslar: Kurumsal İş Birlikleri, Sanayi Projeleri ve Ar-Ge Ortaklıkları</h3>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-i18n="consult.registryTag">VERIFIED INSTITUTIONAL COLLABORATIONS</div>
+              <h3 class="yazi-syne h3 mb-0" data-i18n="consult.registryTitle">References: Institutional Collaborations, Industrial Projects &amp; R&amp;D Networks</h3>
             </div>
-            <div class="d-flex flex-wrap gap-2" id="consultFilterGroup" role="tablist" aria-label="Danışmanlık Referans Filtresi" data-i18n-aria="consult.filterAria">
-              <button type="button" class="btn filtre-buton active" data-consult-filter="all" data-i18n="consult.filterAll">Tümü <span class="yazi-mono ms-1">[6]</span></button>
-              <button type="button" class="btn filtre-buton" data-consult-filter="industry" data-i18n="consult.filterInd">Sanayi &amp; TTO <span class="yazi-mono ms-1">[2]</span></button>
-              <button type="button" class="btn filtre-buton" data-consult-filter="research" data-i18n="consult.filterRes">Ulusal &amp; AB Ar-Ge <span class="yazi-mono ms-1">[2]</span></button>
-              <button type="button" class="btn filtre-buton" data-consult-filter="rail" data-i18n="consult.filterRail">Raylı &amp; Kentsel Ulaşım <span class="yazi-mono ms-1">[2]</span></button>
+            <div class="d-flex flex-wrap gap-2" id="consultFilterGroup" role="tablist" aria-label="Consultancy Reference Filter" data-i18n-aria="consult.filterAria">
+              <button type="button" class="btn filtre-buton active" data-consult-filter="all" data-i18n="consult.filterAll">All <span class="yazi-mono ms-1">[6]</span></button>
+              <button type="button" class="btn filtre-buton" data-consult-filter="industry" data-i18n="consult.filterInd">Industry &amp; TTO <span class="yazi-mono ms-1">[2]</span></button>
+              <button type="button" class="btn filtre-buton" data-consult-filter="research" data-i18n="consult.filterRes">National &amp; EU R&amp;D <span class="yazi-mono ms-1">[2]</span></button>
+              <button type="button" class="btn filtre-buton" data-consult-filter="rail" data-i18n="consult.filterRail">Rail &amp; Urban Transit <span class="yazi-mono ms-1">[2]</span></button>
             </div>
           </div>
 
           <div class="referans-sahne mb-4">
-            <div class="referans-akisi" id="consultancyRegistry" tabindex="0" role="region" aria-label="Danışmanlık Referansları Yatay Liste" data-i18n-aria="consult.registryAria">
+            <div class="referans-akisi" id="consultancyRegistry" tabindex="0" role="region" aria-label="Consultancy References Horizontal Track" data-i18n-aria="consult.registryAria">
               <div class="referans-oge" data-consult-cat="industry">
                 <article class="referans-kart vurgu-zumrut isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/ref-ozinan-industrial.jpg" alt="Özinan Asansör Endüstriyel Modernizasyon İllüstrasyonu" data-i18n-alt="consult.ref1Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/ref-ozinan-industrial.jpg" alt="Özinan Asansör Industrial Modernization Illustration" data-i18n-alt="consult.ref1Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref1Code">REFERANS 01</span>
-                      <span class="referans-durum durum-dogrulandi yazi-mono" data-i18n="consult.ref1Status">DOĞRULANMIŞ SANAYİ</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref1Code">REFERENCE 01</span>
+                      <span class="referans-durum durum-dogrulandi yazi-mono" data-i18n="consult.ref1Status">VERIFIED INDUSTRY</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
                     <h4 class="yazi-syne h5 mb-1">Özinan Asansör San. Tic. Ltd. Şti.</h4>
-                    <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-2" data-i18n="consult.ref1Sub">ASANSÖR &amp; MAKİNE SANAYİ · SAMSUN</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref1Desc">
-                      Samsun Üniversitesi iş birliğiyle yürütülen <strong>“Karbonsuz Gelecek İçin İlk Adım”</strong> TÜBİTAK 1831 projesi kapsamında üretim süreçlerinin modernizasyonu, proje ilerleyiş planlaması ve sürdürülebilir şirket büyümesi danışmanlığı.
-                    </p>
+                    <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-2" data-i18n="consult.ref1Sub">ELEVATOR &amp; MACHINERY INDUSTRY · SAMSUN</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref1Desc">Production process modernization, project progress planning, and sustainable growth advisory under the <strong>“First Step Toward a Carbon-Free Future”</strong> TÜBİTAK 1831 project with Samsun University.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
-                      <span class="ozellik-etiket" data-i18n="consult.ref1Tag1">Süreç Modernizasyonu</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref1Tag2">Yeşil Dönüşüm</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref1Tag1">Process Modernization</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref1Tag2">Green Transition</span>
                     </div>
                   </div>
                 </article>
@@ -546,22 +541,20 @@
               <div class="referans-oge" data-consult-cat="industry">
                 <article class="referans-kart vurgu-altin isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/consultancy-bottega-codex.jpg" alt="Samsun Üniversitesi Teknoloji Transfer Ofisi İllüstrasyonu" data-i18n-alt="consult.ref2Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/consultancy-bottega-codex.jpg" alt="Samsun University Technology Transfer Office Illustration" data-i18n-alt="consult.ref2Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref2Code">REFERANS 02</span>
-                      <span class="referans-durum durum-altin yazi-mono" data-i18n="consult.ref2Status">ÜNİVERSİTE-SANAYİ</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref2Code">REFERENCE 02</span>
+                      <span class="referans-durum durum-altin yazi-mono" data-i18n="consult.ref2Status">UNIVERSITY-INDUSTRY</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
-                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref2Title">Samsun Üniversitesi TTO</h4>
-                    <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.ref2Sub">2023–2026 MERKEZ MÜDÜR YRD. &amp; KOORDİNASYON</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref2Desc">
-                      Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi yönetiminde bölge sanayicileri ile akademik kadrolar arasında sözleşmeli Ar-Ge, fikri mülkiyet ve proje yürütücülüğü koordinasyonu.
-                    </p>
+                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref2Title">Samsun University TTO</h4>
+                    <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.ref2Sub">2023–2026 VICE DIRECTOR &amp; COORDINATION</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref2Desc">Coordinating contracted R&D, intellectual property, and project execution between regional industrial enterprises and academic teams at the Technology Transfer Office.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
-                      <span class="ozellik-etiket" data-i18n="consult.ref2Tag1">Teknoloji Transferi</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref2Tag2">Kurumsal Ar-Ge</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref2Tag1">Technology Transfer</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref2Tag2">Contracted R&amp;D</span>
                     </div>
                   </div>
                 </article>
@@ -570,22 +563,20 @@
               <div class="referans-oge" data-consult-cat="research">
                 <article class="referans-kart vurgu-zumrut isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/ref-tubitak-green.jpg" alt="TÜBİTAK 1831 ve ÜSİMP Yeşil İnovasyon İllüstrasyonu" data-i18n-alt="consult.ref3Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/ref-tubitak-green.jpg" alt="TÜBİTAK 1831 and ÜSİMP Green Innovation Illustration" data-i18n-alt="consult.ref3Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref3Code">REFERANS 03</span>
-                      <span class="referans-durum durum-dogrulandi yazi-mono" data-i18n="consult.ref3Status">DOĞRULANMIŞ MENTÖRLÜK</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref3Code">REFERENCE 03</span>
+                      <span class="referans-durum durum-dogrulandi yazi-mono" data-i18n="consult.ref3Status">VERIFIED MENTORSHIP</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
                     <h4 class="yazi-syne h5 mb-1">TÜBİTAK 1831 &amp; ÜSİMP</h4>
-                    <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-2" data-i18n="consult.ref3Sub">YEŞİL İNOVASYON TEKNOLOJİ MENTÖRLÜĞÜ</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref3Desc">
-                      <strong>“İklim Dostu Sanayi”</strong> ve yeşil inovasyon programları çerçevesinde KOBİ'lere karbon ayak izi azaltımı, enerji verimliliği ve teknik proje dosyası hazırlama mentörlüğü.
-                    </p>
+                    <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-2" data-i18n="consult.ref3Sub">GREEN INNOVATION TECHNOLOGY MENTORSHIP</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref3Desc">Mentoring SMEs on carbon footprint reduction, energy efficiency, and technical R&D dossier preparation under the <strong>“Climate-Friendly Industry”</strong> and TÜBİTAK 1831 programs.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
-                      <span class="ozellik-etiket" data-i18n="consult.ref3Tag1">Karbonsuzlaşma</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref3Tag2">TÜBİTAK Mentörü</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref3Tag1">Decarbonization</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref3Tag2">TÜBİTAK Mentor</span>
                     </div>
                   </div>
                 </article>
@@ -594,22 +585,20 @@
               <div class="referans-oge" data-consult-cat="research">
                 <article class="referans-kart vurgu-altin isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/ref-cost-mobility.jpg" alt="EU COST Action CA23101 Avrupa Hareketlilik Ağı İllüstrasyonu" data-i18n-alt="consult.ref4Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/ref-cost-mobility.jpg" alt="EU COST Action CA23101 European Mobility Network Illustration" data-i18n-alt="consult.ref4Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref4Code">REFERANS 04</span>
-                      <span class="referans-durum durum-altin yazi-mono" data-i18n="consult.ref4Status">AVRUPA ARAŞTIRMA AĞI</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref4Code">REFERENCE 04</span>
+                      <span class="referans-durum durum-altin yazi-mono" data-i18n="consult.ref4Status">EUROPEAN RESEARCH</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
                     <h4 class="yazi-syne h5 mb-1">EU COST Action CA23101 (BOPALiM)</h4>
-                    <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.ref4Sub">ÇALIŞMA GRUBU ÜYESİ · 2024–2026</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref4Desc">
-                      Avrupa Birliği COST çerçevesinde yaşam boyu toplumsal hareketlilik, kapsayıcı ulaşım erişilebilirliği ve uluslararası çok merkezli bilimsel politika geliştirme çalışmaları.
-                    </p>
+                    <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="consult.ref4Sub">WORKING GROUP MEMBER · 2024–2026</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref4Desc">International multi-center policy and scientific research on lifelong community mobility and accessible transportation participation within EU COST Action CA23101.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
                       <span class="ozellik-etiket">EU COST Network</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref4Tag2">Erişilebilir Mobilite</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref4Tag2">Accessible Mobility</span>
                     </div>
                   </div>
                 </article>
@@ -618,22 +607,20 @@
               <div class="referans-oge" data-consult-cat="rail">
                 <article class="referans-kart vurgu-camgobegi isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/project-curve-lubrication.jpg" alt="SAMULAŞ Hafif Raylı Sistem Bakım Mühendisliği İllüstrasyonu" data-i18n-alt="consult.ref5Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/project-curve-lubrication.jpg" alt="SAMULAŞ Light Rail Maintenance Engineering Illustration" data-i18n-alt="consult.ref5Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref5Code">REFERANS 05</span>
-                      <span class="referans-durum durum-camgobegi yazi-mono" data-i18n="consult.ref5Status">DOĞRULANMIŞ KURUM</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref5Code">REFERENCE 05</span>
+                      <span class="referans-durum durum-camgobegi yazi-mono" data-i18n="consult.ref5Status">VERIFIED INSTITUTION</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
-                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref5Title">SAMULAŞ A.Ş. Hafif Raylı Sistemler</h4>
-                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-2" data-i18n="consult.ref5Sub">RAYLI İŞLETME &amp; BAKIM MÜHENDİSLİĞİ</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref5Desc">
-                      2014–2019 Hat ve Tesisler Bakım Şefliği deneyimi temelinde tramvay hattı üstyapı bakım süreçleri, kurp yağlama maliyet-fayda analizleri ve kesintisiz işletme mühendisliği çalışmaları.
-                    </p>
+                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref5Title">SAMULAŞ Light Rail Systems</h4>
+                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-2" data-i18n="consult.ref5Sub">LIGHT-RAIL OPERATIONS &amp; MAINTENANCE</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref5Desc">Track superstructure maintenance protocols, curve lubrication cost-benefit analyses, and continuous fleet reliability engineering built on 2014–2019 field leadership.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
-                      <span class="ozellik-etiket" data-i18n="consult.ref5Tag1">Maliyet-Fayda Analizi</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref5Tag2">Bakım Sürekliliği</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref5Tag1">Cost-Benefit Analysis</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref5Tag2">Maintenance Continuity</span>
                     </div>
                   </div>
                 </article>
@@ -642,22 +629,20 @@
               <div class="referans-oge" data-consult-cat="rail">
                 <article class="referans-kart vurgu-camgobegi isik-kart h-100">
                   <div class="referans-gorsel-cerceve">
-                    <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Büyükşehir Belediyesi Ulaşım Ana Planı İllüstrasyonu" data-i18n-alt="consult.ref6Alt" class="referans-gorsel-resim" loading="lazy">
+                    <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Metropolitan Municipality Transportation Master Plan Illustration" data-i18n-alt="consult.ref6Alt" class="referans-gorsel-resim" loading="lazy">
                     <div class="referans-gorsel-perde" aria-hidden="true"></div>
                     <div class="referans-gorsel-rozetler">
-                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref6Code">REFERANS 06</span>
-                      <span class="referans-durum durum-camgobegi yazi-mono" data-i18n="consult.ref6Status">DOĞRULANMIŞ KURUM</span>
+                      <span class="referans-kodu yazi-mono" data-i18n="consult.ref6Code">REFERENCE 06</span>
+                      <span class="referans-durum durum-camgobegi yazi-mono" data-i18n="consult.ref6Status">VERIFIED INSTITUTION</span>
                     </div>
                   </div>
                   <div class="referans-kart-govde">
-                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref6Title">Samsun Büyükşehir Belediyesi</h4>
-                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-2" data-i18n="consult.ref6Sub">ULAŞIM DAİRESİ &amp; KENTSEL ALTYAPI</div>
-                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref6Desc">
-                      Samsun Ulaşım Ana Planı, toplu taşıma hat optimizasyonu, Bafra ve İsmet İnönü Bulvarı kavşak düzenlemeleri ile kent ölçekli mühendislik projelerinin planlama-proje yönetimi.
-                    </p>
+                    <h4 class="yazi-syne h5 mb-1" data-i18n="consult.ref6Title">Samsun Metropolitan Municipality</h4>
+                    <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-2" data-i18n="consult.ref6Sub">TRANSPORTATION DEPT. &amp; URBAN INFRASTRUCTURE</div>
+                    <p class="small soluk-yazi mb-3" data-i18n="consult.ref6Desc">Planning and engineering coordination for the Samsun Transportation Master Plan, public transit line optimization, and Bafra / Ismet Inonu Boulevard junction projects.</p>
                     <div class="d-flex flex-wrap gap-1 mt-auto yazi-mono cok-kucuk-yazi">
-                      <span class="ozellik-etiket" data-i18n="consult.ref6Tag1">Ana Plan Yönetimi</span>
-                      <span class="ozellik-etiket" data-i18n="consult.ref6Tag2">Kapasite Artışı</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref6Tag1">Masterplan Management</span>
+                      <span class="ozellik-etiket" data-i18n="consult.ref6Tag2">Capacity Expansion</span>
                     </div>
                   </div>
                 </article>
@@ -669,45 +654,40 @@
                 <div class="referans-ilerleme-dolgu" id="registryProgressFill"></div>
               </div>
               <div class="d-flex align-items-center gap-2">
-                <button type="button" class="btn referans-yon-buton" id="registryPrevBtn" aria-label="Önceki Referanslar" data-i18n-aria="consult.prevAria">
+                <button type="button" class="btn referans-yon-buton" id="registryPrevBtn" aria-label="Previous References" data-i18n-aria="consult.prevAria">
                   <i class="bi bi-arrow-left"></i>
                 </button>
-                <button type="button" class="btn referans-yon-buton" id="registryNextBtn" aria-label="Sonraki Referanslar" data-i18n-aria="consult.nextAria">
+                <button type="button" class="btn referans-yon-buton" id="registryNextBtn" aria-label="Next References" data-i18n-aria="consult.nextAria">
                   <i class="bi bi-arrow-right"></i>
                 </button>
               </div>
             </div>
           </div>
 
-          <div class="gizlilik-notu yazi-mono cok-kucuk-yazi" data-i18n="consult.ndaNote">
-            <i class="bi bi-shield-lock-fill altin-yazi me-2"></i>
-            <strong>GİZLİLİK VE REFERANS NOTU:</strong> Yukarıda yalnızca kamuya açık olarak doğrulanabilen kurumsal ve sanayi iş birlikleri paylaşılmıştır. Ticari gizlilik sözleşmesi (NDA) kapsamında yürütülen özel sektör üretim, kapasite ve mühendislik danışmanlığı dosyaları TTO ön görüşmelerinde gizlilik esaslarına uygun biçimde sunulmaktadır.
-          </div>
+          <div class="gizlilik-notu yazi-mono cok-kucuk-yazi" data-i18n="consult.ndaNote"><i class="bi bi-shield-lock-fill altin-yazi me-2"></i><strong>CONFIDENTIALITY &amp; REFERENCE NOTE:</strong> Only publicly verifiable institutional and industrial collaborations are listed above. Ongoing private-sector manufacturing, capacity, and engineering consultancy engagements covered by NDAs are shared confidentially during TTO consultations.</div>
         </div>
 
         <div class="danismanlik-harita-bolum yukari-belir mb-5" id="danismanlikHaritaAlani">
           <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4">
             <div>
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-ek-i18n="map.tag">COĞRAFİ DANIŞMANLIK AĞI</div>
-              <h3 class="yazi-syne h3 mb-0" data-ek-i18n="map.title">Danışmanlık Verilen Şehirler</h3>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-ek-i18n="map.tag">GEOGRAPHIC CONSULTANCY FOOTPRINT</div>
+              <h3 class="yazi-syne h3 mb-0" data-ek-i18n="map.title">Cities Where Consultancy Is Provided</h3>
             </div>
-            <p class="small soluk-yazi mb-0" data-ek-i18n="map.sub">
-              Samsun Üniversitesi TTO merkezli olmak üzere Karadeniz ve Türkiye genelindeki sanayi, belediye ve Ar-Ge iş birlikleri dağılımı.
-            </p>
+            <p class="small soluk-yazi mb-0" data-ek-i18n="map.sub">Distribution of industrial, municipal, and R&amp;D collaborations across the Black Sea region and Türkiye, anchored at Samsun University TTO.</p>
           </div>
 
           <div class="harita-istatistik-izgara">
             <div class="harita-istatistik-kart">
               <div class="harita-istatistik-deger" id="haritaSehirSayisi">18</div>
-              <div class="harita-istatistik-etiket" data-ek-i18n="map.statCities">AKTİF İL</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statCities">ACTIVE PROVINCES</div>
             </div>
             <div class="harita-istatistik-kart">
               <div class="harita-istatistik-deger" id="haritaProjeSayisi">67+</div>
-              <div class="harita-istatistik-etiket" data-ek-i18n="map.statProjects">PROJE &amp; DANIŞMANLIK</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statProjects">PROJECTS &amp; ENGAGEMENTS</div>
             </div>
             <div class="harita-istatistik-kart">
               <div class="harita-istatistik-deger" id="haritaBolgeSayisi">6</div>
-              <div class="harita-istatistik-etiket" data-ek-i18n="map.statRegions">COĞRAFİ BÖLGE</div>
+              <div class="harita-istatistik-etiket" data-ek-i18n="map.statRegions">GEOGRAPHIC REGIONS</div>
             </div>
           </div>
 
@@ -715,58 +695,54 @@
             <div class="harita-ust-cubuk">
               <h4 class="harita-kart-baslik" data-ek-i18n="map.cardTitle">Türkiye</h4>
               <div class="harita-ust-kontroller">
-                <div class="harita-katman-grup" role="group" aria-label="Harita görünümü" data-i18n-aria="map.viewAria">
-                  <button type="button" class="harita-katman-buton secili" data-harita-katman="street" data-ek-i18n="map.layerStreet">Harita</button>
-                  <button type="button" class="harita-katman-buton" data-harita-katman="satellite" data-ek-i18n="map.layerSat">Uydu</button>
+                <div class="harita-katman-grup" role="group" aria-label="Map layer view" data-i18n-aria="map.viewAria">
+                  <button type="button" class="harita-katman-buton secili" data-harita-katman="street" data-ek-i18n="map.layerStreet">Map</button>
+                  <button type="button" class="harita-katman-buton" data-harita-katman="satellite" data-ek-i18n="map.layerSat">Satellite</button>
                 </div>
                 <button type="button" class="harita-sifirla-buton" id="haritaSifirlaButon">
                   <i class="bi bi-arrows-fullscreen"></i>
-                  <span data-ek-i18n="map.resetBtn">Görünümü Sıfırla</span>
+                  <span data-ek-i18n="map.resetBtn">Reset View</span>
                 </button>
               </div>
             </div>
             <div class="harita-tuval-kapsayici">
-              <div id="danismanlikTurkiyeHaritasi" class="turkiye-harita-alani" role="region" aria-label="Danışmanlık Verilen Şehirler Haritası" data-i18n-aria="map.regionAria"></div>
+              <div id="danismanlikTurkiyeHaritasi" class="turkiye-harita-alani" role="region" aria-label="Map of Cities Where Consultancy Is Provided" data-i18n-aria="map.regionAria"></div>
               <div class="harita-lejant-kutu">
-                <div class="harita-lejant-baslik" data-ek-i18n="map.legendTitle">Danışmanlık yoğunluğu</div>
+                <div class="harita-lejant-baslik" data-ek-i18n="map.legendTitle">Consultancy density</div>
                 <div class="harita-lejant-satir">
                   <span class="harita-lejant-oge">
                     <span class="lejant-daire-az" aria-hidden="true"></span>
-                    <span data-ek-i18n="map.legendLow">Az</span>
+                    <span data-ek-i18n="map.legendLow">Low</span>
                   </span>
                   <span class="harita-lejant-oge">
                     <span class="lejant-daire-orta" aria-hidden="true"></span>
-                    <span data-ek-i18n="map.legendMed">Orta</span>
+                    <span data-ek-i18n="map.legendMed">Medium</span>
                   </span>
                   <span class="harita-lejant-oge">
                     <span class="lejant-daire-cok" aria-hidden="true"></span>
-                    <span data-ek-i18n="map.legendHigh">Çok</span>
+                    <span data-ek-i18n="map.legendHigh">High</span>
                   </span>
                 </div>
               </div>
             </div>
           </div>
 
-          <p class="yazi-mono cok-kucuk-yazi soluk-yazi mt-2 mb-0" data-ek-i18n="map.note">
-            Haritadaki baloncukların üzerine gelerek proje sayısını, tıklayarak il bazlı danışmanlık özetini inceleyebilirsiniz.
-          </p>
+          <p class="yazi-mono cok-kucuk-yazi soluk-yazi mt-2 mb-0" data-ek-i18n="map.note">Hover over bubbles to inspect engagement volume, or click any province marker for a sector summary.</p>
         </div>
 
         <div class="danismanlik-basvuru-serit yukari-belir" id="consultancyBriefAnchor">
           <div class="row g-4 align-items-center justify-content-between">
             <div class="col-lg-7">
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-i18n="consult.stripTag">TTO &amp; KURUMSAL BAŞVURU TERMİNALİ</div>
-              <h3 class="yazi-syne h4 mb-2" data-i18n="consult.stripTitle">4 Adımlı Akademik Danışmanlık Protokolü &amp; Talep Formu</h3>
-              <p class="small soluk-yazi mb-0" data-i18n="consult.stripDesc">
-                Keşif ve NDA süreci, saha teşhisi, referans proje dosyaları ve etkileşimli kurumsal talep formu ilgili sayfalarda yapılandırılmıştır.
-              </p>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" data-i18n="consult.stripTag">TTO &amp; CORPORATE INQUIRY TERMINAL</div>
+              <h3 class="yazi-syne h4 mb-2" data-i18n="consult.stripTitle">4-Step Academic Consultancy Protocol &amp; Application Form</h3>
+              <p class="small soluk-yazi mb-0" data-i18n="consult.stripDesc">NDA onboarding, on-site diagnostics, reference case files, and the interactive corporate inquiry builder are structured across dedicated pages.</p>
             </div>
             <div class="col-lg-5 d-flex flex-wrap justify-content-lg-end gap-2">
               <a href="danismanlik.html" class="btn cerceve-buton yazi-mono">
-                <span data-i18n="consult.fullDossier">Detaylı Danışmanlık Dosyası</span> <i class="bi bi-arrow-right ms-1"></i>
+                <span data-i18n="consult.fullDossier">Full Consultancy Dossier</span> <i class="bi bi-arrow-right ms-1"></i>
               </a>
               <a href="iletisim.html#talep" class="btn birincil-buton yazi-mono">
-                <span data-i18n="consult.ctaBrief">Kurumsal Talep Oluştur</span> <i class="bi bi-send ms-1"></i>
+                <span data-i18n="consult.ctaBrief">Submit Corporate Brief</span> <i class="bi bi-send ms-1"></i>
               </a>
             </div>
           </div>
@@ -778,45 +754,39 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-i18n="about.tag">AKADEMİK PROFİL</span>
-            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="about.title">Saha, Planlama ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Akademinin</span> Kesişimi</h2>
+            <span class="bolum-etiketi yazi-mono" data-i18n="about.tag">ACADEMIC PROFILE</span>
+            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="about.title">Intersection of Field Practice, Planning &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Academia</span></h2>
           </div>
-          <p class="bolum-alt-baslik mb-0" data-i18n="about.sub">
-            Raylı sistem saha işletmeciliğinden büyükşehir ulaşım planlamasına ve yapay sinir ağları tabanlı akademik araştırmalara uzanan disiplinlerarası mühendislik yaklaşımı.
-          </p>
+          <p class="bolum-alt-baslik mb-0" data-i18n="about.sub">Interdisciplinary engineering expertise bridging light-rail operations, metropolitan master planning, and ANN-driven academic research.</p>
         </div>
 
         <div class="row g-4 bento-izgara yukari-belir">
           <div class="col-lg-7">
             <article class="bento-kart isik-kart h-100">
               <div class="bento-ust-bilgi yazi-mono d-flex justify-content-between align-items-center mb-3">
-                <span data-i18n="about.c1Meta1">ÖZGEÇMİŞ</span>
-                <span data-i18n="about.c1Meta2">DOĞUM: 1987, SAMSUN</span>
+                <span data-i18n="about.c1Meta1">BIOGRAPHY</span>
+                <span data-i18n="about.c1Meta2">BORN: 1987, SAMSUN</span>
               </div>
               <div class="d-flex flex-column flex-sm-row gap-4 align-items-sm-start mb-3">
                 <div class="biyografi-portre-cerceve flex-shrink-0">
-                  <img src="assets/image/ali-samet-ayvaz.png" alt="Öğr. Gör. Ali Samet Ayvaz" data-i18n-alt="about.portraitAlt" class="img-fluid" loading="lazy">
+                  <img src="assets/image/ali-samet-ayvaz.png" alt="Lecturer Ali Samet Ayvaz" data-i18n-alt="about.portraitAlt" class="img-fluid" loading="lazy">
                 </div>
                 <div>
-                  <h3 class="bento-baslik yazi-syne mb-2" data-i18n="about.c1title">Raylı Sistem Saha Şefliğinden Akademik Liderliğe</h3>
-                  <p class="bento-metin mb-2" data-i18n="about.c1p1">
-                    1987 yılında Samsun’da doğan <strong>Ali Samet Ayvaz</strong>, Karadeniz Teknik Üniversitesi İnşaat Mühendisliği lisans eğitiminin ardından 2014–2019 yılları arasında <strong>SAMULAŞ A.Ş.</strong> Hafif Raylı Sistem İşletmesi’nde <em>Hat ve Tesisler Bakım Şefi</em> olarak şehrin raylı ulaşım omurgasını yönetti.
-                  </p>
+                  <h3 class="bento-baslik yazi-syne mb-2" data-i18n="about.c1title">From Light-Rail Field Operations to Academic Leadership</h3>
+                  <p class="bento-metin mb-2" data-i18n="about.c1p1">Born in Samsun in 1987, <strong>Ali Samet Ayvaz</strong> earned his Civil Engineering B.Sc. at Karadeniz Technical University and served as <em>Line and Facilities Maintenance Chief</em> at <strong>SAMULAŞ</strong> Light Rail Operations from 2014 to 2019.</p>
                 </div>
               </div>
-              <p class="bento-metin mb-4" data-i18n="about.c1p2">
-                2019–2021 yıllarında <strong>Samsun Büyükşehir Belediyesi Ulaşım Dairesi Başkanlığı</strong>’nda <em>Ulaşım Planlama ve Projelendirme Mühendisi</em> olarak kent ölçekli ana planlara imza attı. 2021 yılından bu yana <strong>Samsun Üniversitesi Teknik Bilimler MYO</strong> bünyesinde öğretim görevliliği ve üst düzey idari görevler yürütmektedir.
-              </p>
+              <p class="bento-metin mb-4" data-i18n="about.c1p2">Between 2019 and 2021, he served as a <em>Transportation Planning and Design Engineer</em> at <strong>Samsun Metropolitan Municipality</strong>. Since 2021, he has served as Lecturer and senior academic administrator at <strong>Samsun University Technical Sciences Vocational School</strong>.</p>
               <div class="d-flex flex-wrap gap-2">
-                <span class="teknik-etiket" data-i18n="about.chip1"><i class="bi bi-train-front me-1"></i> Raylı Sistem Bakımı</span>
-                <span class="teknik-etiket" data-i18n="about.chip2"><i class="bi bi-sign-turn-right me-1"></i> Geometrik Yol Tasarımı</span>
-                <span class="teknik-etiket" data-i18n="about.chip3"><i class="bi bi-cpu me-1"></i> Yapay Sinir Ağları (YSA)</span>
-                <span class="teknik-etiket" data-i18n="about.chip4"><i class="bi bi-tree me-1"></i> Yeşil İnovasyon &amp; TTO</span>
+                <span class="teknik-etiket" data-i18n="about.chip1"><i class="bi bi-train-front me-1"></i> Rail Track Maintenance</span>
+                <span class="teknik-etiket" data-i18n="about.chip2"><i class="bi bi-sign-turn-right me-1"></i> Geometric Road Design</span>
+                <span class="teknik-etiket" data-i18n="about.chip3"><i class="bi bi-cpu me-1"></i> Artificial Neural Networks</span>
+                <span class="teknik-etiket" data-i18n="about.chip4"><i class="bi bi-tree me-1"></i> Green Innovation &amp; TTO</span>
               </div>
               <div class="bento-alt-bilgi mt-4 pt-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
-                <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="about.moreHint">KAPSAMLI AKADEMİK BİYOGRAFİ &amp; CV</span>
+                <span class="yazi-mono cok-kucuk-yazi soluk-yazi" data-i18n="about.moreHint">FULL ACADEMIC BIOGRAPHY &amp; CV</span>
                 <a href="hakkinda.html" class="editoryal-devam-link yazi-mono">
-                  <span data-i18n="about.readMore">Devamını Gör</span>
+                  <span data-i18n="about.readMore">Read Full Biography</span>
                   <i class="bi bi-arrow-right"></i>
                 </a>
               </div>
@@ -827,23 +797,21 @@
             <article class="bento-kart isik-kart h-100 d-flex flex-column justify-content-between">
               <div>
                 <div class="bento-ust-bilgi yazi-mono d-flex justify-content-between">
-                  <span data-i18n="about.c2Meta1">TEKNİK ANALİZ</span>
-                  <span data-i18n="about.c2Meta2">ULAŞIM VE RAYLI SİSTEMLER</span>
+                  <span data-i18n="about.c2Meta1">TECHNICAL ANALYSIS</span>
+                  <span data-i18n="about.c2Meta2">TRANSIT & RAIL ENGINEERING</span>
                 </div>
-                <h3 class="bento-baslik yazi-syne mt-3 mb-2" data-i18n="about.c2title">Kurp Yağlama ve Kavşak Geometrisi</h3>
-                <p class="small soluk-yazi mb-3" data-i18n="about.c2desc">
-                  Raylı sistem kurp yağlama uygulamalarında sürtünme azaltma modelleri ile sinyalize olmayan hemzemin kavşak gecikme analizinin teknik özeti.
-                </p>
+                <h3 class="bento-baslik yazi-syne mt-3 mb-2" data-i18n="about.c2title">Curve Lubrication & Intersection Geometry</h3>
+                <p class="small soluk-yazi mb-3" data-i18n="about.c2desc">Interactive technical summary comparing railway curve friction reduction models with unsignalized intersection ANN delay modeling.</p>
               </div>
 
               <div>
-                <div class="sema-mod-cubuk mb-2" role="tablist" aria-label="Teknik Şema Seçici" data-i18n-aria="about.schAria">
-                  <button type="button" class="sema-mod-buton active yazi-mono" data-schematic="lubrication" aria-selected="true" data-i18n="about.schBtn1">Kurp Yağlama</button>
-                  <button type="button" class="sema-mod-buton yazi-mono" data-schematic="ann" aria-selected="false" data-i18n="about.schBtn2">YSA Kavşak Modeli</button>
+                <div class="sema-mod-cubuk mb-2" role="tablist" aria-label="Technical Schematic Selector" data-i18n-aria="about.schAria">
+                  <button type="button" class="sema-mod-buton active yazi-mono" data-schematic="lubrication" aria-selected="true" data-i18n="about.schBtn1">Curve Lubrication</button>
+                  <button type="button" class="sema-mod-buton yazi-mono" data-schematic="ann" aria-selected="false" data-i18n="about.schBtn2">ANN Delay Model</button>
                 </div>
 
                 <div class="etkilesimli-sema-kutu p-3 rounded-3 mb-3">
-                  <svg id="bento-schematic" viewBox="0 0 360 175" width="100%" fill="none" role="img" aria-label="Teknik mühendislik şeması" data-i18n-aria="about.schSvgAria">
+                  <svg id="bento-schematic" viewBox="0 0 360 175" width="100%" fill="none" role="img" aria-label="Technical engineering schematic" data-i18n-aria="about.schSvgAria">
                     <defs>
                       <pattern id="smallGrid" width="18" height="18" patternUnits="userSpaceOnUse">
                         <path d="M 18 0 L 0 0 0 18" fill="none" stroke="rgba(140,100,25,0.16)" stroke-width="0.6"/>
@@ -884,31 +852,31 @@
               </div>
 
               <div class="d-flex justify-content-between align-items-center yazi-mono small">
-                <span class="altin-yazi" data-i18n="about.c2Footer">MÜHENDİSLİK YAYINLARI</span>
-                <a href="#publications" class="baglanti-link"><span data-i18n="about.c2Link">Yayınlara Git</span> <i class="bi bi-arrow-right"></i></a>
+                <span class="altin-yazi" data-i18n="about.c2Footer">ENGINEERING PUBLICATIONS</span>
+                <a href="#publications" class="baglanti-link"><span data-i18n="about.c2Link">View Publications</span> <i class="bi bi-arrow-right"></i></a>
               </div>
             </article>
           </div>
 
           <div class="col-md-6 col-lg-4">
             <article class="bento-kart isik-kart h-100">
-              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.eduTag">EĞİTİM BİLGİLERİ</div>
-              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.eduTitle">Dereceler ve Uzmanlık</h3>
+              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.eduTag">EDUCATION</div>
+              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.eduTitle">Degrees &amp; Specialization</h3>
               <ul class="bilgi-listesi list-unstyled mb-0">
                 <li class="mb-3">
-                  <span class="yazi-mono camgobegi-yazi d-block small" data-i18n="about.edu1Time">2018 – 2019 · DOKTORA ÇALIŞMALARI</span>
-                  <strong data-i18n="about.edu1Inst">Ondokuz Mayıs Üniversitesi</strong>
-                  <span class="d-block small soluk-yazi" data-i18n="about.edu1Desc">İnşaat Mühendisliği / Ulaştırma</span>
+                  <span class="yazi-mono camgobegi-yazi d-block small" data-i18n="about.edu1Time">2018 – 2019 · DOCTORAL STUDIES</span>
+                  <strong data-i18n="about.edu1Inst">Ondokuz Mayıs University</strong>
+                  <span class="d-block small soluk-yazi" data-i18n="about.edu1Desc">Civil Engineering / Transportation</span>
                 </li>
                 <li class="mb-3">
-                  <span class="yazi-mono altin-yazi d-block small" data-i18n="about.edu2Time">2018 · YÜKSEK LİSANS (M.Sc.)</span>
-                  <strong data-i18n="about.edu2Inst">Ondokuz Mayıs Üniversitesi</strong>
-                  <span class="d-block small soluk-yazi" data-i18n="about.edu2Desc">Tez: Sinyalize olmayan kavşaklardaki trafik gecikmelerinin yapay sinir ağları ile modellenmesi</span>
+                  <span class="yazi-mono altin-yazi d-block small" data-i18n="about.edu2Time">2018 · MASTER OF SCIENCE (M.Sc.)</span>
+                  <strong data-i18n="about.edu2Inst">Ondokuz Mayıs University</strong>
+                  <span class="d-block small soluk-yazi" data-i18n="about.edu2Desc">Thesis: Modeling traffic delays at unsignalized intersections with artificial neural networks</span>
                 </li>
                 <li>
-                  <span class="yazi-mono zumrut-yazi d-block small" data-i18n="about.edu3Time">2006 – 2014 · LİSANS (B.Sc.)</span>
-                  <strong data-i18n="about.edu3Inst">Karadeniz Teknik Üniversitesi (KTÜ)</strong>
-                  <span class="d-block small soluk-yazi" data-i18n="about.edu3Desc">Mühendislik Fakültesi, İnşaat Mühendisliği</span>
+                  <span class="yazi-mono zumrut-yazi d-block small" data-i18n="about.edu3Time">2006 – 2014 · BACHELOR OF SCIENCE (B.Sc.)</span>
+                  <strong data-i18n="about.edu3Inst">Karadeniz Technical University (KTU)</strong>
+                  <span class="d-block small soluk-yazi" data-i18n="about.edu3Desc">Faculty of Engineering, Civil Engineering</span>
                 </li>
               </ul>
             </article>
@@ -916,24 +884,24 @@
 
           <div class="col-md-6 col-lg-4">
             <article class="bento-kart isik-kart h-100">
-              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.adminTag">İDARİ GÖREVLER</div>
-              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.adminTitle">Samsun Üniversitesi Görevleri</h3>
+              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.adminTag">LEADERSHIP ROLES</div>
+              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.adminTitle">Samsun University Appointments</h3>
               <ul class="bilgi-listesi list-unstyled mb-0">
                 <li class="mb-2 pb-2 alt-ince-kenar">
-                  <div class="d-flex justify-content-between yazi-mono small camgobegi-yazi"><span data-i18n="about.adm1Role">BÖLÜM BAŞKANI</span><span data-i18n="about.adm1Time">2026 – GÜNCEL</span></div>
-                  <span class="small" data-i18n="about.adm1Unit">TBMYO Makine ve Metal Teknolojileri Bölümü</span>
+                  <div class="d-flex justify-content-between yazi-mono small camgobegi-yazi"><span data-i18n="about.adm1Role">DEPARTMENT CHAIR</span><span data-i18n="about.adm1Time">2026 – PRESENT</span></div>
+                  <span class="small" data-i18n="about.adm1Unit">TSVS Machinery &amp; Metal Technologies Dept.</span>
                 </li>
                 <li class="mb-2 pb-2 alt-ince-kenar">
-                  <div class="d-flex justify-content-between yazi-mono small altin-yazi"><span data-i18n="about.adm2Role">MYO MÜDÜR YARDIMCISI</span><span data-i18n="about.adm2Time">2021 – GÜNCEL</span></div>
-                  <span class="small" data-i18n="about.adm2Unit">Teknik Bilimler Meslek Yüksekokulu</span>
+                  <div class="d-flex justify-content-between yazi-mono small altin-yazi"><span data-i18n="about.adm2Role">VICE DIRECTOR</span><span data-i18n="about.adm2Time">2021 – PRESENT</span></div>
+                  <span class="small" data-i18n="about.adm2Unit">Technical Sciences Vocational School (TSVS)</span>
                 </li>
                 <li class="mb-2 pb-2 alt-ince-kenar">
-                  <div class="d-flex justify-content-between yazi-mono small zumrut-yazi"><span data-i18n="about.adm3Role">MERKEZ MÜDÜR YRD.</span><span>2023 – 2026</span></div>
-                  <span class="small" data-i18n="about.adm3Unit">Teknoloji Transfer Ofisi (TTO) Uyg. ve Arş. Merkezi</span>
+                  <div class="d-flex justify-content-between yazi-mono small zumrut-yazi"><span data-i18n="about.adm3Role">CENTER VICE DIRECTOR</span><span>2023 – 2026</span></div>
+                  <span class="small" data-i18n="about.adm3Unit">Technology Transfer Office (TTO) Research Center</span>
                 </li>
                 <li>
-                  <div class="d-flex justify-content-between yazi-mono small soluk-yazi"><span data-i18n="about.adm4Role">KALİTE &amp; YAPI İŞLERİ</span><span>2023 – 2025</span></div>
-                  <span class="small" data-i18n="about.adm4Unit">Rektörlük Kalite Komisyonu Üyesi &amp; İnşaat Mühendisi</span>
+                  <div class="d-flex justify-content-between yazi-mono small soluk-yazi"><span data-i18n="about.adm4Role">QUALITY &amp; INFRASTRUCTURE</span><span>2023 – 2025</span></div>
+                  <span class="small" data-i18n="about.adm4Unit">Rectorate Quality Commission &amp; Civil Engineer</span>
                 </li>
               </ul>
             </article>
@@ -941,17 +909,17 @@
 
           <div class="col-lg-4">
             <article class="bento-kart isik-kart h-100">
-              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.intlTag">ULUSLARARASI ÇALIŞMALAR</div>
-              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.intlTitle">Uluslararası Ağlar &amp; Mentörlük</h3>
+              <div class="bento-ust-bilgi yazi-mono" data-i18n="about.intlTag">INTERNATIONAL NETWORKS</div>
+              <h3 class="bento-kucuk-baslik yazi-syne mt-3 mb-3" data-i18n="about.intlTitle">Global Research &amp; Mentorship</h3>
               <div class="p-3 rounded-3 ic-zemin mb-3 ince-kenar">
                 <div class="yazi-mono small camgobegi-yazi mb-1">EU COST ACTION CA23101</div>
-                <strong class="d-block mb-1" data-i18n="about.intl1Title">BOPALiM Çalışma Grubu Üyesi</strong>
+                <strong class="d-block mb-1" data-i18n="about.intl1Title">BOPALiM Working Group Member</strong>
                 <p class="small soluk-yazi mb-0">Building Opportunities for Participation and Accessibility through lifelong community Mobility.</p>
               </div>
               <div class="p-3 rounded-3 ic-zemin ince-kenar">
                 <div class="yazi-mono small zumrut-yazi mb-1">TÜBİTAK 1831 (2025) &amp; METAL 2026</div>
-                <strong class="d-block mb-1" data-i18n="about.intl2Title">Yeşil İnovasyon Teknoloji Mentörlüğü</strong>
-                <p class="small soluk-yazi mb-0" data-i18n="about.intl2Desc">ÜSİMP / sanayi karbon azaltımı mentörlüğü ve Çekya (Brno) METAL 2026 uluslararası kongre bildirisi.</p>
+                <strong class="d-block mb-1" data-i18n="about.intl2Title">Green Innovation Technology Mentor</strong>
+                <p class="small soluk-yazi mb-0" data-i18n="about.intl2Desc">ÜSİMP / industrial decarbonization mentorship and METAL 2026 international congress paper (Brno, Czechia).</p>
               </div>
             </article>
           </div>
@@ -963,19 +931,15 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-5 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-i18n="timeline.tag">KARİYER GEÇMİŞİ</span>
-            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="timeline.title">
-              Akademik ve Mesleki <span class="yazi-ronesans fst-italic fw-normal altin-yazi d-block d-md-inline">Deneyim (2006 – 2026)</span>
-            </h2>
+            <span class="bolum-etiketi yazi-mono" data-i18n="timeline.tag">CAREER CHRONOLOGY</span>
+            <h2 class="bolum-basligi yazi-syne mb-0" data-i18n="timeline.title">Academic &amp; Professional <span class="yazi-ronesans fst-italic fw-normal altin-yazi d-block d-md-inline">Experience (2006 – 2026)</span></h2>
           </div>
-          <p class="bolum-alt-baslik mb-0" data-i18n="timeline.sub">
-            Lisans eğitiminden saha mühendisliğine, yerel yönetim ulaşım planlamasından üniversite yöneticiliğine uzanan kariyer kronolojisi.
-          </p>
+          <p class="bolum-alt-baslik mb-0" data-i18n="timeline.sub">Chronological career record spanning Civil Engineering education, light-rail field engineering, metropolitan planning, and university leadership.</p>
         </div>
 
         <div class="d-flex justify-content-end mb-4 yukari-belir">
           <a href="kariyer.html" class="editoryal-devam-link yazi-mono">
-            <span data-i18n="timeline.fullPage">Tam Kariyer Kronolojisini İncele</span>
+            <span data-i18n="timeline.fullPage">Explore Full Career Chronology</span>
             <i class="bi bi-arrow-right"></i>
           </a>
         </div>
@@ -986,32 +950,30 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">01</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c1Period">2006 – 2014 · KTÜ, TRABZON</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c1Period">2006 – 2014 · KTU, TRABZON</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c1Main">İNŞAAT MÜHENDİSLİĞİ</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c1Italic">Karadeniz Teknik Üniversitesi (Lisans)</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c1Main">CIVIL ENGINEERING</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c1Italic">Karadeniz Technical University (B.Sc.)</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c1Desc">
-                    Yapı statiği, zemin mekaniği, hidrolik ve geometrik ulaştırma sistemleri alanlarında analitik mühendislik formasyonu ve lisans eğitimi.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c1Desc">Analytical engineering formation across structural mechanics, geotechnics, hydraulics, and geometric transportation systems.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
                     <span class="ozellik-etiket">B.Sc. Civil Engineering</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c1Tag2">Geometrik Yol Tasarımı</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c1Tag3">Yapı Statiği &amp; Mekanik</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c1Tag2">Geometric Road Design</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c1Tag3">Structural Mechanics</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel">
-                  <img src="assets/image/hero-codex-rail.jpg" alt="KTÜ İnşaat Mühendisliği ve Vitruvian CAD şeması" data-i18n-alt="timeline.st1Alt" class="istasyon-gorsel-resim" loading="lazy">
+                  <img src="assets/image/hero-codex-rail.jpg" alt="KTU Civil Engineering and Vitruvian CAD diagram" data-i18n-alt="timeline.st1Alt" class="istasyon-gorsel-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <circle cx="200" cy="160" r="118" stroke="rgba(212,175,55,0.65)" stroke-width="1.2" stroke-dasharray="6 4" />
                     <rect x="115" y="75" width="170" height="170" stroke="rgba(255,255,255,0.45)" stroke-width="0.9" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st1Svg">KTÜ İNŞAAT MÜHENDİSLİĞİ LİSANS EĞİTİMİ</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st1Svg">KTU CIVIL ENGINEERING B.SC. EDUCATION</text>
                   </svg>
-                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st1Badge">01 · KTÜ</span>
+                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st1Badge">01 · KTU</span>
                 </div>
               </div>
             </div>
@@ -1022,31 +984,29 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">02</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c2Period">2014 – 2019 · SAMULAŞ A.Ş., SAMSUN</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c2Period">2014 – 2019 · SAMULAŞ INC., SAMSUN</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c2Main">HAFİF RAYLI SİSTEM</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c2Italic">Hat ve Tesisler Bakım Şefi</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c2Main">LIGHT RAIL SYSTEMS</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c2Italic">Line &amp; Facilities Maintenance Chief</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c2Desc">
-                    Samsun tramvay hattı boyunca üstyapı geometrisi, ray-tekerlek sürtünmesi, dar yarıçaplı kurp yağlama sistemleri, makas tanzimi ve 7/24 kesintisiz saha bakım operasyonlarının mühendislik yönetimi.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c2Desc">Engineering management of track geometry, wheel-rail tribology, tight-radius curve lubrication, turnout alignment, and 24/7 field maintenance across the Samsun tram corridor.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
-                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag1">1435mm Standart Hat</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag2">Kurp Yağlama &amp; Triboloji</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag3">Üstyapı Bakım Yönetimi</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag1">1435mm Standard Gauge</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag2">Curve Lubrication &amp; Tribology</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c2Tag3">Superstructure Maintenance</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel">
-                  <img src="assets/image/project-curve-lubrication.jpg" alt="SAMULAŞ Raylı Sistem Kurp Yağlama ve Bakım Operasyonları" data-i18n-alt="timeline.st2Alt" class="istasyon-gorsel-resim" loading="lazy">
+                  <img src="assets/image/project-curve-lubrication.jpg" alt="SAMULAŞ Light Rail Curve Lubrication and Maintenance Operations" data-i18n-alt="timeline.st2Alt" class="istasyon-gorsel-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <path d="M 30 250 C 140 250, 210 90, 370 70" stroke="#f3ead6" stroke-width="2.4" />
                     <path d="M 30 264 C 148 264, 218 104, 370 84" stroke="#d6b159" stroke-width="1.5" stroke-dasharray="6 4" />
                     <circle cx="205" cy="160" r="9" fill="#d6b159" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st2Svg">SAMULAŞ · HAFİF RAYLI SİSTEM BAKIM VE KURP YAĞLAMA</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st2Svg">SAMULAŞ · LIGHT RAIL MAINTENANCE & CURVE LUBRICATION</text>
                   </svg>
                   <span class="istasyon-gorsel-rozet yazi-mono">02 · SAMULAŞ</span>
                 </div>
@@ -1059,26 +1019,24 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">03</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c3Period">2018 – 2019 · ONDOKUZ MAYIS ÜNİVERSİTESİ</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c3Period">2018 – 2019 · ONDOKUZ MAYIS UNIVERSITY</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c3Main">YAPAY SİNİR AĞLARI</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c3Italic">Yüksek Lisans Tezi &amp; Doktora Süreci</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c3Main">NEURAL NETWORKS</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c3Italic">M.Sc. Thesis &amp; Doctoral Studies</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c3Desc">
-                    <em>“Sinyalize olmayan kavşaklardaki trafik gecikmelerinin yapay sinir ağları ile modellenmesi”</em> tezi ile gerçek saha gözlemlerinden veri güdümlü (AI/ANN) trafik gecikme tahmin modeli geliştirilmesi ve doktora çalışmaları.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c3Desc">Developed data-driven ANN traffic delay prediction models from real field observations in his thesis <em>“Modeling traffic delays at unsignalized intersections with artificial neural networks”</em> alongside doctoral research.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
-                    <span class="ozellik-etiket" data-i18n="timeline.c3Tag1">Yapay Sinir Ağları (YSA)</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c3Tag2">Kavşak Gecikme Tahmini</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c3Tag1">Artificial Neural Networks</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c3Tag2">Delay Prediction</span>
                     <span class="ozellik-etiket">M.Sc. Thesis · 2018</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel istasyon-gorsel-yapay-sinir">
-                  <img src="assets/image/project-green-urban-ai.jpg" alt="YSA Trafik Gecikme Modellemesi ve Ulaşım Simülasyonu" data-i18n-alt="timeline.st3Alt" class="istasyon-gorsel-resim" loading="lazy">
+                  <img src="assets/image/project-green-urban-ai.jpg" alt="ANN Traffic Delay Modeling and Transportation Simulation" data-i18n-alt="timeline.st3Alt" class="istasyon-gorsel-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <g stroke="#d6b159" stroke-width="1.3" opacity="0.72">
                       <line x1="85" y1="80" x2="200" y2="65" /><line x1="85" y1="80" x2="200" y2="155" /><line x1="85" y1="80" x2="200" y2="245" />
@@ -1093,7 +1051,7 @@
                     <circle cx="200" cy="155" r="9" fill="#1f1711" stroke="#d6b159" stroke-width="2" />
                     <circle cx="200" cy="245" r="9" fill="#1f1711" stroke="#d6b159" stroke-width="2" />
                     <circle cx="320" cy="155" r="12" fill="#d6b159" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st3Svg">OMÜ · YAPAY SİNİR AĞLARI TRAFİK MODELLEMESİ</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st3Svg">OMU · ARTIFICIAL NEURAL NETWORK TRAFFIC MODELING</text>
                   </svg>
                   <span class="istasyon-gorsel-rozet yazi-mono">03 · OMÜ</span>
                 </div>
@@ -1106,34 +1064,32 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">04</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c4Period">2019 – 2021 · SAMSUN BÜYÜKŞEHİR BELEDİYESİ</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c4Period">2019 – 2021 · SAMSUN METROPOLITAN MUNICIPALITY</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c4Main">ULAŞIM ANA PLANI</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c4Italic">Ulaşım Planlama ve Projelendirme Mühendisi</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c4Main">MOBILITY MASTER PLAN</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c4Italic">Transportation Planning &amp; Design Engineer</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c4Desc">
-                    Samsun Ulaşım Ana Planı, Toplu Taşıma Hat Optimizasyonu, Bisiklet Ana Planı, Otopark Ana Planı ve Akıllı Şehir Trafik Güvenliği projelerinde kent ölçekli koridor geometrisi ve kapasite mühendisliği.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c4Desc">City-scale corridor geometry and capacity engineering for the Samsun Transportation Master Plan, Public Transit Optimization, Cycling Master Plan, Parking Master Plan, and Smart Traffic Safety.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
                     <span class="ozellik-etiket" data-i18n="timeline.c4Tag1">Samsun Masterplan</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c4Tag2">Hat Optimizasyonu</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c4Tag3">Bisiklet &amp; Akıllı Kavşak</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c4Tag2">Route Optimization</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c4Tag3">Cycling &amp; Smart Junctions</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel">
-                  <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Büyükşehir Ulaşım Ana Planı Koridor Analizi" data-i18n-alt="timeline.st4Alt" class="istasyon-gorsel-resim" loading="lazy">
+                  <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Metropolitan Transportation Master Plan Corridor Analysis" data-i18n-alt="timeline.st4Alt" class="istasyon-gorsel-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <polyline points="35,235 120,175 190,195 270,110 365,95" stroke="#d6b159" stroke-width="2.4" fill="none" />
                     <circle cx="120" cy="175" r="5" fill="#f3ead6" />
                     <circle cx="190" cy="195" r="5" fill="#f3ead6" />
                     <circle cx="270" cy="110" r="6" fill="#d6b159" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st4Svg">SAMSUN ULAŞIM ANA PLANI VE KORİDOR ANALİZİ</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st4Svg">SAMSUN TRANSPORTATION MASTER PLAN & CORRIDOR ANALYSIS</text>
                   </svg>
-                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st4Badge">04 · ULAŞIM PLANLAMA</span>
+                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st4Badge">04 · TRANSPORT PLANNING</span>
                 </div>
               </div>
             </div>
@@ -1144,32 +1100,30 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">05</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c5Period">2021 – GÜNÜMÜZ · SAMSUN ÜNİVERSİTESİ</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c5Period">2021 – PRESENT · SAMSUN UNIVERSITY</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c5Main">AKADEMİK LİDERLİK</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c5Italic">Öğretim Görevlisi &amp; TBMYO Müdür Yardımcısı</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c5Main">ACADEMIC LEADERSHIP</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c5Italic">Lecturer &amp; TSVS Vice Director</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c5Desc">
-                    Teknik Bilimler MYO Müdür Yardımcılığı ve Motorlu Araçlar &amp; Ulaştırma Teknolojileri Bölümü öğretim görevliliği ile Ulaşım Planlama, Üretim Planlama ve Girişimcilik derslerinde sektörle entegre müfredat liderliği.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c5Desc">Serving as Vice Director of Technical Sciences Vocational School and Lecturer in Motor Vehicles &amp; Transportation Technologies, aligning curriculum with industry practice.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
-                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag1">MYO Müdür Yardımcısı</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag2">Raylı Sistemler Programı</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag3">Öğrenci Ar-Ge Mentörü</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag1">TSVS Vice Director</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag2">Rail Systems Program</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c5Tag3">Student R&amp;D Mentor</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel istasyon-gorsel-portre">
-                  <img src="assets/image/ali-samet-ayvaz.png" alt="Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi TBMYO" data-i18n-alt="timeline.st5Alt" class="istasyon-portre-resim" loading="lazy">
+                  <img src="assets/image/ali-samet-ayvaz.png" alt="Lecturer Ali Samet Ayvaz — Samsun University TSVS" data-i18n-alt="timeline.st5Alt" class="istasyon-portre-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <circle cx="200" cy="150" r="116" stroke="rgba(140,100,25,0.45)" stroke-width="1" stroke-dasharray="5 3" />
                     <circle cx="200" cy="150" r="88" stroke="rgba(14,99,120,0.35)" stroke-width="0.9" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st5Svg">SAMSUN ÜNİVERSİTESİ · TBMYO YÖNETİM VE ÖĞRETİM</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st5Svg">SAMSUN UNIVERSITY · TSVS LEADERSHIP & TEACHING</text>
                   </svg>
-                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st5Badge">05 · SAMSUN ÜNİVERSİTESİ</span>
+                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st5Badge">05 · SAMSUN UNIVERSITY</span>
                 </div>
               </div>
             </div>
@@ -1180,26 +1134,24 @@
               <div class="istasyon-kart-sol">
                 <div class="istasyon-kart-ust">
                   <span class="istasyon-numara">06</span>
-                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c6Period">2023 – 2026+ · BÖLÜM BAŞKANI · TTO · COST</span>
+                  <span class="istasyon-donem yazi-mono" data-i18n="timeline.c6Period">2023 – 2026+ · CHAIR · TTO · COST</span>
                 </div>
                 <div class="istasyon-kart-alt">
                   <h3 class="istasyon-baslik">
-                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c6Main">YEŞİL DÖNÜŞÜM &amp; AR-GE</span>
-                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c6Italic">Bölüm Başkanı, TTO &amp; EU COST CA23101</span>
+                    <span class="istasyon-ana-baslik yazi-syne" data-i18n="timeline.c6Main">GREEN TRANSITION &amp; R&amp;D</span>
+                    <span class="istasyon-italik-baslik yazi-ronesans" data-i18n="timeline.c6Italic">Dept. Chair, TTO &amp; EU COST CA23101</span>
                   </h3>
-                  <p class="istasyon-aciklama" data-i18n="timeline.c6Desc">
-                    2026 itibarıyla Makine ve Metal Teknolojileri Bölüm Başkanı; TTO Müdür Yardımcılığı (2023–2026), TÜBİTAK 1831 sanayide karbonsuzlaşma mentörlüğü, Rektörlük Kalite Komisyonu ve EU COST CA23101 BOPALiM üyeliği.
-                  </p>
+                  <p class="istasyon-aciklama" data-i18n="timeline.c6Desc">Appointed Chair of Machinery and Metal Technologies (2026+); TTO Vice Director (2023–2026), TÜBİTAK 1831 industrial decarbonization mentor, Rectorate Quality Commission member, and EU COST CA23101 BOPALiM member.</p>
                   <div class="d-flex flex-wrap gap-2 mt-3 yazi-mono cok-kucuk-yazi">
-                    <span class="ozellik-etiket" data-i18n="timeline.c6Tag1">Bölüm Başkanı (2026+)</span>
-                    <span class="ozellik-etiket" data-i18n="timeline.c6Tag2">TÜBİTAK 1831 Mentörü</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c6Tag1">Dept. Chair (2026+)</span>
+                    <span class="ozellik-etiket" data-i18n="timeline.c6Tag2">TÜBİTAK 1831 Mentor</span>
                     <span class="ozellik-etiket">EU COST CA23101</span>
                   </div>
                 </div>
               </div>
               <div class="istasyon-kart-sag">
                 <div class="istasyon-gorsel">
-                  <img src="assets/image/hero-codex-rail.jpg" alt="TTO Yeşil Dönüşüm, EU COST CA23101 ve Uluslararası Ar-Ge Ekosistemi" data-i18n-alt="timeline.st6Alt" class="istasyon-gorsel-resim" loading="lazy">
+                  <img src="assets/image/hero-codex-rail.jpg" alt="TTO Green Transition, EU COST CA23101 and International R&amp;D Ecosystem" data-i18n-alt="timeline.st6Alt" class="istasyon-gorsel-resim" loading="lazy">
                   <svg class="istasyon-gorsel-svg" viewBox="0 0 400 320" fill="none" aria-hidden="true">
                     <circle cx="200" cy="155" r="95" stroke="#d6b159" stroke-width="1.3" stroke-dasharray="4 4" stroke-opacity="0.7" />
                     <circle cx="130" cy="120" r="6" fill="#d6b159" />
@@ -1208,9 +1160,9 @@
                     <line x1="130" y1="120" x2="265" y2="115" stroke="#d6b159" stroke-width="1.2" />
                     <line x1="265" y1="115" x2="230" y2="215" stroke="#f3ead6" stroke-width="1.2" stroke-opacity="0.7" />
                     <line x1="230" y1="215" x2="130" y2="120" stroke="#b8913a" stroke-width="1.2" />
-                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st6Svg">YEŞİL DÖNÜŞÜM · EU COST VE TÜBİTAK 1831</text>
+                    <text x="24" y="294" fill="#f3ead6" font-family="JetBrains Mono" font-size="11" data-i18n="timeline.st6Svg">GREEN TRANSITION · EU COST & TÜBİTAK 1831</text>
                   </svg>
-                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st6Badge">06 · BÖLÜM BAŞKANI VE TTO</span>
+                  <span class="istasyon-gorsel-rozet yazi-mono" data-i18n="timeline.st6Badge">06 · DEPT. CHAIR & TTO</span>
                 </div>
               </div>
             </div>
@@ -1222,72 +1174,72 @@
     <section id="projects" class="sayfa-bolum" data-folio="V">
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir text-center mx-auto mb-4 mb-lg-5 vitrin-bolum-baslik">
-          <span class="bolum-etiketi yazi-mono" data-i18n="projects.tag">AR-GE, PROJE VE GİRİŞİMLER</span>
-          <h2 class="bolum-basligi yazi-syne mt-2 mb-2" data-i18n="projects.title">Girişimler ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Projeler</span></h2>
-          <p class="bolum-alt-baslik mx-auto mb-3" data-i18n="projects.sub">Kent ölçekli ulaşım ana planları, hafif raylı sistem mühendisliği, TÜBİTAK 1831 yeşil dönüşüm ve Avrupa COST Ar-Ge girişimleri.</p>
+          <span class="bolum-etiketi yazi-mono" data-i18n="projects.tag">R&D, PROJECTS & INITIATIVES</span>
+          <h2 class="bolum-basligi yazi-syne mt-2 mb-2" data-i18n="projects.title">Initiatives and <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Projects</span></h2>
+          <p class="bolum-alt-baslik mx-auto mb-3" data-i18n="projects.sub">Urban transportation master plans, light-rail maintenance engineering, TÜBİTAK 1831 green transition mentorship, and EU COST research initiatives.</p>
           <a href="projeler.html" class="editoryal-devam-link yazi-mono">
-            <span data-i18n="projects.fullPage">Tüm Projeleri İncele</span>
+            <span data-i18n="projects.fullPage">Explore All Projects</span>
             <i class="bi bi-arrow-right"></i>
           </a>
         </div>
 
         <div class="vitrin-sahne yukari-belir" id="projectsCoverflow">
-          <button type="button" class="vitrin-ok vitrin-onceki" id="cfPrevBtn" aria-label="Önceki Proje" data-i18n-aria="projects.prevAria">
+          <button type="button" class="vitrin-ok vitrin-onceki" id="cfPrevBtn" aria-label="Previous Project" data-i18n-aria="projects.prevAria">
             <svg viewBox="0 0 24 44" width="22" height="40" fill="none" aria-hidden="true">
               <path d="M20 4L4 22L20 40" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </button>
 
           <div class="vitrin-cerceve">
-            <div class="vitrin-akisi" id="coverflowTrack" tabindex="0" role="region" aria-label="Girişimler ve Projeler 3B Vitrin" data-i18n-aria="projects.trackAria">
+            <div class="vitrin-akisi" id="coverflowTrack" tabindex="0" role="region" aria-label="Initiatives &amp; Projects 3D Showcase" data-i18n-aria="projects.trackAria">
               <div class="vitrin-slayt" data-index="0" data-pos="0" role="button" tabindex="0" aria-current="true">
-                <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Kentsel Ulaşım Ana Planı ve Yapay Zekâ Akış Haritası" data-i18n-alt="projects.s1Alt" class="vitrin-slayt-resim" loading="lazy">
+                <img src="assets/image/project-green-urban-ai.jpg" alt="Samsun Urban Transportation Master Plan and AI Flow Map" data-i18n-alt="projects.s1Alt" class="vitrin-slayt-resim" loading="lazy">
                 <div class="vitrin-slayt-perde">
-                  <span class="vitrin-slayt-etiket yazi-mono">KENTSEL PLANLAMA · 2019–2021</span>
-                  <span class="vitrin-slayt-baslik yazi-syne">Samsun Ulaşım Ana Planı</span>
+                  <span class="vitrin-slayt-etiket yazi-mono">URBAN PLANNING · 2019–2021</span>
+                  <span class="vitrin-slayt-baslik yazi-syne">Samsun Mobility Masterplan</span>
                 </div>
                 <span class="vitrin-slayt-ipucu" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
               </div>
 
               <div class="vitrin-slayt" data-index="1" data-pos="1" role="button" tabindex="0" aria-current="false">
-                <img src="assets/image/project-curve-lubrication.jpg" alt="Raylı sistem kurp yağlama ve bakım mühendisliği şeması" data-i18n-alt="projects.s2Alt" class="vitrin-slayt-resim" loading="lazy">
+                <img src="assets/image/project-curve-lubrication.jpg" alt="Railway curve lubrication and track maintenance engineering diagram" data-i18n-alt="projects.s2Alt" class="vitrin-slayt-resim" loading="lazy">
                 <div class="vitrin-slayt-perde">
-                  <span class="vitrin-slayt-etiket yazi-mono">RAYLI SİSTEMLER · 2014–2025</span>
-                  <span class="vitrin-slayt-baslik yazi-syne">Kurp Yağlama &amp; Hat Bakım</span>
+                  <span class="vitrin-slayt-etiket yazi-mono">RAILWAY ENGINEERING · 2014–2025</span>
+                  <span class="vitrin-slayt-baslik yazi-syne">Curve Lubrication &amp; Track Care</span>
                 </div>
                 <span class="vitrin-slayt-ipucu" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
               </div>
 
               <div class="vitrin-slayt" data-index="2" data-pos="2" role="button" tabindex="0" aria-current="false">
-                <img src="assets/image/consultancy-bottega-codex.jpg" alt="TÜBİTAK 1831 Yeşil İnovasyon ve Sanayi Dönüşümü" data-i18n-alt="projects.s3Alt" class="vitrin-slayt-resim" loading="lazy">
+                <img src="assets/image/consultancy-bottega-codex.jpg" alt="TÜBİTAK 1831 Green Innovation and Industrial Transition" data-i18n-alt="projects.s3Alt" class="vitrin-slayt-resim" loading="lazy">
                 <div class="vitrin-slayt-perde">
-                  <span class="vitrin-slayt-etiket yazi-mono">TÜBİTAK 1831 · 2025</span>
-                  <span class="vitrin-slayt-baslik yazi-syne">Sanayide Karbonsuzlaşma</span>
+                  <span class="vitrin-slayt-etiket yazi-mono">GREEN INNOVATION · 2025</span>
+                  <span class="vitrin-slayt-baslik yazi-syne">Industrial Decarbonization</span>
                 </div>
                 <span class="vitrin-slayt-ipucu" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
               </div>
 
               <div class="vitrin-slayt" data-index="3" data-pos="-2" role="button" tabindex="0" aria-current="false">
-                <img src="assets/image/hero-codex-rail.jpg" alt="EU COST Action CA23101 ve Yapay Sinir Ağları Trafik Modellemesi" data-i18n-alt="projects.s4Alt" class="vitrin-slayt-resim" loading="lazy">
+                <img src="assets/image/hero-codex-rail.jpg" alt="EU COST Action CA23101 and Neural Network Traffic Modeling" data-i18n-alt="projects.s4Alt" class="vitrin-slayt-resim" loading="lazy">
                 <div class="vitrin-slayt-perde">
                   <span class="vitrin-slayt-etiket yazi-mono">EU COST CA23101 · 2024–2026</span>
-                  <span class="vitrin-slayt-baslik yazi-syne">BOPALiM &amp; YSA Trafik Ağı</span>
+                  <span class="vitrin-slayt-baslik yazi-syne">BOPALiM &amp; ANN Traffic Network</span>
                 </div>
                 <span class="vitrin-slayt-ipucu" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
               </div>
 
               <div class="vitrin-slayt" data-index="4" data-pos="-1" role="button" tabindex="0" aria-current="false">
-                <img src="assets/image/project-tto-innovation.jpg" alt="Samsun Üniversitesi TTO ve Üniversite-Sanayi Girişimcilik Ekosistemi" data-i18n-alt="projects.s5Alt" class="vitrin-slayt-resim" loading="lazy">
+                <img src="assets/image/project-tto-innovation.jpg" alt="Samsun University TTO and University-Industry Entrepreneurship Ecosystem" data-i18n-alt="projects.s5Alt" class="vitrin-slayt-resim" loading="lazy">
                 <div class="vitrin-slayt-perde">
-                  <span class="vitrin-slayt-etiket yazi-mono">ÜNİVERSİTE-SANAYİ · 2023–2026</span>
-                  <span class="vitrin-slayt-baslik yazi-syne">TTO &amp; Sanayi Ar-Ge Girişimleri</span>
+                  <span class="vitrin-slayt-etiket yazi-mono">UNIVERSITY-INDUSTRY · 2023–2026</span>
+                  <span class="vitrin-slayt-baslik yazi-syne">TTO &amp; Industrial R&amp;D Ventures</span>
                 </div>
                 <span class="vitrin-slayt-ipucu" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
               </div>
             </div>
           </div>
 
-          <button type="button" class="vitrin-ok vitrin-sonraki" id="cfNextBtn" aria-label="Sonraki Proje" data-i18n-aria="projects.nextAria">
+          <button type="button" class="vitrin-ok vitrin-sonraki" id="cfNextBtn" aria-label="Next Project" data-i18n-aria="projects.nextAria">
             <svg viewBox="0 0 24 44" width="22" height="40" fill="none" aria-hidden="true">
               <path d="M4 4L20 22L4 40" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
@@ -1297,44 +1249,44 @@
         <div class="vitrin-detay-cubuk" id="cfDetailBar">
           <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-3 mb-3">
             <div>
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" id="cfDetailMeta">KENTSEL PLANLAMA · 2019–2021</div>
-              <h3 class="yazi-syne h4 mb-0" id="cfDetailTitle">Samsun Ulaşım Ana Planı ve Hat Optimizasyonu</h3>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-1" id="cfDetailMeta">URBAN PLANNING · 2019–2021</div>
+              <h3 class="yazi-syne h4 mb-0" id="cfDetailTitle">Samsun Transportation Master Plan &amp; Route Optimization</h3>
             </div>
-            <span class="vitrin-ortak-rozet yazi-mono" id="cfDetailPartner">SAMSUN BÜYÜKŞEHİR</span>
+            <span class="vitrin-ortak-rozet yazi-mono" id="cfDetailPartner">SAMSUN METROPOLITAN</span>
           </div>
 
           <p class="small soluk-yazi mb-3" id="cfDetailDesc">
-            Kentin sürdürülebilir ulaşım vizyonunu şekillendiren Samsun Ulaşım Ana Planı, Toplu Taşıma Hat Optimizasyonu, Bisiklet Ana Planı, Otopark Ana Planı ve Akıllı Şehir Trafik Güvenliği projelerinde mühendislik ve proje koordinasyonu.
+            Engineering and coordination across the Samsun Transportation Master Plan, Public Transit Route Optimization, Cycling Master Plan, Parking Master Plan, and Smart City Traffic Safety projects.
           </p>
 
           <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 ust-ince-kenar pt-3">
             <div class="d-flex flex-wrap gap-2 yazi-mono cok-kucuk-yazi" id="cfDetailTags">
-              <span class="ozellik-etiket">Toplu Taşıma Optimizasyonu</span>
-              <span class="ozellik-etiket">Bisiklet &amp; Otopark Planı</span>
-              <span class="ozellik-etiket">Akıllı Trafik Güvenliği</span>
+              <span class="ozellik-etiket">Transit Optimization</span>
+              <span class="ozellik-etiket">Cycling &amp; Parking Plan</span>
+              <span class="ozellik-etiket">Smart Traffic Safety</span>
             </div>
             <button type="button" class="btn cerceve-buton btn-sm yazi-mono flex-shrink-0" id="cfOpenDetailBtn">
-              <span data-i18n="projects.detailBtn">Proje Özeti</span> <i class="bi bi-arrow-up-right ms-1"></i>
+              <span data-i18n="projects.detailBtn">Project Summary</span> <i class="bi bi-arrow-up-right ms-1"></i>
             </button>
           </div>
         </div>
 
         <div class="vitrin-sayfalama mt-4">
-          <button type="button" class="btn referans-yon-buton vitrin-mobil-yon" id="cfMobilePrevBtn" aria-label="Önceki Proje" data-i18n-aria="projects.prevAria">
+          <button type="button" class="btn referans-yon-buton vitrin-mobil-yon" id="cfMobilePrevBtn" aria-label="Previous Project" data-i18n-aria="projects.prevAria">
             <i class="bi bi-arrow-left"></i>
           </button>
 
-          <div class="vitrin-noktalar" id="cfDots" role="tablist" aria-label="Proje Seçici Noktalar" data-i18n-aria="projects.dotsAria">
-            <button type="button" class="vitrin-nokta active" data-slide="0" aria-label="1. Proje" data-i18n-aria="projects.dot1Aria" aria-selected="true"></button>
-            <button type="button" class="vitrin-nokta" data-slide="1" aria-label="2. Proje" data-i18n-aria="projects.dot2Aria" aria-selected="false"></button>
-            <button type="button" class="vitrin-nokta" data-slide="2" aria-label="3. Proje" data-i18n-aria="projects.dot3Aria" aria-selected="false"></button>
-            <button type="button" class="vitrin-nokta" data-slide="3" aria-label="4. Proje" data-i18n-aria="projects.dot4Aria" aria-selected="false"></button>
-            <button type="button" class="vitrin-nokta" data-slide="4" aria-label="5. Proje" data-i18n-aria="projects.dot5Aria" aria-selected="false"></button>
+          <div class="vitrin-noktalar" id="cfDots" role="tablist" aria-label="Project Selector Dots" data-i18n-aria="projects.dotsAria">
+            <button type="button" class="vitrin-nokta active" data-slide="0" aria-label="Project 1" data-i18n-aria="projects.dot1Aria" aria-selected="true"></button>
+            <button type="button" class="vitrin-nokta" data-slide="1" aria-label="Project 2" data-i18n-aria="projects.dot2Aria" aria-selected="false"></button>
+            <button type="button" class="vitrin-nokta" data-slide="2" aria-label="Project 3" data-i18n-aria="projects.dot3Aria" aria-selected="false"></button>
+            <button type="button" class="vitrin-nokta" data-slide="3" aria-label="Project 4" data-i18n-aria="projects.dot4Aria" aria-selected="false"></button>
+            <button type="button" class="vitrin-nokta" data-slide="4" aria-label="Project 5" data-i18n-aria="projects.dot5Aria" aria-selected="false"></button>
           </div>
 
           <span class="vitrin-sayac yazi-mono" id="cfCounter">01 / 05</span>
 
-          <button type="button" class="btn referans-yon-buton vitrin-mobil-yon" id="cfMobileNextBtn" aria-label="Sonraki Proje" data-i18n-aria="projects.nextAria">
+          <button type="button" class="btn referans-yon-buton vitrin-mobil-yon" id="cfMobileNextBtn" aria-label="Next Project" data-i18n-aria="projects.nextAria">
             <i class="bi bi-arrow-right"></i>
           </button>
         </div>
@@ -1345,50 +1297,50 @@
       <div class="container">
         <div class="row align-items-end mb-4 g-3 yukari-belir">
           <div class="col-lg-7">
-            <span class="bolum-etiketi yazi-mono" data-i18n="pub.tag">BİLİMSEL YAYINLAR</span>
-            <h2 class="bolum-basligi yazi-syne mb-1" data-i18n="pub.title">Yayınlar, Bildiriler ve <span class="yazi-ronesans fst-italic fw-normal altin-yazi">Yüksek Lisans Tezi</span></h2>
-            <p class="bolum-alt-baslik mb-2" data-i18n="pub.sub">Yayın kapağını seçerek özet, metodoloji ve APA atıf bilgilerini inceleyebilirsiniz.</p>
+            <span class="bolum-etiketi yazi-mono" data-i18n="pub.tag">SCIENTIFIC PUBLICATIONS</span>
+            <h2 class="bolum-basligi yazi-syne mb-1" data-i18n="pub.title">Publications, Proceedings &amp; <span class="yazi-ronesans fst-italic fw-normal altin-yazi">M.Sc. Thesis</span></h2>
+            <p class="bolum-alt-baslik mb-2" data-i18n="pub.sub">Select a publication cover or switch to Academic List view to inspect abstracts, methodology, and APA citations.</p>
             <a href="yayinlar.html" class="editoryal-devam-link yazi-mono">
-              <span data-i18n="pub.fullArchive">Tam Yayın Arşivini Görüntüle</span>
+              <span data-i18n="pub.fullArchive">Open Full Publication Archive</span>
               <i class="bi bi-arrow-right"></i>
             </a>
           </div>
           <div class="col-lg-5">
             <div class="akademik-gosterge-kutu d-flex justify-content-between align-items-center p-3 rounded-3">
               <div>
-                <div class="yazi-mono small altin-yazi" data-i18n="pub.scholarTag">GOOGLE AKADEMİK GÖSTERGELERİ</div>
+                <div class="yazi-mono small altin-yazi" data-i18n="pub.scholarTag">GOOGLE SCHOLAR METRICS</div>
                 <div class="d-flex gap-3 mt-1 yazi-mono small">
-                  <span><span data-i18n="pub.citations">Atıf</span>: <strong class="uyumlu-yazi">6</strong></span>
+                  <span><span data-i18n="pub.citations">Citations</span>: <strong class="uyumlu-yazi">6</strong></span>
                   <span>h-index: <strong class="camgobegi-yazi">2</strong></span>
                   <span>i10-index: <strong>0</strong></span>
                 </div>
               </div>
               <a href="https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr" target="_blank" rel="noopener noreferrer" class="btn kucuk-buton yazi-mono">
-                <span data-i18n="pub.profileBtn">Profil</span> <i class="bi bi-box-arrow-up-right"></i>
+                <span data-i18n="pub.profileBtn">Profile</span> <i class="bi bi-box-arrow-up-right"></i>
               </a>
             </div>
           </div>
         </div>
 
         <div class="d-flex flex-column flex-xl-row justify-content-between align-items-xl-center gap-3 mb-4">
-          <div class="d-flex flex-wrap gap-2" id="pubFilterGroup" role="tablist" aria-label="Yayın Kategorileri" data-i18n-aria="pub.catAria">
-            <button type="button" class="btn filtre-buton active" data-filter="all" data-i18n="pub.fAll">Tümü <span class="yazi-mono ms-1">[8]</span></button>
-            <button type="button" class="btn filtre-buton" data-filter="rail" data-i18n="pub.fRail">Raylı Sistemler <span class="yazi-mono ms-1">[3]</span></button>
-            <button type="button" class="btn filtre-buton" data-filter="geometry" data-i18n="pub.fGeo">Trafik &amp; Geometri <span class="yazi-mono ms-1">[3]</span></button>
-            <button type="button" class="btn filtre-buton" data-filter="materials" data-i18n="pub.fMat">Malzeme <span class="yazi-mono ms-1">[1]</span></button>
-            <button type="button" class="btn filtre-buton" data-filter="thesis" data-i18n="pub.fThesis">YSA Tezi <span class="yazi-mono ms-1">[1]</span></button>
+          <div class="d-flex flex-wrap gap-2" id="pubFilterGroup" role="tablist" aria-label="Publication Categories" data-i18n-aria="pub.catAria">
+            <button type="button" class="btn filtre-buton active" data-filter="all" data-i18n="pub.fAll">All <span class="yazi-mono ms-1">[8]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="rail" data-i18n="pub.fRail">Rail Systems <span class="yazi-mono ms-1">[3]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="geometry" data-i18n="pub.fGeo">Traffic &amp; Geometry <span class="yazi-mono ms-1">[3]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="materials" data-i18n="pub.fMat">Materials <span class="yazi-mono ms-1">[1]</span></button>
+            <button type="button" class="btn filtre-buton" data-filter="thesis" data-i18n="pub.fThesis">ANN Thesis <span class="yazi-mono ms-1">[1]</span></button>
           </div>
 
           <div class="d-flex flex-wrap align-items-center gap-2">
-            <div class="yayin-gorunum-secici" role="group" aria-label="Yayın Görünüm Modu" data-i18n-aria="pub.viewAria">
+            <div class="yayin-gorunum-secici" role="group" aria-label="Publication View Mode" data-i18n-aria="pub.viewAria">
               <button type="button" class="yayin-gorunum-buton active yazi-mono" id="pubViewBookBtn" aria-pressed="true">
-                <i class="bi bi-book me-1"></i><span data-i18n="pub.viewBook">3B Kitap</span>
+                <i class="bi bi-book me-1"></i><span data-i18n="pub.viewBook">3D Book</span>
               </button>
               <button type="button" class="yayin-gorunum-buton yazi-mono" id="pubViewListBtn" aria-pressed="false">
-                <i class="bi bi-list-ul me-1"></i><span data-i18n="pub.viewList">Akademik Liste</span>
+                <i class="bi bi-list-ul me-1"></i><span data-i18n="pub.viewList">Academic List</span>
               </button>
             </div>
-            <div class="d-flex flex-wrap gap-1 yazi-mono" id="pubVolumeStrip" aria-label="Cilt Seçimi" data-i18n-aria="pub.volAria">
+            <div class="d-flex flex-wrap gap-1 yazi-mono" id="pubVolumeStrip" aria-label="Volume Selection" data-i18n-aria="pub.volAria">
             </div>
           </div>
         </div>
@@ -1398,14 +1350,14 @@
             <canvas id="book-particles-canvas" class="kitap-parcacik-tuval" aria-hidden="true"></canvas>
 
             <div class="kitap-kontrol-alani">
-              <button type="button" class="btn kitap-yon-buton" id="prevBookBtn" aria-label="Önceki Yayın" data-i18n-aria="pub.prevAria">
+              <button type="button" class="btn kitap-yon-buton" id="prevBookBtn" aria-label="Previous Publication" data-i18n-aria="pub.prevAria">
                 <i class="bi bi-arrow-left"></i>
               </button>
 
               <div class="kitap-ucboyut-sahne">
-                <div class="kitap-ucboyut" id="codex3DBook" role="button" tabindex="0" aria-label="Yayın kitabını aç" data-i18n-aria="pub.bookAria">
+                <div class="kitap-ucboyut" id="codex3DBook" role="button" tabindex="0" aria-label="Open publication book" data-i18n-aria="pub.bookAria">
                   <div class="kitap-ic-sayfa" aria-hidden="true">
-                    <div class="ic-sayfa-ust-bilgi yazi-mono" id="bookInnerMeta">ALİ SAMET AYVAZ · YAYIN N°01</div>
+                    <div class="ic-sayfa-ust-bilgi yazi-mono" id="bookInnerMeta">ALİ SAMET AYVAZ · PUBLICATION N°01</div>
                     <div class="ic-sayfa-baslik yazi-syne" id="bookInnerTitle">Ti-6Al-4V Surface Evolution</div>
                     <div class="ic-sayfa-satirlar">
                       <span></span><span></span><span></span><span></span><span></span>
@@ -1422,7 +1374,7 @@
 
                     <div class="kitap-kapak-ust yazi-mono">
                       <span id="bookCoverSectionTag">METAL 2026 - N°01</span>
-                      <span id="bookCoverActiveCategory">KONGRE BİLDİRİSİ</span>
+                      <span id="bookCoverActiveCategory">MATERIALS &amp; METALLURGY</span>
                     </div>
 
                     <div class="kitap-kapak-govde">
@@ -1437,49 +1389,49 @@
 
                     <div class="kitap-kapak-alt yazi-mono">
                       <span class="kitap-kapak-rozet" id="bookCoverBadge">METAL 2026</span>
-                      <span class="kitap-kapak-tarih" id="bookCoverDate">MAYIS 2026</span>
+                      <span class="kitap-kapak-tarih" id="bookCoverDate">2026</span>
                     </div>
                   </div>
                 </div>
 
                 <button type="button" class="kitap-ac-buton yazi-mono" id="openBookPillBtn">
-                  <i class="bi bi-book-half me-1"></i> <span data-i18n="pub.openBook">İncele ve Oku</span>
+                  <i class="bi bi-book-half me-1"></i> <span data-i18n="pub.openBook">Read Publication</span>
                 </button>
               </div>
 
-              <button type="button" class="btn kitap-yon-buton" id="nextBookBtn" aria-label="Sonraki Yayın" data-i18n-aria="pub.nextAria">
+              <button type="button" class="btn kitap-yon-buton" id="nextBookBtn" aria-label="Next Publication" data-i18n-aria="pub.nextAria">
                 <i class="bi bi-arrow-right"></i>
               </button>
             </div>
 
-            <div class="kitap-sayfa-noktalari mt-4" id="bookPaginationDots" role="tablist" aria-label="Yayın Sayfa Noktaları" data-i18n-aria="pub.dotsAria"></div>
+            <div class="kitap-sayfa-noktalari mt-4" id="bookPaginationDots" role="tablist" aria-label="Publication Page Dots" data-i18n-aria="pub.dotsAria"></div>
           </div>
 
-          <div id="codexPubListView" class="yayin-liste-gorunum d-none" aria-label="Akademik Yayın Listesi" data-i18n-aria="pub.listAria"></div>
+          <div id="codexPubListView" class="yayin-liste-gorunum d-none" aria-label="Academic Publications List" data-i18n-aria="pub.listAria"></div>
 
           <div class="yayin-okuyucu-gorunum" id="codexBookReader" aria-hidden="true">
             <aside class="okuyucu-kenar-sutun">
               <div class="okuyucu-icindekiler-kart">
                 <button type="button" class="okuyucu-icindekiler-ac yazi-mono" id="tocToggleBtn" aria-expanded="true">
-                  <span><i class="bi bi-dash-square me-2" id="tocToggleIcon"></i><span data-i18n="pub.toc">İÇİNDEKİLER</span></span>
+                  <span><i class="bi bi-dash-square me-2" id="tocToggleIcon"></i><span data-i18n="pub.toc">TABLE OF CONTENTS</span></span>
                 </button>
-                <nav class="okuyucu-icindekiler-linkler yazi-mono" id="tocLinksWrap" aria-label="Bölüm İçindekiler" data-i18n-aria="pub.tocAria">
+                <nav class="okuyucu-icindekiler-linkler yazi-mono" id="tocLinksWrap" aria-label="Chapter Table of Contents" data-i18n-aria="pub.tocAria">
                   <a href="#reader-sec-tldr" class="okuyucu-icindekiler-link active" data-toc-target="reader-sec-tldr">
-                    <span class="icindekiler-ok">&gt;</span> <span id="readerTocTitleLink">YAYIN ÖZETİ</span>
+                    <span class="icindekiler-ok">&gt;</span> <span id="readerTocTitleLink">ABSTRACT · N°01</span>
                   </a>
                   <a href="#reader-sec-method" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-method">
-                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocMethod">METODOLOJİ VE KAPSAM</span>
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocMethod">METHODOLOGY & SCOPE</span>
                   </a>
                   <a href="#reader-sec-findings" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-findings">
-                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocFindings">TEMEL BULGULAR VE KATKI</span>
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocFindings">KEY FINDINGS & IMPACT</span>
                   </a>
                   <a href="#reader-sec-credits" class="okuyucu-icindekiler-link" data-toc-target="reader-sec-credits">
-                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocCredits">ATIF VE KAYNAKÇA</span>
+                    <span class="icindekiler-ok">&gt;</span> <span data-i18n="pub.tocCredits">CITATION & LINKS</span>
                   </a>
                 </nav>
 
                 <div class="okuyucu-cilt-secici yazi-mono">
-                  <div class="okuyucu-secici-etiket" data-i18n="pub.listLabel">YAYIN LİSTESİ (N°01 – N°08)</div>
+                  <div class="okuyucu-secici-etiket" data-i18n="pub.listLabel">PUBLICATIONS (N°01 – N°08)</div>
                   <div id="readerPubList" class="okuyucu-yayin-listesi"></div>
                 </div>
               </div>
@@ -1487,12 +1439,12 @@
 
             <article class="okuyucu-makale-sayfasi" id="readerArticleSheet">
               <div class="okuyucu-sayfa-ust yazi-mono">
-                <span id="readerSheetCategory">ALİ SAMET AYVAZ · BİLİMSEL YAYINLAR</span>
+                <span id="readerSheetCategory">ALİ SAMET AYVAZ · SCIENTIFIC PUBLICATIONS</span>
                 <span id="readerSheetCode">N°01</span>
               </div>
 
               <div class="okuyucu-sayfa-tarih yazi-mono" id="readerDateVenue">
-                2026 · Brno, Çekya · 35th Int. Conf. on Metallurgy and Materials
+                MAY 2026 · BRNO, CZECH REPUBLIC · 35th International Conference on Metallurgy and Materials (METAL 2026)
               </div>
 
               <h3 class="okuyucu-sayfa-baslik yazi-syne" id="readerTitle">
@@ -1500,63 +1452,63 @@
               </h3>
 
               <section id="reader-sec-tldr" class="okuyucu-metin-blok">
-                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secAbstract">ÖZET</div>
+                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secAbstract">ABSTRACT</div>
                 <p class="okuyucu-ozet-paragraf" id="readerTldr"></p>
               </section>
 
               <section id="reader-sec-method" class="okuyucu-metin-blok">
-                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secMethod">Metodoloji ve Araştırma Kapsamı</h4>
+                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secMethod">Methodology and Research Scope</h4>
                 <p id="readerMethod"></p>
               </section>
 
               <section id="reader-sec-findings" class="okuyucu-metin-blok">
-                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secFindings">Temel Bulgular ve Değerlendirme</h4>
+                <h4 class="okuyucu-alt-baslik yazi-syne" data-i18n="pub.secFindings">Key Findings and Evaluation</h4>
                 <ul class="okuyucu-madde-liste" id="readerFindings"></ul>
               </section>
 
               <section id="reader-sec-credits" class="okuyucu-metin-blok">
-                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secCredits">KAYNAKÇA VE BAĞLANTILAR</div>
+                <div class="okuyucu-alt-etiket yazi-mono" data-i18n="pub.secCredits">REFERENCES & LINKS</div>
                 <div class="okuyucu-kaynak-tablo yazi-mono">
                   <div class="kaynak-satir">
-                    <span class="kaynak-anahtar" data-i18n="pub.keyAuthors">YAZARLAR</span>
+                    <span class="kaynak-anahtar" data-i18n="pub.keyAuthors">AUTHORS</span>
                     <span class="kaynak-deger" id="readerAuthors"></span>
                   </div>
                   <div class="kaynak-satir">
-                    <span class="kaynak-anahtar" data-i18n="pub.keyVenue">YAYIN YERİ</span>
+                    <span class="kaynak-anahtar" data-i18n="pub.keyVenue">VENUE</span>
                     <span class="kaynak-deger" id="readerVenue"></span>
                   </div>
                   <div class="kaynak-satir">
-                    <span class="kaynak-anahtar" data-i18n="pub.keyApa">APA ATIF</span>
+                    <span class="kaynak-anahtar" data-i18n="pub.keyApa">APA CITATION</span>
                     <span class="kaynak-deger d-flex flex-column gap-2">
                       <span id="readerCitationText" class="atif-metni"></span>
                       <button type="button" id="readerCopyCitationBtn" class="btn kucuk-buton align-self-start">
-                        <i class="bi bi-clipboard-check me-1"></i> <span data-i18n="pub.copyApa">APA Atıfını Kopyala ↗</span>
+                        <i class="bi bi-clipboard-check me-1"></i> <span data-i18n="pub.copyApa">Copy APA Citation ↗</span>
                       </button>
                     </span>
                   </div>
                   <a id="readerScholarLink" href="https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr" target="_blank" rel="noopener noreferrer" class="kaynak-satir kaynak-satir-link">
-                    <span class="kaynak-anahtar" data-i18n="pub.keyScholar">GOOGLE SCHOLAR PROFİLİ</span>
+                    <span class="kaynak-anahtar" data-i18n="pub.keyScholar">GOOGLE SCHOLAR PROFILE</span>
                     <span class="kaynak-ok"><i class="bi bi-arrow-up-right"></i></span>
                   </a>
                   <a href="https://avesis.samsun.edu.tr/alisamet.ayvaz" target="_blank" rel="noopener noreferrer" class="kaynak-satir kaynak-satir-link">
-                    <span class="kaynak-anahtar" data-i18n="pub.keyAvesis">SAMSUN ÜNİVERSİTESİ AVESİS ARŞİVİ</span>
+                    <span class="kaynak-anahtar" data-i18n="pub.keyAvesis">SAMSUN UNIVERSITY AVESİS ARCHIVE</span>
                     <span class="kaynak-ok"><i class="bi bi-arrow-up-right"></i></span>
                   </a>
                 </div>
               </section>
 
               <div class="okuyucu-imza-blok">
-                <p class="yazi-ronesans fst-italic mb-2" data-i18n="pub.regards">Saygılarımla,</p>
-                <svg class="imza-vektor" viewBox="0 0 260 64" width="210" height="52" fill="none" aria-label="Ali Samet Ayvaz İmza" data-i18n-aria="pub.sigAria">
+                <p class="yazi-ronesans fst-italic mb-2" data-i18n="pub.regards">Sincerely,</p>
+                <svg class="imza-vektor" viewBox="0 0 260 64" width="210" height="52" fill="none" aria-label="Ali Samet Ayvaz Signature" data-i18n-aria="pub.sigAria">
                   <path d="M12 46 C 18 16, 28 10, 32 45 M 16 32 L 36 28 M 42 18 L 40 44 C 40 46, 46 42, 52 34 C 58 26, 62 44, 72 32 C 80 24, 88 46, 98 30 M 112 22 C 102 22, 102 44, 114 42 C 122 40, 128 24, 134 38 C 140 26, 150 42, 158 30 C 166 22, 174 44, 184 30 C 194 16, 198 48, 214 34 L 246 28" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
                   <path d="M22 52 Q 128 44, 240 48" stroke="var(--accent-gold)" stroke-width="1.2" stroke-linecap="round" opacity="0.7" />
                 </svg>
-                <div class="yazi-mono cok-kucuk-yazi soluk-yazi mt-1" data-i18n="pub.sigFooter">Öğr. Gör. Ali Samet Ayvaz · Samsun Üniversitesi</div>
+                <div class="yazi-mono cok-kucuk-yazi soluk-yazi mt-1" data-i18n="pub.sigFooter">Lecturer Ali Samet Ayvaz · Samsun University</div>
               </div>
             </article>
 
             <div class="okuyucu-kapat-sutun">
-              <button type="button" class="okuyucu-kapat-buton" id="closeReaderBtn" aria-label="Kitabı Kapat" title="Kitabı Kapat (ESC)" data-i18n-aria="pub.closeBookAria" data-i18n-title="pub.closeBookTitle">
+              <button type="button" class="okuyucu-kapat-buton" id="closeReaderBtn" aria-label="Close Book" title="Close Book (ESC)" data-i18n-aria="pub.closeBookAria" data-i18n-title="pub.closeBookTitle">
                 <i class="bi bi-x-lg"></i>
               </button>
             </div>
@@ -1569,12 +1521,12 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-i18n="teach.tag">EĞİTİM VE ÖĞRETİM</span>
-            <h2 class="bolum-basligi yazi-syne mb-2" data-i18n="teach.title">Yürütülen Dersler ve Akademik Mentörlük</h2>
-            <p class="bolum-alt-baslik mb-0" data-i18n="teach.sub">Samsun Üniversitesi Teknik Bilimler Meslek Yüksekokulu ön lisans programları kapsamında verilen dersler.</p>
+            <span class="bolum-etiketi yazi-mono" data-i18n="teach.tag">TEACHING & MENTORSHIP</span>
+            <h2 class="bolum-basligi yazi-syne mb-2" data-i18n="teach.title">Courses Taught &amp; Student Mentorship</h2>
+            <p class="bolum-alt-baslik mb-0" data-i18n="teach.sub">Associate-degree engineering curriculum bridging transportation theory with industrial practice at Samsun University TSVS.</p>
           </div>
           <a href="dersler.html" class="editoryal-devam-link yazi-mono flex-shrink-0">
-            <span data-i18n="teach.fullPage">Tüm Dersleri &amp; Müfredatı İncele</span>
+            <span data-i18n="teach.fullPage">Explore All Courses &amp; Syllabus</span>
             <i class="bi bi-arrow-right"></i>
           </a>
         </div>
@@ -1583,48 +1535,48 @@
           <div class="col-md-4">
             <div class="ders-karti isik-kart h-100 p-4 d-flex flex-column">
               <div class="d-flex justify-content-between align-items-center mb-3 yazi-mono small">
-                <span class="camgobegi-yazi" data-i18n="teach.badge">ÖN LİSANS DERSİ</span>
+                <span class="camgobegi-yazi" data-i18n="teach.badge">ASSOCIATE COURSE</span>
                 <i class="bi bi-map fs-4 camgobegi-yazi"></i>
               </div>
-              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c1Title">Ulaşım Planlama</h3>
-              <p class="small soluk-yazi mb-3" data-i18n="teach.c1Desc">Kentsel ulaşım talebi tahmini, toplu taşıma ağ optimizasyonu, kavşak geometrisi ve sürdürülebilir hareketlilik sistemlerinin planlama ilkeleri.</p>
+              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c1Title">Transportation Planning</h3>
+              <p class="small soluk-yazi mb-3" data-i18n="teach.c1Desc">Urban travel demand forecasting, public transit network optimization, intersection geometry, and sustainable mobility planning principles.</p>
               <div class="d-flex flex-wrap gap-1 mb-3 yazi-mono cok-kucuk-yazi">
-                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TBMYO · Ön Lisans</span>
-                <span class="ozellik-etiket" data-i18n="teach.metaMode">Teori + Uygulama</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TSVS · Associate Degree</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaMode">Theory + Practice</span>
               </div>
-              <div class="yazi-mono cok-kucuk-yazi altin-yazi mt-auto" data-i18n="teach.c1Focus">ODAK: Raylı Sistemler &amp; Kent İçi Mobilite</div>
+              <div class="yazi-mono cok-kucuk-yazi altin-yazi mt-auto" data-i18n="teach.c1Focus">FOCUS: Rail Systems &amp; Urban Mobility</div>
             </div>
           </div>
 
           <div class="col-md-4">
             <div class="ders-karti isik-kart h-100 p-4 d-flex flex-column">
               <div class="d-flex justify-content-between align-items-center mb-3 yazi-mono small">
-                <span class="altin-yazi" data-i18n="teach.badge">ÖN LİSANS DERSİ</span>
+                <span class="altin-yazi" data-i18n="teach.badge">ASSOCIATE COURSE</span>
                 <i class="bi bi-gear-wide-connected fs-4 altin-yazi"></i>
               </div>
-              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c2Title">Üretim Planlama ve Kalite Kontrol</h3>
-              <p class="small soluk-yazi mb-3" data-i18n="teach.c2Desc">Endüstriyel süreç çizelgeleme, bakım-onarım yönetimi, istatistiksel kalite kontrol standartları ve verimlilik mühendisliği uygulamaları.</p>
+              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c2Title">Production Planning &amp; Quality Control</h3>
+              <p class="small soluk-yazi mb-3" data-i18n="teach.c2Desc">Industrial process scheduling, maintenance management, statistical quality control (SPC) standards, and productivity engineering.</p>
               <div class="d-flex flex-wrap gap-1 mb-3 yazi-mono cok-kucuk-yazi">
-                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TBMYO · Ön Lisans</span>
-                <span class="ozellik-etiket" data-i18n="teach.metaMode">Teori + Uygulama</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TSVS · Associate Degree</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaMode">Theory + Practice</span>
               </div>
-              <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mt-auto" data-i18n="teach.c2Focus">ODAK: Kalite Güvence &amp; Bakım Mühendisliği</div>
+              <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mt-auto" data-i18n="teach.c2Focus">FOCUS: Quality Assurance &amp; Maintenance Eng.</div>
             </div>
           </div>
 
           <div class="col-md-4">
             <div class="ders-karti isik-kart h-100 p-4 d-flex flex-column">
               <div class="d-flex justify-content-between align-items-center mb-3 yazi-mono small">
-                <span class="zumrut-yazi" data-i18n="teach.badge">ÖN LİSANS DERSİ</span>
+                <span class="zumrut-yazi" data-i18n="teach.badge">ASSOCIATE COURSE</span>
                 <i class="bi bi-rocket-takeoff fs-4 zumrut-yazi"></i>
               </div>
-              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c3Title">Girişimcilik ve Kariyer Planlama</h3>
-              <p class="small soluk-yazi mb-3" data-i18n="teach.c3Desc">Teknoloji Transfer Ofisi (TTO) ve TÜBİTAK proje ekosistemi perspektifiyle Ar-Ge fikir geliştirme, iş modeli kurgusu ve teknik kariyer yol haritası.</p>
+              <h3 class="yazi-syne h4 mb-2" data-i18n="teach.c3Title">Entrepreneurship &amp; Career Planning</h3>
+              <p class="small soluk-yazi mb-3" data-i18n="teach.c3Desc">R&amp;D ideation, business model design, and technical career roadmaps grounded in Samsun University TTO and TÜBİTAK ecosystems.</p>
               <div class="d-flex flex-wrap gap-1 mb-3 yazi-mono cok-kucuk-yazi">
-                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TBMYO · Ön Lisans</span>
-                <span class="ozellik-etiket" data-i18n="teach.metaMode">Teori + Uygulama</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaSchool">TSVS · Associate Degree</span>
+                <span class="ozellik-etiket" data-i18n="teach.metaMode">Theory + Practice</span>
               </div>
-              <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mt-auto" data-i18n="teach.c3Focus">ODAK: İnovasyon, TTO &amp; Proje Kültürü</div>
+              <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mt-auto" data-i18n="teach.c3Focus">FOCUS: Innovation, TTO &amp; Project Culture</div>
             </div>
           </div>
         </div>
@@ -1635,51 +1587,49 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-ek-i18n="news.tag">BASIN &amp; TTO HABER ARŞİVİ</span>
+            <span class="bolum-etiketi yazi-mono" data-ek-i18n="news.tag">PRESS &amp; TTO NEWS ARCHIVE</span>
             <h2 class="bolum-basligi yazi-syne mb-0">
-              <span data-ek-i18n="news.titleA">Basında &amp;</span>
-              <span class="yazi-ronesans fst-italic fw-normal altin-yazi" data-ek-i18n="news.titleB">TTO Haberlerinde</span>
+              <span data-ek-i18n="news.titleA">In the Press &amp;</span>
+              <span class="yazi-ronesans fst-italic fw-normal altin-yazi" data-ek-i18n="news.titleB">TTO Bulletins</span>
             </h2>
           </div>
-          <p class="bolum-alt-baslik mb-0" data-ek-i18n="news.sub">
-            Samsun yerel haber ajansları, ulusal basın kuruluşları ve Samsun Üniversitesi TTO bültenlerinde yer alan proje, demeç ve akademik iş birliği haberleri.
-          </p>
+          <p class="bolum-alt-baslik mb-0" data-ek-i18n="news.sub">Curated news coverage, expert interviews, and university-industry bulletins from Samsun local press, national news agencies, and Samsun University TTO.</p>
         </div>
 
         <div class="basin-filtre-cubuk mb-4 yukari-belir" id="basinFiltreGrup" role="tablist" aria-label="Haber Kategorileri">
           <button type="button" class="btn filtre-buton active" data-basin-filtre="all">
-            <span data-ek-i18n="news.fAll">Tümü</span> <span class="yazi-mono ms-1">[14]</span>
+            <span data-ek-i18n="news.fAll">All</span> <span class="yazi-mono ms-1">[14]</span>
           </button>
           <button type="button" class="btn filtre-buton" data-basin-filtre="tto">
-            <span data-ek-i18n="news.fTto">Samsun Üniv. &amp; TTO</span> <span class="yazi-mono ms-1">[5]</span>
+            <span data-ek-i18n="news.fTto">Samsun Univ. &amp; TTO</span> <span class="yazi-mono ms-1">[5]</span>
           </button>
           <button type="button" class="btn filtre-buton" data-basin-filtre="ulusal">
-            <span data-ek-i18n="news.fUlusal">Ulusal Ajanslar</span> <span class="yazi-mono ms-1">[4]</span>
+            <span data-ek-i18n="news.fUlusal">National Agencies</span> <span class="yazi-mono ms-1">[4]</span>
           </button>
           <button type="button" class="btn filtre-buton" data-basin-filtre="yerel">
-            <span data-ek-i18n="news.fYerel">Samsun Yerel Basın</span> <span class="yazi-mono ms-1">[5]</span>
+            <span data-ek-i18n="news.fYerel">Samsun Local Press</span> <span class="yazi-mono ms-1">[5]</span>
           </button>
         </div>
 
         <a href="https://tto.samsun.edu.tr/?s=1831" target="_blank" rel="noopener noreferrer" class="basin-manset-kart yukari-belir" id="basinMansetKart">
           <div class="basin-manset-gorsel-kutu">
-            <img src="assets/image/ref-ozinan-industrial.jpg" alt="TÜBİTAK 1831 Yeşil İnovasyon Mentörlüğü ile Öz İnan Asansör Projesine Başarı Onayı" class="basin-manset-gorsel" loading="lazy">
+            <img src="assets/image/ref-ozinan-industrial.jpg" alt="TÜBİTAK 1831 Green Innovation Mentorship Success with Öz İnan Elevator" class="basin-manset-gorsel" loading="lazy">
             <div class="basin-manset-perde" aria-hidden="true"></div>
             <div class="basin-manset-rozetler">
-              <span class="basin-ajans-rozet basin-ajans-tto">SAMSUN ÜNİV. / TTO</span>
+              <span class="basin-ajans-rozet basin-ajans-tto">SAMSUN UNIV. / TTO</span>
               <span class="basin-kart-tarih">2025</span>
             </div>
           </div>
           <div class="basin-manset-govde">
-            <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2">Samsun Üniversitesi TTO · 2025</div>
-            <h3 class="basin-manset-baslik yazi-syne">TÜBİTAK 1831 Yeşil İnovasyon Mentörlüğü ile Öz İnan Asansör Projesine Başarı Onayı</h3>
+            <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2">Samsun University TTO · 2025</div>
+            <h3 class="basin-manset-baslik yazi-syne">TÜBİTAK 1831 Green Innovation Mentorship Success with Öz İnan Elevator</h3>
             <div class="basin-manset-ozet">
-              <p>Samsun Üniversitesi Teknoloji Transfer Ofisi (TTO) koordinasyonunda ve Öğr. Gör. Ali Samet Ayvaz'ın akademik mentörlüğünde Öz İnan Asansör San. Tic. Ltd. Şti. ile yürütülen 'Karbonsuz Gelecek İçin İlk Adım' projesi, TÜBİTAK 1831 Yeşil İnovasyon Teknoloji Mentörlük Çağrısı kapsamında başarı elde etti.</p>
-              <p>Üretim hattında enerji yoğunluğunun düşürülmesi, atık yönetimi ve yeşil mutabakata uyumlu kalite standartlarının yapılandırılmasıyla bölge sanayisine örnek bir üniversite-sanayi dönüşüm modeli kazandırıldı.</p>
+              <p>Coordinated by Samsun University Technology Transfer Office (TTO) under Lecturer Ali Samet Ayvaz's academic mentorship, the 'First Step Toward a Carbon-Free Future' project with Öz İnan Elevator earned TÜBİTAK 1831 Green Innovation endorsement.</p>
+              <p>Lowering manufacturing energy intensity, structuring waste management, and aligning quality processes with Green Deal targets established a regional benchmark for university-industry transformation.</p>
             </div>
             <div class="basin-manset-alt">
               <span class="btn cerceve-buton btn-sm yazi-mono">
-                <span data-ek-i18n="news.sourceLink">Kaynağı Ziyaret Et</span> <i class="bi bi-arrow-up-right ms-1"></i>
+                <span data-ek-i18n="news.sourceLink">Visit Source</span> <i class="bi bi-arrow-up-right ms-1"></i>
               </span>
             </div>
           </div>
@@ -1691,17 +1641,17 @@
           <div class="d-flex align-items-center gap-2">
             <button type="button" class="basin-sayfa-buton" id="basinOncekiBtn">
               <i class="bi bi-arrow-left"></i>
-              <span data-ek-i18n="news.prev">Önceki</span>
+              <span data-ek-i18n="news.prev">Previous</span>
             </button>
-            <span class="basin-sayfa-bilgi" id="basinSayfaBilgi">Sayfa 1 / 3</span>
+            <span class="basin-sayfa-bilgi" id="basinSayfaBilgi">Page 1 / 3</span>
             <button type="button" class="basin-sayfa-buton" id="basinSonrakiBtn">
-              <span data-ek-i18n="news.next">Sonraki</span>
+              <span data-ek-i18n="news.next">Next</span>
               <i class="bi bi-arrow-right"></i>
             </button>
           </div>
           <button type="button" class="basin-tumu-buton" id="basinTumuBtn">
             <i class="bi bi-grid-3x3-gap"></i>
-            <span data-ek-i18n="news.showAll">Tümünü Gör (14)</span>
+            <span data-ek-i18n="news.showAll">View All (14)</span>
           </button>
         </div>
       </div>
@@ -1711,51 +1661,49 @@
       <div class="container">
         <div class="bolum-baslik-alani yukari-belir d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
           <div>
-            <span class="bolum-etiketi yazi-mono" data-ek-i18n="wa.tag">ETKİLEŞİMLİ SOHBET STÜDYOSU</span>
-            <h2 class="bolum-basligi yazi-syne mb-0" data-ek-i18n="wa.title">YapayAliSamet ile Anlık Danışmanlık Sohbeti</h2>
+            <span class="bolum-etiketi yazi-mono" data-ek-i18n="wa.tag">INTERACTIVE CHAT STUDIO</span>
+            <h2 class="bolum-basligi yazi-syne mb-0" data-ek-i18n="wa.title">Instant Consultancy Chat with YapayAliSamet</h2>
           </div>
-          <p class="bolum-alt-baslik mb-0" data-ek-i18n="wa.sub">
-            Akademik yayınlarım, SAMULAŞ raylı sistem tecrübem, Samsun Büyükşehir ulaşım ana planları ve TTO sanayi danışmanlığı yaklaşımım hakkında doğrudan mesaj gönderin.
-          </p>
+          <p class="bolum-alt-baslik mb-0" data-ek-i18n="wa.sub">Send a direct message to explore my publications, SAMULAŞ light rail engineering, Samsun transport master plans, and Samsun University TTO industrial consultancy methodology.</p>
         </div>
 
         <div class="wa-uygulama-cerceve yukari-belir">
-          <aside class="wa-kenar-cubuk" aria-label="Danışmanlık Konuları" data-i18n-aria="wa.topicsAria">
+          <aside class="wa-kenar-cubuk" aria-label="Consultancy Topics" data-i18n-aria="wa.topicsAria">
             <div class="wa-kenar-ust">
-              <span class="wa-kenar-baslik" data-ek-i18n="wa.sidebarTitle">Danışmanlık Kanalları</span>
-              <span class="wa-kenar-rozet" data-ek-i18n="wa.activeBadge">5 AKTİF</span>
+              <span class="wa-kenar-baslik" data-ek-i18n="wa.sidebarTitle">Consultancy Channels</span>
+              <span class="wa-kenar-rozet" data-ek-i18n="wa.activeBadge">5 ACTIVE</span>
             </div>
 
             <div class="wa-konu-listesi">
               <button type="button" class="wa-konu-satir secili" data-konu-anahtar="growth" data-soru-tr="Şirketlerde proje ilerleyişi ve büyüme danışmanlığını nasıl yürütüyorsunuz?" data-soru-en="How do you run project progress and growth consultancy for companies?">
                 <span class="wa-konu-ikon"><i class="bi bi-kanban"></i></span>
                 <span class="wa-konu-metin">
-                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t1Title">Proje İlerleyişi &amp; Büyüme</span>
-                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t1Prev">WBS, darboğaz analizi, kapasite artışı</span>
+                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t1Title">Project Progress &amp; Growth</span>
+                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t1Prev">WBS, bottleneck audit, capacity scaling</span>
                 </span>
               </button>
 
               <button type="button" class="wa-konu-satir" data-konu-anahtar="rail" data-soru-tr="Hafif raylı sistemlerde kurp yağlama ve üstyapı bakımı çalışmalarınız nelerdir?" data-soru-en="What is your research on light rail curve lubrication and track maintenance?">
                 <span class="wa-konu-ikon"><i class="bi bi-train-front"></i></span>
                 <span class="wa-konu-metin">
-                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t2Title">Kurp Yağlama &amp; Raylı Sistem</span>
-                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t2Prev">SAMULAŞ, 1435 mm üstyapı ve triboloji</span>
+                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t2Title">Curve Lubrication &amp; Rail</span>
+                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t2Prev">SAMULAŞ, 1435 mm track &amp; tribology</span>
                 </span>
               </button>
 
               <button type="button" class="wa-konu-satir" data-konu-anahtar="tubitak" data-soru-tr="TÜBİTAK 1831 ve TTO sanayi danışmanlığı başvurusu nasıl yapılır?" data-soru-en="How do TÜBİTAK 1831 and TTO industrial consultancy applications work?">
                 <span class="wa-konu-ikon"><i class="bi bi-shield-check"></i></span>
                 <span class="wa-konu-metin">
-                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t3Title">TÜBİTAK 1831 &amp; TTO Süreci</span>
-                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t3Prev">NDA protokolü, Öz İnan Asansör</span>
+                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t3Title">TÜBİTAK 1831 &amp; TTO Process</span>
+                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t3Prev">4-phase NDA protocol &amp; Öz İnan case</span>
                 </span>
               </button>
 
               <button type="button" class="wa-konu-satir" data-konu-anahtar="ysa" data-soru-tr="Yapay sinir ağları (YSA) ile kavşak gecikme modellemesi çalışmanızı anlatır mısınız?" data-soru-en="Could you explain your ANN intersection traffic delay modeling research?">
                 <span class="wa-konu-ikon"><i class="bi bi-cpu"></i></span>
                 <span class="wa-konu-metin">
-                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t4Title">YSA Trafik Gecikme Modeli</span>
-                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t4Prev">OMÜ tezi, MLP kavşak analitiği</span>
+                  <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t4Title">ANN Traffic Delay Model</span>
+                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t4Prev">OMU M.Sc. thesis, MLP analytics</span>
                 </span>
               </button>
 
@@ -1763,14 +1711,14 @@
                 <span class="wa-konu-ikon"><i class="bi bi-globe-europe-africa"></i></span>
                 <span class="wa-konu-metin">
                   <span class="d-block wa-konu-baslik" data-ek-i18n="wa.t5Title">EU COST &amp; METAL 2026</span>
-                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t5Prev">BOPALiM, Ti-6Al-4V ve akademik yayınlar</span>
+                  <span class="d-block wa-konu-onizleme" data-ek-i18n="wa.t5Prev">BOPALiM network &amp; Ti-6Al-4V research</span>
                 </span>
               </button>
             </div>
 
             <div class="wa-kenar-alt">
               <a href="iletisim.html#talep" class="wa-resmi-link">
-                <span data-ek-i18n="wa.officialLink">Resmi Talep &amp; NDA Başvurusu</span>
+                <span data-ek-i18n="wa.officialLink">Official Brief &amp; NDA Terminal</span>
                 <i class="bi bi-arrow-up-right"></i>
               </a>
             </div>
@@ -1780,7 +1728,7 @@
             <div class="wa-ust-bar">
               <div class="wa-profil-grup">
                 <div class="wa-avatar-kutu">
-                  <img src="assets/image/ali-samet-ayvaz.png" alt="Öğr. Gör. Ali Samet Ayvaz" data-i18n-alt="wa.avatarAlt" class="wa-avatar-resim" loading="lazy">
+                  <img src="assets/image/ali-samet-ayvaz.png" alt="Lecturer Ali Samet Ayvaz" data-i18n-alt="wa.avatarAlt" class="wa-avatar-resim" loading="lazy">
                   <span class="wa-cevrimici-nokta" aria-hidden="true"></span>
                 </div>
                 <div>
@@ -1788,15 +1736,15 @@
                     <span class="wa-isim">YapayAliSamet</span>
                     <i class="bi bi-patch-check-fill wa-dogrulu-ikon" aria-hidden="true"></i>
                   </div>
-                  <div class="wa-durum-yazi" id="waDurumMetni" data-ek-i18n="wa.online">çevrimiçi · Akademik &amp; TTO Asistanı</div>
+                  <div class="wa-durum-yazi" id="waDurumMetni" data-ek-i18n="wa.online">online · Academic &amp; TTO Assistant</div>
                 </div>
               </div>
 
               <div class="wa-ust-aksiyonlar">
-                <button type="button" class="wa-ikon-buton" id="waSifirlaButon" title="Sohbeti Sıfırla" data-ek-title="wa.resetTitle" data-ek-aria="wa.resetTitle" aria-label="Sohbeti Sıfırla">
+                <button type="button" class="wa-ikon-buton" id="waSifirlaButon" title="Reset Chat" data-ek-title="wa.resetTitle" data-ek-aria="wa.resetTitle" aria-label="Reset Chat">
                   <i class="bi bi-arrow-counterclockwise"></i>
                 </button>
-                <a href="iletisim.html#talep" class="wa-ikon-buton" title="Resmi Başvuru Formuna Git" data-ek-title="wa.contactTitle" data-ek-aria="wa.contactTitle" aria-label="Resmi Başvuru Formuna Git">
+                <a href="iletisim.html#talep" class="wa-ikon-buton" title="Go to Official Inquiry Form" data-ek-title="wa.contactTitle" data-ek-aria="wa.contactTitle" aria-label="Go to Official Inquiry Form">
                   <i class="bi bi-envelope-paper"></i>
                 </a>
               </div>
@@ -1804,17 +1752,17 @@
 
             <div class="wa-mesaj-alani" id="yapayMesajAlani" aria-live="polite">
               <div class="wa-tarih-satir">
-                <span class="wa-tarih-etiket" data-ek-i18n="wa.today">BUGÜN</span>
+                <span class="wa-tarih-etiket" data-ek-i18n="wa.today">TODAY</span>
               </div>
               <div class="wa-bilgi-satir">
                 <div class="wa-bilgi-serit">
                   <i class="bi bi-shield-lock-fill me-1" aria-hidden="true"></i>
-                  <span data-ek-i18n="wa.notice">Bu sohbet, Öğr. Gör. Ali Samet Ayvaz'ın akademik arşivi ve TTO danışmanlık metodolojisine göre yanıt üretir; resmi sözleşme yerine geçmez.</span>
+                  <span data-ek-i18n="wa.notice">Replies are generated from Lecturer Ali Samet Ayvaz's academic archive and TTO consultancy methodology; not a binding legal offer.</span>
                 </div>
               </div>
               <div class="wa-satir-kullanici">
                 <div class="wa-balon-kullanici">
-                  <div class="wa-balon-metin">Bir üretim firmasında proje ilerleyişi ve kapasite büyümesini akademik danışmanlıkla nasıl yönetirsiniz?</div>
+                  <div class="wa-balon-metin">How do you manage ongoing project progress and factory capacity growth through academic consultancy?</div>
                   <div class="wa-balon-meta">
                     <span class="wa-saat">09:41</span>
                     <i class="bi bi-check2-all wa-okundu-ikon" aria-hidden="true"></i>
@@ -1825,9 +1773,9 @@
                 <div class="wa-balon-asistan">
                   <div class="wa-balon-gonderen">YapayAliSamet</div>
                   <div class="wa-balon-metin">
-                    <p>Bir şirkette büyümeyi ve proje ilerleyişini sürdürülebilir kılmak, sadece hedef koymakla değil, sahadaki gerçek darboğazları ölçülebilir mühendislik verisine dönüştürmekle mümkündür. Samsun Üniversitesi TTO bünyesinde verdiğim akademik danışmanlıklarda ilk adım olarak mevcut üretim hattını, iş paketlerini ve bakım-duruş kayıtlarını bilimsel bir çerçevede inceliyoruz.</p>
-                    <p>Öncelikle projenin iş kırılım yapısını (WBS) ve faz bazlı kilometre taşlarını netleştiriyoruz. Haftalık veya aylık teknik inceleme toplantılarında tedarik, imalat ve kalite ekipleri arasındaki senkronizasyon kopukluklarını tespit ediyor; Öz İnan Asansör ve TÜBİTAK 1831 mentörlüğü çalışmalarımızda olduğu gibi enerji yoğunluğunu, çevrim sürelerini ve maliyet kayıplarını aşağı çeken somut iyileştirmeler kurguluyoruz.</p>
-                    <p>Süreç sonunda firma yalnızca tek seferlik bir proje teslimatı almaz; kendi mühendislik ekibinin devam ettirebileceği standart operasyon prosedürlerine (SOP), istatistiksel kalite kontrol göstergelerine (KPI) ve yeni pazarlara ölçeklenmeye hazır bir kurumsal altyapıya kavuşur.</p>
+                    <p>Making corporate growth and project delivery predictable requires turning shop-floor bottlenecks into measurable engineering indicators rather than relying on informal tracking. Under Samsun University TTO academic consultancy, our first phase is a structured diagnostic of existing production workflows, work packages, and maintenance logs.</p>
+                    <p>We establish a clear Work Breakdown Structure (WBS) with phase-gate milestones and measurable KPIs. Through regular technical reviews—similar to our Öz İnan Elevator and TÜBİTAK 1831 mentorship engagements—we synchronize engineering, procurement, and quality teams while eliminating cycle-time waste and energy inefficiencies.</p>
+                    <p>At handover, the partner company gains not only an on-time project completion, but also durable standard operating procedures and statistical quality routines that support scalable industrial growth.</p>
                   </div>
                   <div class="wa-balon-meta">
                     <span class="wa-saat">09:41</span>
@@ -1837,17 +1785,17 @@
             </div>
 
             <div class="wa-mobil-konular">
-              <button type="button" class="wa-mobil-konu-buton secili" data-konu-anahtar="growth" data-ek-i18n="wa.t1Title" data-soru-tr="Şirketlerde proje ilerleyişi ve büyüme danışmanlığını nasıl yürütüyorsunuz?" data-soru-en="How do you run project progress and growth consultancy for companies?">Proje İlerleyişi &amp; Büyüme</button>
-              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="rail" data-ek-i18n="wa.t2Title" data-soru-tr="Hafif raylı sistemlerde kurp yağlama ve üstyapı bakımı çalışmalarınız nelerdir?" data-soru-en="What is your research on light rail curve lubrication and track maintenance?">Kurp Yağlama &amp; Raylı Sistem</button>
-              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="tubitak" data-ek-i18n="wa.t3Title" data-soru-tr="TÜBİTAK 1831 ve TTO sanayi danışmanlığı başvurusu nasıl yapılır?" data-soru-en="How do TÜBİTAK 1831 and TTO industrial consultancy applications work?">TÜBİTAK 1831 &amp; TTO Süreci</button>
-              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="ysa" data-ek-i18n="wa.t4Title" data-soru-tr="Yapay sinir ağları (YSA) ile kavşak gecikme modellemesi çalışmanızı anlatır mısınız?" data-soru-en="Could you explain your ANN intersection traffic delay modeling research?">YSA Trafik Gecikme Modeli</button>
+              <button type="button" class="wa-mobil-konu-buton secili" data-konu-anahtar="growth" data-ek-i18n="wa.t1Title" data-soru-tr="Şirketlerde proje ilerleyişi ve büyüme danışmanlığını nasıl yürütüyorsunuz?" data-soru-en="How do you run project progress and growth consultancy for companies?">Project Progress &amp; Growth</button>
+              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="rail" data-ek-i18n="wa.t2Title" data-soru-tr="Hafif raylı sistemlerde kurp yağlama ve üstyapı bakımı çalışmalarınız nelerdir?" data-soru-en="What is your research on light rail curve lubrication and track maintenance?">Curve Lubrication &amp; Rail</button>
+              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="tubitak" data-ek-i18n="wa.t3Title" data-soru-tr="TÜBİTAK 1831 ve TTO sanayi danışmanlığı başvurusu nasıl yapılır?" data-soru-en="How do TÜBİTAK 1831 and TTO industrial consultancy applications work?">TÜBİTAK 1831 &amp; TTO Process</button>
+              <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="ysa" data-ek-i18n="wa.t4Title" data-soru-tr="Yapay sinir ağları (YSA) ile kavşak gecikme modellemesi çalışmanızı anlatır mısınız?" data-soru-en="Could you explain your ANN intersection traffic delay modeling research?">ANN Traffic Delay Model</button>
               <button type="button" class="wa-mobil-konu-buton" data-konu-anahtar="cost" data-ek-i18n="wa.t5Title" data-soru-tr="EU COST CA23101 ve METAL 2026 uluslararası çalışmalarınız nelerdir?" data-soru-en="What are your EU COST CA23101 and METAL 2026 international projects?">EU COST &amp; METAL 2026</button>
             </div>
 
             <div class="wa-alt-giris">
               <form class="wa-sohbet-formu" id="yapaySohbetFormu">
-                <textarea id="yapaySoruGirisi" class="wa-metin-kutusu" rows="1" placeholder="Bir mesaj yazın... (Enter gönderir, Shift+Enter alt satır)" data-ek-placeholder="wa.placeholder" data-ek-aria="wa.placeholder" aria-label="YapayAliSamet mesaj girişi"></textarea>
-                <button type="submit" class="wa-gonder-buton" id="yapayGonderButon" title="Gönder" data-ek-title="wa.sendAria" data-ek-aria="wa.sendAria" aria-label="Mesajı gönder">
+                <textarea id="yapaySoruGirisi" class="wa-metin-kutusu" rows="1" placeholder="Type a message... (Enter sends, Shift+Enter new line)" data-ek-placeholder="wa.placeholder" data-ek-aria="wa.placeholder" aria-label="Type a message... (Enter sends, Shift+Enter new line)"></textarea>
+                <button type="submit" class="wa-gonder-buton" id="yapayGonderButon" title="Send message" data-ek-title="wa.sendAria" data-ek-aria="wa.sendAria" aria-label="Send message">
                   <i class="bi bi-send-fill"></i>
                 </button>
               </form>
@@ -1862,46 +1810,44 @@
     <div class="container">
       <div class="row g-5 align-items-center pb-5 alt-ince-kenar">
         <div class="col-lg-7">
-          <span class="bolum-etiketi yazi-mono" data-i18n="contact.tag">İLETİŞİM</span>
-          <h2 class="alt-bilgi-baslik yazi-syne mt-2 mb-3" data-i18n="contact.title">Akademik ve Kurumsal İş Birliği İçin İletişim</h2>
-          <p class="soluk-yazi mb-4" data-i18n="contact.desc">
-            Raylı sistemler mühendisliği, ulaşım planlama araştırmaları, kurumsal danışmanlık ve Ar-Ge projeleri kapsamında doğrudan kurumsal kanallar üzerinden iletişime geçebilirsiniz.
-          </p>
+          <span class="bolum-etiketi yazi-mono" data-i18n="contact.tag">CONTACT</span>
+          <h2 class="alt-bilgi-baslik yazi-syne mt-2 mb-3" data-i18n="contact.title">Contact for Academic &amp; Corporate Collaboration</h2>
+          <p class="soluk-yazi mb-4" data-i18n="contact.desc">Reach out via official university channels for railway systems engineering, transportation research, corporate consultancy, and R&amp;D partnerships.</p>
           <div class="d-flex flex-wrap gap-3">
             <button type="button" id="copyEmailBtn" class="btn birincil-buton" data-email="alisamet.ayvaz@samsun.edu.tr">
-              <i class="bi bi-envelope-at me-2"></i> alisamet.ayvaz@samsun.edu.tr <span class="badge bg-dark ms-2 yazi-mono" data-i18n="contact.copyBadge">Kopyala</span>
+              <i class="bi bi-envelope-at me-2"></i> alisamet.ayvaz@samsun.edu.tr <span class="badge bg-dark ms-2 yazi-mono" data-i18n="contact.copyBadge">Copy</span>
             </button>
             <a href="tel:+903623130055" class="btn cerceve-buton yazi-mono">
               <i class="bi bi-telephone me-2"></i> +90 (362) 313 0055 / 2605
             </a>
             <a href="iletisim.html" class="btn cerceve-buton yazi-mono">
-              <i class="bi bi-send me-2"></i> <span data-i18n="contact.openPage">İletişim &amp; Başvuru Sayfası</span>
+              <i class="bi bi-send me-2"></i> <span data-i18n="contact.openPage">Contact &amp; Application Page</span>
             </a>
             <button type="button" id="printProfileBtn" class="btn cerceve-buton yazi-mono">
-              <i class="bi bi-printer me-2"></i> <span data-i18n="contact.printBtn">Yazdır / PDF Profil</span>
+              <i class="bi bi-printer me-2"></i> <span data-i18n="contact.printBtn">Print / PDF Profile</span>
             </button>
           </div>
         </div>
 
         <div class="col-lg-5">
           <div class="iletisim-karti isik-kart p-4">
-            <div class="yazi-mono small camgobegi-yazi mb-3" data-i18n="contact.cardTag">KURUMSAL ADRES VE PROFİLLER</div>
+            <div class="yazi-mono small camgobegi-yazi mb-3" data-i18n="contact.cardTag">INSTITUTIONAL ADDRESS & PROFILES</div>
             <p class="small mb-3">
-              <strong data-i18n="contact.uniName">Samsun Üniversitesi</strong><br>
-              <span data-i18n="contact.schoolName">Teknik Bilimler Meslek Yüksekokulu</span><br>
-              <span data-i18n="contact.deptName">Motorlu Araçlar ve Ulaştırma Teknolojileri Bölümü</span><br>
+              <strong data-i18n="contact.uniName">Samsun University</strong><br>
+              <span data-i18n="contact.schoolName">Technical Sciences Vocational School</span><br>
+              <span data-i18n="contact.deptName">Dept. of Motor Vehicles &amp; Transportation Technologies</span><br>
               <span class="soluk-yazi" data-i18n="contact.city">Samsun, Türkiye</span>
             </p>
             <div class="d-grid gap-2">
               <a href="https://avesis.samsun.edu.tr/alisamet.ayvaz" target="_blank" rel="noopener noreferrer" class="btn kucuk-buton justify-content-between d-flex align-items-center yazi-mono">
-                <span data-i18n="contact.avesis">AVESİS AKADEMİK PROFİLİ</span> <i class="bi bi-arrow-up-right"></i>
+                <span data-i18n="contact.avesis">AVESİS ACADEMIC PROFILE</span> <i class="bi bi-arrow-up-right"></i>
               </a>
               <a href="https://scholar.google.com/citations?user=53dUmuYAAAAJ&hl=tr" target="_blank" rel="noopener noreferrer" class="btn kucuk-buton justify-content-between d-flex align-items-center yazi-mono">
-                <span data-i18n="contact.scholar">GOOGLE AKADEMİK (SCHOLAR)</span> <i class="bi bi-arrow-up-right"></i>
+                <span data-i18n="contact.scholar">GOOGLE SCHOLAR PROFILE</span> <i class="bi bi-arrow-up-right"></i>
               </a>
             </div>
-            <div class="sosyal-medya-bar mt-3 pt-2" aria-label="Sosyal Medya ve Akademik Hesaplar">
-              <span class="sosyal-etiket">Sosyal &amp; Akademik:</span>
+            <div class="sosyal-medya-bar mt-3 pt-2" aria-label="Social Media &amp; Academic Profiles" data-i18n-aria="ui.socialAria">
+              <span class="sosyal-etiket">Social &amp; Academic:</span>
               <a href="https://www.linkedin.com/search/results/all/?keywords=Ali%20Samet%20Ayvaz" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-linkedin" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
               <a href="https://www.instagram.com/explore/tags/alisametayvaz/" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-instagram" title="Instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
               <a href="https://x.com/search?q=Ali%20Samet%20Ayvaz" target="_blank" rel="noopener noreferrer" class="sosyal-buton sosyal-x" title="X (Twitter)" aria-label="X"><i class="bi bi-twitter-x"></i></a>
@@ -1913,27 +1859,23 @@
         </div>
       </div>
 
-      <nav class="alt-sayfa-menusu py-3 alt-ince-kenar d-flex flex-wrap justify-content-between align-items-center gap-3 yazi-mono cok-kucuk-yazi" aria-label="Alt Sayfalar">
-        <span class="altin-yazi">MONOGRAPH INDEX · 8 SAYFA</span>
+      <nav class="alt-sayfa-menusu py-3 alt-ince-kenar d-flex flex-wrap justify-content-between align-items-center gap-3 yazi-mono cok-kucuk-yazi" aria-label="Subpages">
+        <span class="altin-yazi">MONOGRAPH INDEX · 8 PAGES</span>
         <div class="d-flex flex-wrap gap-3 gap-md-4">
-          <a href="index.html" class="baglanti-link" data-i18n="footer.navHome">Ana Sayfa</a>
-          <a href="danismanlik.html" class="baglanti-link" data-i18n="footer.navConsult">Danışmanlık</a>
-          <a href="hakkinda.html" class="baglanti-link" data-i18n="footer.navAbout">Hakkında</a>
-          <a href="kariyer.html" class="baglanti-link" data-i18n="footer.navCareer">Kariyer</a>
-          <a href="projeler.html" class="baglanti-link" data-i18n="footer.navProjects">Projeler</a>
-          <a href="yayinlar.html" class="baglanti-link" data-i18n="footer.navPubs">Yayınlar</a>
-          <a href="dersler.html" class="baglanti-link" data-i18n="footer.navCourses">Dersler</a>
-          <a href="iletisim.html" class="baglanti-link" data-i18n="footer.navContact">İletişim</a>
+          <a href="index.html" class="baglanti-link" data-i18n="footer.navHome">Home</a>
+          <a href="danismanlik.html" class="baglanti-link" data-i18n="footer.navConsult">Consultancy</a>
+          <a href="hakkinda.html" class="baglanti-link" data-i18n="footer.navAbout">About</a>
+          <a href="kariyer.html" class="baglanti-link" data-i18n="footer.navCareer">Career</a>
+          <a href="projeler.html" class="baglanti-link" data-i18n="footer.navProjects">Projects</a>
+          <a href="yayinlar.html" class="baglanti-link" data-i18n="footer.navPubs">Publications</a>
+          <a href="dersler.html" class="baglanti-link" data-i18n="footer.navCourses">Courses</a>
+          <a href="iletisim.html" class="baglanti-link" data-i18n="footer.navContact">Contact</a>
         </div>
       </nav>
 
       <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 gap-3 yazi-mono small soluk-yazi">
-        <div data-i18n="contact.copyright">
-          © 2026 Öğr. Gör. Ali Samet Ayvaz · Samsun Üniversitesi
-        </div>
-        <div class="text-center text-md-end" data-i18n="contact.colophon">
-          Samsun Üniversitesi Front-End Yazılım Geliştirme · <strong>İleri CSS Final Projesi</strong> (Öğr. Gör. <strong>Ferhat Perçin</strong>)
-        </div>
+        <div data-i18n="contact.copyright">© 2026 Lecturer Ali Samet Ayvaz · Samsun University</div>
+        <div class="text-center text-md-end" data-i18n="contact.colophon">Samsun University Front-End Software Development · <strong>Advanced CSS Final Project</strong> (Lecturer <strong>Ferhat Perçin</strong>)</div>
       </div>
     </div>
   </footer>
@@ -1945,7 +1887,7 @@
           <img src="assets/image/project-green-urban-ai.jpg" alt="" class="pencere-ust-resim" id="cfModalImg">
           <div class="pencere-ust-perde" aria-hidden="true"></div>
           <span class="vitrin-ortak-rozet pencere-ortak-konum yazi-mono" id="cfModalPartner">SAMSUN METROPOLITAN</span>
-          <button type="button" class="pencere-kapat-buton" data-bs-dismiss="modal" aria-label="Kapat" data-i18n-aria="ui.closeAria">
+          <button type="button" class="pencere-kapat-buton" data-bs-dismiss="modal" aria-label="Close" data-i18n-aria="ui.closeAria">
             <i class="bi bi-x-lg"></i>
           </button>
         </div>
@@ -1954,18 +1896,18 @@
           <h3 class="yazi-syne h3 mb-3" id="cfModalTitle">Samsun Transportation Master Plan &amp; Route Optimization</h3>
           <p class="soluk-yazi mb-4" id="cfModalDesc"></p>
 
-          <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="projects.modalHighlights">ÖNE ÇIKAN ÇIKTILAR VE KAPSAM</div>
+          <div class="yazi-mono cok-kucuk-yazi altin-yazi mb-2" data-i18n="projects.modalHighlights">KEY OUTPUTS & SCOPE</div>
           <ul class="danismanlik-cikti-listesi list-unstyled mb-4" id="cfModalHighlights"></ul>
 
           <div class="pencere-etki-kutu p-3 rounded-3 mb-4">
-            <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-1" data-i18n="projects.modalImpactLabel">SAHA ETKİSİ VE KAZANIM</div>
+            <div class="yazi-mono cok-kucuk-yazi zumrut-yazi mb-1" data-i18n="projects.modalImpactLabel">FIELD IMPACT & OUTCOME</div>
             <strong class="d-block" id="cfModalImpact"></strong>
           </div>
 
           <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
             <div class="d-flex flex-wrap gap-2 yazi-mono cok-kucuk-yazi" id="cfModalTags"></div>
             <a href="iletisim.html#talep" id="cfModalConsultLink" class="btn hero-vurgulu-buton btn-sm">
-              <span data-i18n="projects.modalConsultBtn">İş Birliği ve Danışmanlık</span> <i class="bi bi-arrow-up-right ms-1"></i>
+              <span data-i18n="projects.modalConsultBtn">Collaboration & Consultancy</span> <i class="bi bi-arrow-up-right ms-1"></i>
             </a>
           </div>
         </div>
@@ -1973,7 +1915,7 @@
     </div>
   </div>
 
-  <button type="button" id="backToTopBtn" class="yukari-cik-buton" aria-label="Yukarı Çık" title="Yukarı Çık" data-i18n-aria="ui.bttAria" data-i18n-title="ui.bttAria">
+  <button type="button" id="backToTopBtn" class="yukari-cik-buton" aria-label="Back to Top" title="Back to Top" data-i18n-aria="ui.bttAria" data-i18n-title="ui.bttAria">
     <svg class="yukari-ilerleme-halka" viewBox="0 0 48 48" aria-hidden="true">
       <circle class="yukari-ilerleme-iz" cx="24" cy="24" r="20" />
       <circle class="yukari-ilerleme-daire" id="bttProgressCircle" cx="24" cy="24" r="20" />
@@ -1984,8 +1926,8 @@
   <div class="toast-container position-fixed bottom-0 end-0 p-3">
     <div id="codexToast" class="toast bildirim-kutusu align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
       <div class="d-flex">
-        <div class="toast-body yazi-mono small" id="codexToastMsg" data-i18n="toast.default">Panoya kopyalandı!</div>
-        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Kapat" data-i18n-aria="ui.closeAria"></button>
+        <div class="toast-body yazi-mono small" id="codexToastMsg" data-i18n="toast.default">Copied to clipboard!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close" data-i18n-aria="ui.closeAria"></button>
       </div>
     </div>
   </div>
@@ -1993,6 +1935,11 @@
   <script src="assets/bootstrap/bootstrap.bundle.min.js"></script>
   <script src="assets/leaflet/leaflet.js"></script>
   <script src="assets/js/schema.js"></script>
+  <script src="assets/js/i18n/de.js"></script>
+  <script src="assets/js/i18n/ru.js"></script>
+  <script src="assets/js/i18n/ar.js"></script>
+  <script src="assets/js/i18n/fr.js"></script>
+  <script src="assets/js/i18n/es.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/consultancy-extras.js"></script>
 </body>

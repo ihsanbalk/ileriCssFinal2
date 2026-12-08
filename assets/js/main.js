@@ -1,13 +1,116 @@
 (() => {
   "use strict";
 
-  let currentLang = "tr";
+  const SUPPORTED_LANGS = ["en", "tr", "de", "ru", "ar", "fr", "es"];
+
+  let currentLang = "en";
   try {
-    const savedLang = localStorage.getItem("codex-lang");
-    if (savedLang === "tr" || savedLang === "en") currentLang = savedLang;
+    const savedLang = localStorage.getItem("codex-lang-v3");
+    if (SUPPORTED_LANGS.includes(savedLang)) currentLang = savedLang;
   } catch {
 
   }
+
+  function getPack(lang) {
+    return (window.CODEX_I18N_PACKS && window.CODEX_I18N_PACKS[lang]) || null;
+  }
+
+  function getDict(lang) {
+    const base = I18N.en;
+    if (lang === "tr") return Object.assign({}, base, I18N.tr);
+    if (lang === "en") return base;
+    const pack = getPack(lang);
+    return pack && pack.main ? Object.assign({}, base, pack.main) : base;
+  }
+
+  function getRuntime(lang) {
+    const base = RUNTIME_I18N.en;
+    if (lang === "tr") return Object.assign({}, base, RUNTIME_I18N.tr);
+    if (lang === "en") return base;
+    const pack = getPack(lang);
+    return pack && pack.runtime ? Object.assign({}, base, pack.runtime) : base;
+  }
+
+  function getPubLocalized(pub, lang) {
+    const pack = getPack(lang);
+    const custom = pack && pack.publications && pack.publications[pub.id];
+    if (custom) return custom;
+    if (lang === "tr") {
+      return {
+        categoryLabel: pub.categoryLabel,
+        badge: pub.badge,
+        dateLabel: pub.dateLabel,
+        sectionTag: pub.sectionTag,
+        tldr: pub.tldr,
+        methodology: pub.methodology,
+        findings: pub.findings
+      };
+    }
+    return {
+      categoryLabel: pub.categoryLabelEn,
+      badge: pub.badgeEn || pub.badge,
+      dateLabel: pub.dateLabelEn,
+      sectionTag: pub.sectionTagEn || pub.sectionTag,
+      tldr: pub.tldrEn,
+      methodology: pub.methodologyEn,
+      findings: pub.findingsEn
+    };
+  }
+
+  const RUNTIME_I18N = {
+    tr: {
+      readSummary: "Özeti Oku",
+      copyApa: "APA Kopyala",
+      apaCopied: "APA atıf formatı panoya kopyalandı!",
+      copyFailed: "Kopyalama başarısız — metni manuel seçebilirsiniz.",
+      publicationWord: "YAYIN",
+      abstractWord: "ÖZET",
+      emailCopiedPrefix: "E-posta panoya kopyalandı: ",
+      briefCopied: "Kurumsal danışmanlık özeti panoya kopyalandı!",
+      briefPrepared: "E-posta istemciniz için danışmanlık taslağı hazırlandı!",
+      defaultCompany: "Kurumsal Firma",
+      defaultDomain: "Akademik Danışmanlık",
+      phCompany: "[Şirket / Kurum Adı]",
+      phContact: "[Yetkili Ad Soyad & İletişim]",
+      phTimeline: "Ön görüşmede belirlenecek",
+      phScope: "[Proje kapsamı ve teknik ihtiyaç özeti]",
+      briefGreeting: "Sayın Öğr. Gör. Ali Samet Ayvaz,",
+      briefIntro: "Samsun Üniversitesi bünyesinde yürütülen akademik danışmanlık / üniversite-sanayi iş birliği kapsamında firmamız adına ön görüşme talep ediyoruz.",
+      briefLabelCompany: "Şirket / Kurum",
+      briefLabelContact: "Yetkili & İletişim",
+      briefLabelDomain: "Danışmanlık Alanı",
+      briefLabelTimeline: "Hedef Takvim",
+      briefLabelScope: "Proje Kapsamı & Hedef",
+      briefClosing: "Saygılarımızla.",
+      briefSubjectPrefix: "Akademik Danışmanlık Talebi"
+    },
+    en: {
+      readSummary: "Read Summary",
+      copyApa: "Copy APA",
+      apaCopied: "APA citation copied to clipboard!",
+      copyFailed: "Copy failed — please select text manually.",
+      publicationWord: "PUBLICATION",
+      abstractWord: "ABSTRACT",
+      emailCopiedPrefix: "Email copied: ",
+      briefCopied: "Consultancy summary copied to clipboard!",
+      briefPrepared: "Consultancy inquiry draft prepared!",
+      defaultCompany: "Corporate Partner",
+      defaultDomain: "Academic Consultancy",
+      phCompany: "[Company / Organization]",
+      phContact: "[Contact Person & Phone/Email]",
+      phTimeline: "To be discussed",
+      phScope: "[Project scope & engineering objective]",
+      briefGreeting: "Dear Lecturer Ali Samet Ayvaz,",
+      briefIntro: "We would like to request a preliminary consultation regarding academic consultancy / university-industry collaboration at Samsun University.",
+      briefLabelCompany: "Company / Organization",
+      briefLabelContact: "Contact Person",
+      briefLabelDomain: "Consultancy Domain",
+      briefLabelTimeline: "Target Timeline",
+      briefLabelScope: "Project Scope & Target",
+      briefClosing: "Best regards.",
+      briefSubjectPrefix: "Consultancy Inquiry"
+    }
+  };
 
   const onLangChangeCallbacks = [];
 
@@ -86,10 +189,12 @@
       categoryLabel: "RAYLI SİSTEMLER",
       categoryLabelEn: "RAILWAY SYSTEMS",
       badge: "11. BAKIM KONGRESİ",
+      badgeEn: "11th MAINTENANCE CONGRESS",
       year: "2025",
       dateLabel: "2025 · BİLDİRİLER KİTABI SS. 25–40",
       dateLabelEn: "2025 · PROCEEDINGS PP. 25–40",
       sectionTag: "RAYLI SİSTEM - N°02",
+      sectionTagEn: "RAILWAY SYSTEMS - N°02",
       title: "Kent İçi Hafif Raylı Sistemlerde Periyodik Araç ve Hat Bakım Uygulamaları",
       authors: "Cengiz Görkem Dengiz, Ali Samet Ayvaz",
       venue: "11. Uluslararası Katılımlı Bakım Teknolojileri Kongresi ve Sergisi Bildiriler Kitabı, ss. 25–40",
@@ -120,6 +225,7 @@
       dateLabel: "2023 · HAKEMLİ MAKALE",
       dateLabelEn: "2023 · PEER-REVIEWED ARTICLE",
       sectionTag: "TRAFİK - N°03",
+      sectionTagEn: "TRAFFIC - N°03",
       title: "Transportation Recommendations for Traffic Delays at At-Grade Interchanges",
       authors: "Ali Samet Ayvaz",
       venue: "JournalNX - A Multidisciplinary Peer Reviewed Journal (2023)",
@@ -150,6 +256,7 @@
       dateLabel: "2022 · HAKEMLİ MAKALE",
       dateLabelEn: "2022 · PEER-REVIEWED ARTICLE",
       sectionTag: "GEOMETRİ - N°04",
+      sectionTagEn: "GEOMETRY - N°04",
       title: "Arrangement in the Geometry of Ismet Inonu Boulevard Highway and OMÜ Rectorate Tram Stop",
       authors: "Ali Samet Ayvaz",
       venue: "International Journal of Innovations in Engineering Research and Technology (IJIERT), 2022",
@@ -180,6 +287,7 @@
       dateLabel: "2022 · BAFRA PROJESİ",
       dateLabelEn: "2022 · BAFRA PROJECT",
       sectionTag: "PLANLAMA - N°05",
+      sectionTagEn: "PLANNING - N°05",
       title: "Geometric Arrangement Plan on 3 Streets in Bafra District",
       authors: "Ali Samet Ayvaz",
       venue: "JournalNX - A Multidisciplinary Peer Reviewed Journal (2022)",
@@ -206,10 +314,12 @@
       categoryLabel: "RAYLI SİSTEMLER",
       categoryLabelEn: "RAILWAY SYSTEMS",
       badge: "MALİYET-FAYDA",
+      badgeEn: "COST-BENEFIT",
       year: "2021",
       dateLabel: "2021 · JOURNALNX",
       dateLabelEn: "2021 · JOURNALNX",
       sectionTag: "TRİBOLOJİ - N°06",
+      sectionTagEn: "TRIBOLOGY - N°06",
       title: "Situational Assessment of Cost-Benefit Analysis of Lubrication in Curves",
       authors: "Mohammad Alalou, Ali Samet Ayvaz",
       venue: "JournalNX - A Multidisciplinary Peer Reviewed Journal (2021)",
@@ -240,6 +350,7 @@
       dateLabel: "2021 · RAY YAĞLAMA",
       dateLabelEn: "2021 · RAIL LUBRICATION",
       sectionTag: "RAYLI SİSTEM - N°07",
+      sectionTagEn: "RAILWAY SYSTEMS - N°07",
       title: "Lubrication Models in Railway Curves",
       authors: "Mohammad Alalou, Ali Samet Ayvaz",
       venue: "International Journal of Innovations in Engineering Research and Technology (IJIERT), 2021",
@@ -266,10 +377,12 @@
       categoryLabel: "YÜKSEK LİSANS TEZİ",
       categoryLabelEn: "M.SC. THESIS",
       badge: "OMÜ M.Sc. TEZİ",
+      badgeEn: "OMU M.Sc. THESIS",
       year: "2018",
       dateLabel: "2018 · ONDOKUZ MAYIS ÜNİVERSİTESİ",
       dateLabelEn: "2018 · ONDOKUZ MAYIS UNIVERSITY",
       sectionTag: "YSA TEZİ - N°08",
+      sectionTagEn: "ANN THESIS - N°08",
       title: "Sinyalize Olmayan Kavşaklardaki Trafik Gecikmelerinin Yapay Sinir Ağları ile Modellenmesi",
       authors: "Ali Samet Ayvaz",
       venue: "Ondokuz Mayıs Üniversitesi, Fen Bilimleri Enstitüsü, İnşaat Mühendisliği ABD (2018)",
@@ -300,6 +413,7 @@
       "preloader.status": "YÜKLENİYOR",
       "preloader.ready": "HAZIR",
       "preloader.skip": "Atla →",
+      "preloader.inst": "SAMSUN ÜNİVERSİTESİ · TBMYO",
       "nav.brandSub": "SAMSUN ÜNİVERSİTESİ",
       "nav.toggleAria": "Menüyü aç/kapat",
       "nav.folio1": "Ana Sayfa",
@@ -323,6 +437,14 @@
       "hero.monographTag": "AKADEMİK PROFİL · İNŞAAT &amp; ULAŞTIRMA MÜHENDİSLİĞİ",
       "hero.bioShort": 'Hafif raylı sistem mühendisliği, büyükşehir ulaşım ana planları ve yapay sinir ağları araştırmaları. <a href="#consultancy" class="hero-biyografi-link">Samsun Üniversitesi TTO</a> bünyesinde kurumsal Ar-Ge danışmanlığı.',
       "hero.exploreCta": "Çalışmaları Keşfet",
+      "hero.srTitle": "Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi",
+      "hero.portraitAlt": "Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi",
+      "hero.socialAria": "Sosyal Medya ve Akademik Hesaplar",
+      "hero.socialLabel": "Ağlar:",
+      "ticker.rail": "RAYLI SİSTEMLER MÜHENDİSLİĞİ",
+      "ticker.ann": "YAPAY SİNİR AĞLARI TRAFİK MODELLEMESİ",
+      "ticker.masterplan": "SAMSUN ULAŞIM ANA PLANI",
+      "ticker.tubitak": "TÜBİTAK 1831 YEŞİL İNOVASYON MENTÖRLÜĞÜ",
       "metric.m1": "YIL AKADEMİK VE SEKTÖREL DENEYİM",
       "metric.m2": "BİLİMSEL YAYIN, BİLDİRİ VE TEZ",
       "metric.m3": "KENTSEL ULAŞIM ANA PLANI",
@@ -609,9 +731,88 @@
       "footer.navCourses": "Dersler",
       "footer.navContact": "İletişim",
       "contact.copyright": "© 2026 Öğr. Gör. Ali Samet Ayvaz · Samsun Üniversitesi",
-      "contact.colophon": "Samsun Üniversitesi Front-End Yazılım Geliştirme · <strong>İleri CSS Final Projesi</strong> (Öğr. Gör. <strong>Ferhat Perçin</strong>)"
+      "contact.colophon": "Samsun Üniversitesi Front-End Yazılım Geliştirme · <strong>İleri CSS Final Projesi</strong> (Öğr. Gör. <strong>Ferhat Perçin</strong>)",
+      "consult.artAlt": "Leonardo da Vinci mühendislik mirası ile modern sanayi büyümesi ve Ar-Ge danışmanlığı illüstrasyonu",
+      "consult.tabsAria": "Danışmanlık Alanları Sekmeleri",
+      "consult.partnersAria": "Doğrulanmış Kurumsal İş Birlikleri",
+      "consult.partnerTto": "SAMSUN ÜNİVERSİTESİ TTO",
+      "consult.partnerSamulas": "SAMULAŞ A.Ş. HAFİF RAYLI SİSTEMLER",
+      "consult.partnerSbb": "SAMSUN BÜYÜKŞEHİR BELEDİYESİ",
+      "consult.filterAria": "Danışmanlık Referans Filtresi",
+      "consult.registryAria": "Danışmanlık Referansları Yatay Liste",
+      "consult.ref1Code": "REFERANS 01",
+      "consult.ref2Code": "REFERANS 02",
+      "consult.ref3Code": "REFERANS 03",
+      "consult.ref4Code": "REFERANS 04",
+      "consult.ref5Code": "REFERANS 05",
+      "consult.ref6Code": "REFERANS 06",
+      "consult.ref1Alt": "Özinan Asansör Endüstriyel Modernizasyon İllüstrasyonu",
+      "consult.ref2Alt": "Samsun Üniversitesi Teknoloji Transfer Ofisi İllüstrasyonu",
+      "consult.ref3Alt": "TÜBİTAK 1831 ve ÜSİMP Yeşil İnovasyon İllüstrasyonu",
+      "consult.ref4Alt": "EU COST Action CA23101 Avrupa Hareketlilik Ağı İllüstrasyonu",
+      "consult.ref5Alt": "SAMULAŞ Hafif Raylı Sistem Bakım Mühendisliği İllüstrasyonu",
+      "consult.ref6Alt": "Samsun Büyükşehir Belediyesi Ulaşım Ana Planı İllüstrasyonu",
+      "consult.ref5Title": "SAMULAŞ A.Ş. Hafif Raylı Sistemler",
+      "consult.prevAria": "Önceki Referanslar",
+      "consult.nextAria": "Sonraki Referanslar",
+      "map.viewAria": "Harita görünümü",
+      "map.regionAria": "Danışmanlık Verilen Şehirler Haritası",
+      "about.portraitAlt": "Öğr. Gör. Ali Samet Ayvaz",
+      "about.schAria": "Teknik Şema Seçici",
+      "about.schSvgAria": "Teknik mühendislik şeması",
+      "timeline.st1Alt": "KTÜ İnşaat Mühendisliği ve Vitruvian CAD şeması",
+      "timeline.st2Alt": "SAMULAŞ Raylı Sistem Kurp Yağlama ve Bakım Operasyonları",
+      "timeline.st3Alt": "YSA Trafik Gecikme Modellemesi ve Ulaşım Simülasyonu",
+      "timeline.st4Alt": "Samsun Büyükşehir Ulaşım Ana Planı Koridor Analizi",
+      "timeline.st5Alt": "Öğr. Gör. Ali Samet Ayvaz — Samsun Üniversitesi TBMYO",
+      "timeline.st6Alt": "TTO Yeşil Dönüşüm, EU COST CA23101 ve Uluslararası Ar-Ge Ekosistemi",
+      "timeline.st1Svg": "KTÜ İNŞAAT MÜHENDİSLİĞİ LİSANS EĞİTİMİ",
+      "timeline.st2Svg": "SAMULAŞ · HAFİF RAYLI SİSTEM BAKIM VE KURP YAĞLAMA",
+      "timeline.st3Svg": "OMÜ · YAPAY SİNİR AĞLARI TRAFİK MODELLEMESİ",
+      "timeline.st4Svg": "SAMSUN ULAŞIM ANA PLANI VE KORİDOR ANALİZİ",
+      "timeline.st5Svg": "SAMSUN ÜNİVERSİTESİ · TBMYO YÖNETİM VE ÖĞRETİM",
+      "timeline.st6Svg": "YEŞİL DÖNÜŞÜM · EU COST VE TÜBİTAK 1831",
+      "timeline.st1Badge": "01 · KTÜ",
+      "timeline.st4Badge": "04 · ULAŞIM PLANLAMA",
+      "timeline.st5Badge": "05 · SAMSUN ÜNİVERSİTESİ",
+      "timeline.st6Badge": "06 · BÖLÜM BAŞKANI VE TTO",
+      "projects.prevAria": "Önceki Proje",
+      "projects.nextAria": "Sonraki Proje",
+      "projects.trackAria": "Girişimler ve Projeler 3B Vitrin",
+      "projects.dotsAria": "Proje Seçici Noktalar",
+      "projects.dot1Aria": "1. Proje",
+      "projects.dot2Aria": "2. Proje",
+      "projects.dot3Aria": "3. Proje",
+      "projects.dot4Aria": "4. Proje",
+      "projects.dot5Aria": "5. Proje",
+      "projects.s1Alt": "Samsun Kentsel Ulaşım Ana Planı ve Yapay Zekâ Akış Haritası",
+      "projects.s2Alt": "Raylı sistem kurp yağlama ve bakım mühendisliği şeması",
+      "projects.s3Alt": "TÜBİTAK 1831 Yeşil İnovasyon ve Sanayi Dönüşümü",
+      "projects.s4Alt": "EU COST Action CA23101 ve Yapay Sinir Ağları Trafik Modellemesi",
+      "projects.s5Alt": "Samsun Üniversitesi TTO ve Üniversite-Sanayi Girişimcilik Ekosistemi",
+      "pub.catAria": "Yayın Kategorileri",
+      "pub.viewAria": "Yayın Görünüm Modu",
+      "pub.volAria": "Cilt Seçimi",
+      "pub.prevAria": "Önceki Yayın",
+      "pub.nextAria": "Sonraki Yayın",
+      "pub.bookAria": "Yayın kitabını aç",
+      "pub.dotsAria": "Yayın Sayfa Noktaları",
+      "pub.listAria": "Akademik Yayın Listesi",
+      "pub.tocAria": "Bölüm İçindekiler",
+      "pub.sigAria": "Ali Samet Ayvaz İmza",
+      "pub.closeBookAria": "Kitabı Kapat",
+      "pub.closeBookTitle": "Kitabı Kapat (ESC)",
+      "ui.closeAria": "Kapat",
+      "ui.bttAria": "Yukarı Çık",
+      "toast.default": "Panoya kopyalandı!",
+      "consult.cardOrg": "TTO VE TBMYO",
+      "ui.socialAria": "Sosyal Medya ve Akademik Hesaplar",
+      "wa.topicsAria": "Danışmanlık Konuları",
+      "wa.avatarAlt": "Öğr. Gör. Ali Samet Ayvaz"
     },
     en: {
+      "consult.cardOrg": "TTO & TSVS",
+      "ui.socialAria": "Social Media & Academic Profiles",
       "doc.title": "Lecturer Ali Samet Ayvaz — Samsun University | Academic & Engineering Portfolio",
       "a11y.skip": "Skip to content",
       "preloader.tag": "SAMSUN UNIVERSITY · ACADEMIC PORTFOLIO",
@@ -619,6 +820,7 @@
       "preloader.status": "LOADING",
       "preloader.ready": "READY",
       "preloader.skip": "Skip →",
+      "preloader.inst": "SAMSUN UNIVERSITY · TSVS",
       "nav.brandSub": "SAMSUN UNIVERSITY",
       "nav.toggleAria": "Toggle navigation menu",
       "nav.folio1": "Home",
@@ -642,6 +844,14 @@
       "hero.monographTag": "ACADEMIC PROFILE · CIVIL &amp; TRANSPORTATION ENGINEERING",
       "hero.bioShort": 'Light-rail engineering, urban transportation master plans, and neural network traffic modeling. Corporate R&amp;D advisory via <a href="#consultancy" class="hero-biyografi-link">Samsun University TTO</a>.',
       "hero.exploreCta": "Explore the work",
+      "hero.srTitle": "Lecturer Ali Samet Ayvaz — Samsun University",
+      "hero.portraitAlt": "Lecturer Ali Samet Ayvaz — Samsun University",
+      "hero.socialAria": "Social Media & Academic Profiles",
+      "hero.socialLabel": "Networks:",
+      "ticker.rail": "RAILWAY SYSTEMS ENGINEERING",
+      "ticker.ann": "NEURAL NETWORK TRAFFIC MODELING",
+      "ticker.masterplan": "SAMSUN TRANSPORTATION MASTER PLAN",
+      "ticker.tubitak": "TÜBİTAK 1831 GREEN INNOVATION MENTORSHIP",
       "metric.m1": "YEARS FIELD & ACADEMIC EXPERIENCE",
       "metric.m2": "PUBLICATIONS, PROCEEDINGS & THESIS",
       "metric.m3": "URBAN MOBILITY MASTER PLANS",
@@ -928,7 +1138,82 @@
       "footer.navCourses": "Courses",
       "footer.navContact": "Contact",
       "contact.copyright": "© 2026 Lecturer Ali Samet Ayvaz · Samsun University",
-      "contact.colophon": "Samsun University Front-End Software Development · <strong>Advanced CSS Final Project</strong> (Lecturer <strong>Ferhat Perçin</strong>)"
+      "contact.colophon": "Samsun University Front-End Software Development · <strong>Advanced CSS Final Project</strong> (Lecturer <strong>Ferhat Perçin</strong>)",
+      "consult.artAlt": "Illustration combining Da Vinci engineering heritage with modern industrial growth and R&D consultancy",
+      "consult.tabsAria": "Consultancy Domains Tabs",
+      "consult.partnersAria": "Verified Institutional Collaborations",
+      "consult.partnerTto": "SAMSUN UNIVERSITY TTO",
+      "consult.partnerSamulas": "SAMULAŞ LIGHT RAIL SYSTEMS",
+      "consult.partnerSbb": "SAMSUN METROPOLITAN MUNICIPALITY",
+      "consult.filterAria": "Consultancy Reference Filter",
+      "consult.registryAria": "Consultancy References Horizontal Track",
+      "consult.ref1Code": "REFERENCE 01",
+      "consult.ref2Code": "REFERENCE 02",
+      "consult.ref3Code": "REFERENCE 03",
+      "consult.ref4Code": "REFERENCE 04",
+      "consult.ref5Code": "REFERENCE 05",
+      "consult.ref6Code": "REFERENCE 06",
+      "consult.ref1Alt": "Özinan Asansör Industrial Modernization Illustration",
+      "consult.ref2Alt": "Samsun University Technology Transfer Office Illustration",
+      "consult.ref3Alt": "TÜBİTAK 1831 and ÜSİMP Green Innovation Illustration",
+      "consult.ref4Alt": "EU COST Action CA23101 European Mobility Network Illustration",
+      "consult.ref5Alt": "SAMULAŞ Light Rail Maintenance Engineering Illustration",
+      "consult.ref6Alt": "Samsun Metropolitan Municipality Transportation Master Plan Illustration",
+      "consult.ref5Title": "SAMULAŞ Light Rail Systems",
+      "consult.prevAria": "Previous References",
+      "consult.nextAria": "Next References",
+      "map.viewAria": "Map layer view",
+      "map.regionAria": "Map of Cities Where Consultancy Is Provided",
+      "about.portraitAlt": "Lecturer Ali Samet Ayvaz",
+      "about.schAria": "Technical Schematic Selector",
+      "about.schSvgAria": "Technical engineering schematic",
+      "timeline.st1Alt": "KTU Civil Engineering and Vitruvian CAD diagram",
+      "timeline.st2Alt": "SAMULAŞ Light Rail Curve Lubrication and Maintenance Operations",
+      "timeline.st3Alt": "ANN Traffic Delay Modeling and Transportation Simulation",
+      "timeline.st4Alt": "Samsun Metropolitan Transportation Master Plan Corridor Analysis",
+      "timeline.st5Alt": "Lecturer Ali Samet Ayvaz — Samsun University TSVS",
+      "timeline.st6Alt": "TTO Green Transition, EU COST CA23101 and International R&D Ecosystem",
+      "timeline.st1Svg": "KTU CIVIL ENGINEERING B.SC. EDUCATION",
+      "timeline.st2Svg": "SAMULAŞ · LIGHT RAIL MAINTENANCE & CURVE LUBRICATION",
+      "timeline.st3Svg": "OMU · ARTIFICIAL NEURAL NETWORK TRAFFIC MODELING",
+      "timeline.st4Svg": "SAMSUN TRANSPORTATION MASTER PLAN & CORRIDOR ANALYSIS",
+      "timeline.st5Svg": "SAMSUN UNIVERSITY · TSVS LEADERSHIP & TEACHING",
+      "timeline.st6Svg": "GREEN TRANSITION · EU COST & TÜBİTAK 1831",
+      "timeline.st1Badge": "01 · KTU",
+      "timeline.st4Badge": "04 · TRANSPORT PLANNING",
+      "timeline.st5Badge": "05 · SAMSUN UNIVERSITY",
+      "timeline.st6Badge": "06 · DEPT. CHAIR & TTO",
+      "projects.prevAria": "Previous Project",
+      "projects.nextAria": "Next Project",
+      "projects.trackAria": "Initiatives & Projects 3D Showcase",
+      "projects.dotsAria": "Project Selector Dots",
+      "projects.dot1Aria": "Project 1",
+      "projects.dot2Aria": "Project 2",
+      "projects.dot3Aria": "Project 3",
+      "projects.dot4Aria": "Project 4",
+      "projects.dot5Aria": "Project 5",
+      "projects.s1Alt": "Samsun Urban Transportation Master Plan and AI Flow Map",
+      "projects.s2Alt": "Railway curve lubrication and track maintenance engineering diagram",
+      "projects.s3Alt": "TÜBİTAK 1831 Green Innovation and Industrial Transition",
+      "projects.s4Alt": "EU COST Action CA23101 and Neural Network Traffic Modeling",
+      "projects.s5Alt": "Samsun University TTO and University-Industry Entrepreneurship Ecosystem",
+      "pub.catAria": "Publication Categories",
+      "pub.viewAria": "Publication View Mode",
+      "pub.volAria": "Volume Selection",
+      "pub.prevAria": "Previous Publication",
+      "pub.nextAria": "Next Publication",
+      "pub.bookAria": "Open publication book",
+      "pub.dotsAria": "Publication Page Dots",
+      "pub.listAria": "Academic Publications List",
+      "pub.tocAria": "Chapter Table of Contents",
+      "pub.sigAria": "Ali Samet Ayvaz Signature",
+      "pub.closeBookAria": "Close Book",
+      "pub.closeBookTitle": "Close Book (ESC)",
+      "ui.closeAria": "Close",
+      "ui.bttAria": "Back to Top",
+      "toast.default": "Copied to clipboard!",
+      "wa.topicsAria": "Consultancy Topics",
+      "wa.avatarAlt": "Lecturer Ali Samet Ayvaz"
     }
   };
 
@@ -952,7 +1237,7 @@
       preloader.style.setProperty("--fill-pct", "100%");
       if (percentEl) percentEl.textContent = "100";
       if (fillEl) fillEl.style.width = "100%";
-      if (statusEl) statusEl.textContent = I18N[currentLang]["preloader.ready"];
+      if (statusEl) statusEl.textContent = getDict(currentLang)["preloader.ready"];
       preloader.classList.add("dolduruldu");
       try {
         sessionStorage.setItem("codex-preloaded", "1");
@@ -1257,31 +1542,39 @@
       const metaTheme = document.querySelector('meta[name="theme-color"]');
       if (metaTheme) metaTheme.setAttribute("content", theme === "obsidian" ? "#14110f" : "#f3ead6");
 
+      const dict = getDict(currentLang);
       if (theme === "parchment") {
         iconObsidian?.classList.remove("d-none");
         iconParchment?.classList.add("d-none");
-        if (themeLabel) themeLabel.textContent = I18N[currentLang]["btn.themeObsidian"];
+        if (themeLabel) themeLabel.textContent = dict["btn.themeObsidian"];
       } else {
         iconObsidian?.classList.add("d-none");
         iconParchment?.classList.remove("d-none");
-        if (themeLabel) themeLabel.textContent = I18N[currentLang]["btn.theme"];
+        if (themeLabel) themeLabel.textContent = dict["btn.theme"];
       }
     }
 
     function applyLanguage(lang) {
-      currentLang = lang === "en" ? "en" : "tr";
+      currentLang = SUPPORTED_LANGS.includes(lang) ? lang : "en";
       document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
       try {
-        localStorage.setItem("codex-lang", currentLang);
+        localStorage.setItem("codex-lang-v3", currentLang);
       } catch {
 
       }
 
-      const dict = I18N[currentLang];
+      const dict = getDict(currentLang);
       if (dict["doc.title"]) document.title = dict["doc.title"];
 
       const langLabel = document.getElementById("lang-label");
-      if (langLabel) langLabel.textContent = currentLang === "tr" ? "EN" : "TR";
+      if (langLabel) langLabel.textContent = currentLang.toUpperCase();
+
+      document.querySelectorAll(".dil-secenek[data-lang-select]").forEach((opt) => {
+        const isAct = opt.getAttribute("data-lang-select") === currentLang;
+        opt.classList.toggle("active", isAct);
+        opt.setAttribute("aria-current", isAct ? "true" : "false");
+      });
 
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
@@ -1298,14 +1591,22 @@
         if (dict[key] !== undefined) el.setAttribute("aria-label", dict[key]);
       });
 
+      document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-alt");
+        if (dict[key] !== undefined) el.setAttribute("alt", dict[key]);
+      });
+
+      document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-title");
+        if (dict[key] !== undefined) el.setAttribute("title", dict[key]);
+      });
+
       syncThemeButtonUI();
       onLangChangeCallbacks.forEach((cb) => cb(currentLang));
     }
 
-    syncThemeButtonUI();
-    if (currentLang !== "tr") {
-      applyLanguage(currentLang);
-    }
+    applyLanguage(currentLang);
+    document.documentElement.classList.remove("i18n-bekliyor");
 
     themeToggle?.addEventListener("click", () => {
       const html = document.documentElement;
@@ -1320,10 +1621,20 @@
       syncThemeButtonUI();
     });
 
-    const langToggle = document.getElementById("langToggle");
-    langToggle?.addEventListener("click", () => {
-      applyLanguage(currentLang === "tr" ? "en" : "tr");
-    });
+    const langOptions = document.querySelectorAll(".dil-secenek[data-lang-select]");
+    if (langOptions.length) {
+      langOptions.forEach((opt) => {
+        opt.addEventListener("click", () => {
+          const selected = opt.getAttribute("data-lang-select") || "en";
+          applyLanguage(selected);
+        });
+      });
+    } else {
+      const langToggle = document.getElementById("langToggle");
+      langToggle?.addEventListener("click", () => {
+        applyLanguage(currentLang === "tr" ? "en" : "tr");
+      });
+    }
   }
 
   function initScrollNavigationAndReveals() {
@@ -1439,7 +1750,9 @@
     function renderSchematic() {
       groupLub?.classList.toggle("d-none", activeMode !== "lubrication");
       groupAnn?.classList.toggle("d-none", activeMode !== "ann");
-      const lines = MODES[activeMode]?.[currentLang] || MODES.lubrication.tr;
+      const pack = getPack(currentLang);
+      const customLines = pack && pack.schematic && pack.schematic[activeMode];
+      const lines = customLines || (MODES[activeMode] && MODES[activeMode][currentLang === "tr" ? "tr" : "en"]) || MODES.lubrication.en;
       if (stat1) stat1.textContent = lines[0];
       if (stat2) stat2.textContent = lines[1];
       if (stat3) stat3.textContent = lines[2];
@@ -1695,19 +2008,22 @@
     function renderListView() {
       if (!listView) return;
       const indices = getFilteredIndices();
-      const readLabel = currentLang === "en" ? "Read Summary" : "Özeti Oku";
-      const copyLabel = currentLang === "en" ? "Copy APA" : "APA Kopyala";
+      const rt = getRuntime(currentLang);
+      const readLabel = rt.readSummary;
+      const copyLabel = rt.copyApa;
 
       listView.innerHTML = indices.map((idx) => {
         const pub = PUBLICATIONS[idx];
-        const cat = currentLang === "en" ? pub.categoryLabelEn : pub.categoryLabel;
-        const tldr = currentLang === "en" ? pub.tldrEn : pub.tldr;
+        const loc = getPubLocalized(pub, currentLang);
+        const cat = loc.categoryLabel;
+        const tldr = loc.tldr;
+        const badgeLabel = loc.badge;
         return `
           <article class="yayin-liste-kart isik-kart">
             <div>
               <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
                 <span class="yayin-liste-numara">N°${pub.num}</span>
-                <span class="bolum-rozet yazi-mono">${pub.badge} · ${pub.year}</span>
+                <span class="bolum-rozet yazi-mono">${badgeLabel} · ${pub.year}</span>
               </div>
               <div class="yazi-mono cok-kucuk-yazi camgobegi-yazi mb-1">${cat}</div>
               <h4 class="yazi-syne h5 mb-2">${pub.title}</h4>
@@ -1738,30 +2054,31 @@
           const pub = PUBLICATIONS[Number(btn.getAttribute("data-index"))];
           if (!pub) return;
           const ok = await copyTextReliable(pub.citation);
-          showToast(
-            ok
-              ? (currentLang === "en" ? "APA citation copied to clipboard!" : "APA atıf formatı panoya kopyalandı!")
-              : (currentLang === "en" ? "Copy failed — please select text manually." : "Kopyalama başarısız — metni manuel seçebilirsiniz.")
-          );
+          const rtCopy = getRuntime(currentLang);
+          showToast(ok ? rtCopy.apaCopied : rtCopy.copyFailed);
         });
       });
     }
 
     function populatePublicationContent(pub) {
-      const catLabel = currentLang === "en" ? pub.categoryLabelEn : pub.categoryLabel;
-      const dateLabel = currentLang === "en" ? pub.dateLabelEn : pub.dateLabel;
-      const tldr = currentLang === "en" ? pub.tldrEn : pub.tldr;
-      const method = currentLang === "en" ? pub.methodologyEn : pub.methodology;
-      const findings = currentLang === "en" ? pub.findingsEn : pub.findings;
-      const prefix = currentLang === "en" ? "PUBLICATION" : "YAYIN";
-      const summaryWord = currentLang === "en" ? "ABSTRACT" : "ÖZET";
+      const rt = getRuntime(currentLang);
+      const loc = getPubLocalized(pub, currentLang);
+      const catLabel = loc.categoryLabel;
+      const dateLabel = loc.dateLabel;
+      const tldr = loc.tldr;
+      const method = loc.methodology;
+      const findings = loc.findings;
+      const prefix = rt.publicationWord;
+      const summaryWord = rt.abstractWord;
+      const secTag = loc.sectionTag;
+      const badgeLabel = loc.badge;
 
-      if (coverSectionTag) coverSectionTag.textContent = pub.sectionTag;
+      if (coverSectionTag) coverSectionTag.textContent = secTag;
       if (coverCategory) coverCategory.textContent = catLabel;
       if (coverNumber) coverNumber.textContent = pub.num;
       if (coverTitle) coverTitle.textContent = pub.title;
       if (coverAuthors) coverAuthors.textContent = pub.authors;
-      if (coverBadge) coverBadge.textContent = pub.badge;
+      if (coverBadge) coverBadge.textContent = badgeLabel;
       if (coverDate) coverDate.textContent = pub.year;
       if (innerMeta) innerMeta.textContent = `ALİ SAMET AYVAZ · ${prefix} N°${pub.num}`;
       if (innerTitle) innerTitle.textContent = pub.title;
@@ -1943,11 +2260,8 @@
     readerCopyCitationBtn?.addEventListener("click", async () => {
       const text = PUBLICATIONS[activeIndex]?.citation || "";
       const ok = await copyTextReliable(text);
-      showToast(
-        ok
-          ? (currentLang === "en" ? "APA citation copied to clipboard!" : "APA atıf formatı panoya kopyalandı!")
-          : (currentLang === "en" ? "Copy failed — please select text manually." : "Kopyalama başarısız — metni manuel seçebilirsiniz.")
-      );
+      const rt = getRuntime(currentLang);
+      showToast(ok ? rt.apaCopied : rt.copyFailed);
     });
 
     const copyEmailBtn = document.getElementById("copyEmailBtn");
@@ -1955,7 +2269,7 @@
       const email = copyEmailBtn.getAttribute("data-email");
       const ok = await copyTextReliable(email);
       if (ok) {
-        showToast(currentLang === "en" ? `Email copied: ${email}` : `E-posta panoya kopyalandı: ${email}`);
+        showToast(`${getRuntime(currentLang).emailCopiedPrefix}${email}`);
       } else {
         window.location.href = `mailto:${email}`;
       }
@@ -2141,7 +2455,8 @@
     function renderDomainDossier(key) {
       activeDomainKey = key;
       const entry = CONSULTANCY_DOMAINS[key];
-      const data = entry?.[currentLang] || entry?.tr;
+      const pack = getPack(currentLang);
+      const data = (pack && pack.domains && pack.domains[key]) || (entry && entry[currentLang === "tr" ? "tr" : "en"]);
       if (!data) return;
 
       if (dossierCode) dossierCode.textContent = data.code;
@@ -2179,6 +2494,7 @@
     });
 
     onLangChangeCallbacks.push(() => renderDomainDossier(activeDomainKey));
+    renderDomainDossier(activeDomainKey);
 
     const filterButtons = document.querySelectorAll("#consultFilterGroup .filtre-buton");
     const items = document.querySelectorAll("#consultancyRegistry .referans-oge");
@@ -2327,58 +2643,39 @@
     });
 
     function buildBriefText() {
-      const isEn = currentLang === "en";
-      const company = companyInput?.value.trim() || (isEn ? "[Company / Organization]" : "[Şirket / Kurum Adı]");
-      const contact = contactInput?.value.trim() || (isEn ? "[Contact Person & Phone/Email]" : "[Yetkili Ad Soyad & İletişim]");
-      const domain = domainSelect?.value || "Akademik Danışmanlık";
-      const scope = scopeInput?.value.trim() || (isEn ? "[Project scope & engineering objective]" : "[Proje kapsamı ve teknik ihtiyaç özeti]");
-
-      if (isEn) {
-        return [
-          "Dear Lecturer Ali Samet Ayvaz,",
-          "",
-          "We would like to request a preliminary consultation regarding academic consultancy / university-industry collaboration at Samsun University.",
-          "",
-          `Company / Organization: ${company}`,
-          `Contact Person: ${contact}`,
-          `Consultancy Domain: ${domain}`,
-          `Project Scope & Target: ${scope}`,
-          "",
-          "Best regards."
-        ].join("\n");
-      }
+      const rt = getRuntime(currentLang);
+      const company = companyInput?.value.trim() || rt.phCompany;
+      const contact = contactInput?.value.trim() || rt.phContact;
+      const domain = domainSelect?.options?.[domainSelect.selectedIndex]?.textContent?.trim() || domainSelect?.value || rt.defaultDomain;
+      const scope = scopeInput?.value.trim() || rt.phScope;
 
       return [
-        "Sayın Öğr. Gör. Ali Samet Ayvaz,",
+        rt.briefGreeting,
         "",
-        "Samsun Üniversitesi bünyesinde yürütülen akademik danışmanlık / üniversite-sanayi iş birliği kapsamında firmamız adına ön görüşme talep ediyoruz.",
+        rt.briefIntro,
         "",
-        `Şirket / Kurum: ${company}`,
-        `Yetkili & İletişim: ${contact}`,
-        `Danışmanlık Alanı: ${domain}`,
-        `Proje Kapsamı & Hedef: ${scope}`,
+        `${rt.briefLabelCompany}: ${company}`,
+        `${rt.briefLabelContact}: ${contact}`,
+        `${rt.briefLabelDomain}: ${domain}`,
+        `${rt.briefLabelScope}: ${scope}`,
         "",
-        "Saygılarımızla."
+        rt.briefClosing
       ].join("\n");
     }
 
     copyBriefBtn?.addEventListener("click", async () => {
       const brief = buildBriefText();
       const ok = await copyTextReliable(brief);
-      showToast(
-        ok
-          ? (currentLang === "en" ? "Consultancy summary copied to clipboard!" : "Kurumsal danışmanlık özeti panoya kopyalandı!")
-          : (currentLang === "en" ? "Copy failed — please select text manually." : "Kopyalama başarısız — metni manuel kopyalayabilirsiniz.")
-      );
+      const rt = getRuntime(currentLang);
+      showToast(ok ? rt.briefCopied : rt.copyFailed);
     });
 
     form?.addEventListener("submit", (e) => {
       e.preventDefault();
-      const company = companyInput?.value.trim() || "Kurumsal Firma";
-      const domain = domainSelect?.value || "Akademik Danışmanlık";
-      const subjectRaw = currentLang === "en"
-        ? `[Consultancy Inquiry] ${company} — ${domain}`
-        : `[Akademik Danışmanlık Talebi] ${company} — ${domain}`;
+      const rt = getRuntime(currentLang);
+      const company = companyInput?.value.trim() || rt.defaultCompany;
+      const domain = domainSelect?.options?.[domainSelect.selectedIndex]?.textContent?.trim() || domainSelect?.value || rt.defaultDomain;
+      const subjectRaw = `[${rt.briefSubjectPrefix}] ${company} — ${domain}`;
       const bodyRaw = buildBriefText();
 
       const subject = encodeURIComponent(subjectRaw);
@@ -2390,11 +2687,7 @@
       }
       feedbackBox?.classList.remove("d-none");
 
-      showToast(
-        currentLang === "en"
-          ? "Consultancy inquiry draft prepared!"
-          : "E-posta istemciniz için danışmanlık taslağı hazırlandı!"
-      );
+      showToast(rt.briefPrepared);
       window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
     });
   }
@@ -2610,9 +2903,11 @@
     function getProjLocalized(idx) {
       const base = PROJECTS_DATA[idx];
       if (!base) return null;
+      const pack = getPack(currentLang);
+      const custom = pack && pack.projects && pack.projects[idx];
       return {
         image: base.image,
-        ...(base[currentLang] || base.tr)
+        ...(custom || base[currentLang === "tr" ? "tr" : "en"])
       };
     }
 
@@ -2857,99 +3152,150 @@
     const svg = document.getElementById("heroSignatureSvg");
     if (!svg) return { play: () => {} };
 
-    const segPaths = Array.from(svg.querySelectorAll("[data-sig-seg]")).sort(
-      (a, b) => Number(a.getAttribute("data-sig-seg")) - Number(b.getAttribute("data-sig-seg"))
-    );
-    const glowPaths = Array.from(svg.querySelectorAll("[data-sig-glow]")).sort(
-      (a, b) => Number(a.getAttribute("data-sig-glow")) - Number(b.getAttribute("data-sig-glow"))
-    );
+    const sigGroup = document.getElementById("heroSigGroup");
+    const revealRect = document.getElementById("heroSigRevealRect");
+    const revealEdge = document.getElementById("heroSigRevealEdge");
+    const textAna = svg.querySelector(".imza-yazi-ana");
+    const flourish = document.getElementById("heroSigFlourish");
     const nibDot = document.getElementById("heroSigNib");
     const nibHalo = document.getElementById("heroSigNibHalo");
-    if (!segPaths.length) return { play: () => {} };
+    if (!revealRect || !textAna) return { play: () => {} };
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const lengths = segPaths.map((p) => {
-      try {
-        return p.getTotalLength();
-      } catch {
-        return 600;
+    let flourishLen = 900;
+    try {
+      if (flourish && typeof flourish.getTotalLength === "function") {
+        flourishLen = flourish.getTotalLength();
       }
+    } catch {
+
+    }
+
+    if (flourish) {
+      flourish.style.strokeDasharray = `${flourishLen}`;
+      flourish.style.strokeDashoffset = prefersReducedMotion ? "0" : `${flourishLen}`;
+    }
+
+    let box = { x: 80, y: 80, width: 1280, height: 260 };
+    let startX = 50;
+    let endX = 1390;
+
+    function fitSignatureText() {
+      try {
+        if (sigGroup) sigGroup.removeAttribute("transform");
+        let bbox = textAna.getBBox();
+        const maxSigWidth = 1180;
+        if (bbox.width > maxSigWidth && sigGroup) {
+          const scale = maxSigWidth / bbox.width;
+          sigGroup.setAttribute("transform", `translate(720 0) scale(${scale.toFixed(4)}) translate(-720 0)`);
+          bbox = textAna.getBBox();
+          const scaledWidth = bbox.width * scale;
+          const scaledX = 720 + (bbox.x - 720) * scale;
+          const scaledY = bbox.y * scale;
+          const scaledH = bbox.height * scale;
+          box = { x: scaledX, y: scaledY, width: scaledWidth, height: scaledH };
+        } else if (bbox.width > 0) {
+          box = { x: bbox.x, y: bbox.y, width: bbox.width, height: bbox.height };
+        }
+      } catch {
+
+      }
+      startX = box.x - 50;
+      endX = box.x + box.width + 50;
+    }
+
+    const fontWait = (document.fonts && typeof document.fonts.load === "function")
+      ? Promise.race([
+          document.fonts.load('250px "Great Vibes"'),
+          new Promise((resolve) => window.setTimeout(resolve, 1500))
+        ])
+      : Promise.resolve();
+
+    const fitReady = fontWait.then(() => {
+      fitSignatureText();
     });
 
-    segPaths.forEach((p, idx) => {
-      const len = lengths[idx];
-      p.style.strokeDasharray = `${len}`;
-      p.style.strokeDashoffset = prefersReducedMotion ? "0" : `${len}`;
-      const glow = glowPaths[idx];
-      if (glow) {
-        const glen = glow.getTotalLength ? glow.getTotalLength() : len;
-        glow.style.strokeDasharray = `${glen}`;
-        glow.style.strokeDashoffset = prefersReducedMotion ? "0" : `${glen}`;
-      }
-    });
+    if (prefersReducedMotion) {
+      fitReady.then(() => {
+        revealRect.setAttribute("x", "0");
+        revealRect.setAttribute("width", "1440");
+        if (revealEdge) revealEdge.setAttribute("opacity", "0");
+        if (flourish) flourish.style.strokeDashoffset = "0";
+        svg.classList.add("cizildi");
+      });
+      return { play: () => {} };
+    }
+
+    revealRect.setAttribute("x", `${startX}`);
+    revealRect.setAttribute("width", "0");
+    if (revealEdge) {
+      revealEdge.setAttribute("x", `${startX}`);
+      revealEdge.setAttribute("opacity", "0");
+    }
 
     let hasPlayed = false;
 
-    function easeInOutCubic(t) {
-      return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    function easeInOutSine(t) {
+      return -(Math.cos(Math.PI * t) - 1) / 2;
     }
 
     function play() {
       if (hasPlayed) return;
       hasPlayed = true;
 
-      if (prefersReducedMotion) {
-        svg.classList.add("cizildi");
-        return;
-      }
-
-      window.requestAnimationFrame(() => {
+      fitReady.then(() => {
         window.requestAnimationFrame(() => {
           window.setTimeout(() => {
-            const totalDuration = 2600;
-            const weights = lengths.map((len) => Math.max(len, 42));
-            const totalWeight = weights.reduce((sum, w) => sum + w, 0) || 1;
-            const windows = [];
-            let cursorTime = 0;
+            const writeDuration = 2800;
+            const flourishDuration = 800;
+            const span = Math.max(endX - startX, 100);
+            const baseY = box.y + box.height * 0.55;
+            const ampY = box.height * 0.18;
 
-            weights.forEach((w, idx) => {
-              const span = (w / totalWeight) * totalDuration;
-              const start = cursorTime;
-              const end = idx === weights.length - 1 ? totalDuration : start + span;
-              windows.push({ start, end });
-              cursorTime = end;
-            });
+            revealRect.setAttribute("x", `${startX.toFixed(1)}`);
+            revealRect.setAttribute("width", "0");
+            if (revealEdge) {
+              revealEdge.setAttribute("x", `${startX.toFixed(1)}`);
+              revealEdge.setAttribute("opacity", "1");
+            }
 
             const startTime = performance.now();
             svg.classList.add("yaziliyor");
 
             function frame(now) {
               const elapsed = now - startTime;
-              let activeIdx = 0;
-              let activeRatio = 0;
 
-              segPaths.forEach((p, idx) => {
-                const win = windows[idx];
-                const len = lengths[idx];
-                const raw = Math.min(Math.max((elapsed - win.start) / Math.max(win.end - win.start, 1), 0), 1);
-                const eased = easeInOutCubic(raw);
-                p.style.strokeDashoffset = `${(len * (1 - eased)).toFixed(2)}`;
+              if (elapsed <= writeDuration) {
+                const raw = Math.min(Math.max(elapsed / writeDuration, 0), 1);
+                const eased = easeInOutSine(raw);
+                const width = span * eased;
+                const penX = startX + width;
+                const penY = baseY + Math.sin(raw * Math.PI * 16) * ampY;
 
-                const glow = glowPaths[idx];
-                if (glow) {
-                  glow.style.strokeDashoffset = `${(len * (1 - eased)).toFixed(2)}`;
+                revealRect.setAttribute("width", width.toFixed(1));
+                if (revealEdge) revealEdge.setAttribute("x", penX.toFixed(1));
+                if (nibDot) {
+                  nibDot.setAttribute("cx", penX.toFixed(1));
+                  nibDot.setAttribute("cy", penY.toFixed(1));
                 }
-
-                if (raw > 0 && (raw < 1 || idx === segPaths.length - 1)) {
-                  activeIdx = idx;
-                  activeRatio = eased;
+                if (nibHalo) {
+                  nibHalo.setAttribute("cx", penX.toFixed(1));
+                  nibHalo.setAttribute("cy", penY.toFixed(1));
                 }
-              });
+                window.requestAnimationFrame(frame);
+                return;
+              }
 
-              const activePath = segPaths[activeIdx];
-              if (activePath && typeof activePath.getPointAtLength === "function") {
+              revealRect.setAttribute("width", span.toFixed(1));
+              if (revealEdge) revealEdge.setAttribute("opacity", "0");
+
+              const fElapsed = elapsed - writeDuration;
+              if (flourish && fElapsed < flourishDuration) {
+                const rawF = Math.min(Math.max(fElapsed / flourishDuration, 0), 1);
+                const easedF = easeInOutSine(rawF);
+                flourish.style.strokeDashoffset = `${(flourishLen * (1 - easedF)).toFixed(2)}`;
                 try {
-                  const pt = activePath.getPointAtLength(activeRatio * lengths[activeIdx]);
+                  const pt = flourish.getPointAtLength(easedF * flourishLen);
                   if (nibDot) {
                     nibDot.setAttribute("cx", pt.x.toFixed(1));
                     nibDot.setAttribute("cy", pt.y.toFixed(1));
@@ -2961,22 +3307,19 @@
                 } catch {
 
                 }
+                window.requestAnimationFrame(frame);
+                return;
               }
 
-              if (elapsed < totalDuration) {
-                window.requestAnimationFrame(frame);
-              } else {
-                segPaths.forEach((p, idx) => {
-                  p.style.strokeDashoffset = "0";
-                  if (glowPaths[idx]) glowPaths[idx].style.strokeDashoffset = "0";
-                });
-                svg.classList.remove("yaziliyor");
-                svg.classList.add("cizildi");
-              }
+              if (flourish) flourish.style.strokeDashoffset = "0";
+              revealRect.setAttribute("x", "0");
+              revealRect.setAttribute("width", "1440");
+              svg.classList.remove("yaziliyor");
+              svg.classList.add("cizildi");
             }
 
             window.requestAnimationFrame(frame);
-          }, 110);
+          }, 90);
         });
       });
     }
