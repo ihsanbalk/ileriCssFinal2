@@ -1013,7 +1013,10 @@
       interactive: false
     }).addTo(map);
 
-    DANISMANLIK_SEHIRLERI.forEach(function (item) {
+    let isMapVisible = true;
+    const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    DANISMANLIK_SEHIRLERI.forEach(function (item, idx) {
       const baseRadius = getRadius(item);
       const marker = L.circleMarker([item.lat, item.lng], Object.assign({
         radius: baseRadius
@@ -1029,18 +1032,47 @@
         maxWidth: 270
       });
 
+      const markerEntry = {
+        item: item,
+        marker: marker,
+        baseRadius: baseRadius,
+        phase: idx * 0.48,
+        hovered: false
+      };
+
       marker.on("mouseover", function () {
-        marker.setRadius(baseRadius + 3);
+        markerEntry.hovered = true;
+        marker.setRadius(baseRadius + 4);
         marker.setStyle(getMarkerStyle(item.level, true));
       });
 
       marker.on("mouseout", function () {
+        markerEntry.hovered = false;
         marker.setRadius(baseRadius);
         marker.setStyle(getMarkerStyle(item.level, false));
       });
 
-      markers.push({ item: item, marker: marker, baseRadius: baseRadius });
+      markers.push(markerEntry);
     });
+
+    if (!prefersReducedMotion && typeof window.requestAnimationFrame === "function") {
+      let lastTick = 0;
+      function animateBubbles(now) {
+        if (isMapVisible && now - lastTick >= 32) {
+          lastTick = now;
+          const t = now * 0.0028;
+          for (let i = 0; i < markers.length; i++) {
+            const entry = markers[i];
+            if (entry.hovered) continue;
+            const wave = Math.sin(t + entry.phase);
+            const scale = 1 + wave * 0.18;
+            entry.marker.setRadius(entry.baseRadius * scale);
+          }
+        }
+        window.requestAnimationFrame(animateBubbles);
+      }
+      window.requestAnimationFrame(animateBubbles);
+    }
 
     const layerBtns = document.querySelectorAll(".harita-katman-buton[data-harita-katman]");
     layerBtns.forEach(function (btn) {
@@ -1063,13 +1095,14 @@
     if ("IntersectionObserver" in window) {
       const io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
+          isMapVisible = entry.isIntersecting;
           if (entry.isIntersecting) {
             setTimeout(function () {
               map.invalidateSize();
             }, 180);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.08 });
       io.observe(mapContainer);
     }
 
