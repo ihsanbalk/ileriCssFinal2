@@ -8955,3 +8955,211 @@ body[data-page] textarea:focus-visible {
 [dir="rtl"] .kitap-sahne {
   direction: ltr;
 }
+
+.yazdirma-ozgecmis-alani {
+  display: none;
+}
+
+@media print {
+  body[data-page="about"] {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #14110f !important;
+  }
+
+  body[data-page="about"] #main-content {
+    display: none !important;
+  }
+
+  body[data-page="about"] .alt-bilgi {
+    display: none !important;
+  }
+
+  body[data-page="about"] .yukari-cik-buton {
+    display: none !important;
+  }
+
+  body[data-page="about"] .toast-container {
+    display: none !important;
+  }
+
+  body[data-page="about"] .yazdirma-ozgecmis-alani {
+    display: block !important;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    color: #14110f;
+    background: #ffffff;
+  }
+
+  .yazdirma-cv-kap {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0.4cm 0.6cm;
+  }
+
+  .yazdirma-cv-ust {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1.1rem;
+    border-bottom: 2px solid #2f1e14;
+  }
+
+  .yazdirma-cv-kimlik {
+    flex: 1 1 auto;
+  }
+
+  .yazdirma-cv-etiket {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    color: #7c5816;
+    margin-bottom: 0.25rem;
+  }
+
+  .yazdirma-cv-ad {
+    font-size: 1.85rem;
+    font-weight: 800;
+    margin: 0 0 0.2rem;
+    color: #1f1711;
+  }
+
+  .yazdirma-cv-unvan {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #3a2417;
+    margin-bottom: 0.2rem;
+  }
+
+  .yazdirma-cv-kurum {
+    font-size: 0.82rem;
+    color: #4a3b2e;
+    margin-bottom: 0.4rem;
+  }
+
+  .yazdirma-cv-iletisim {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-size: 0.72rem;
+    color: #543b29;
+  }
+
+  .yazdirma-cv-portre-kutu {
+    width: 86px;
+    height: 104px;
+    flex-shrink: 0;
+    border: 1px solid #c9b597;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #f6efe2;
+  }
+
+  .yazdirma-cv-portre {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  .yazdirma-cv-bolum {
+    margin-bottom: 1.05rem;
+    break-inside: avoid;
+  }
+
+  .yazdirma-cv-baslik {
+    font-size: 0.96rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #2f1e14;
+    border-bottom: 1px solid #d9cbb6;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .yazdirma-cv-metin {
+    font-size: 0.80rem;
+    line-height: 1.48;
+    color: #24170f;
+    margin-bottom: 0.45rem;
+  }
+
+  .yazdirma-cv-satir {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.36rem 0;
+    border-bottom: 1px dashed #e2d7c5;
+    font-size: 0.80rem;
+  }
+
+  .yazdirma-cv-satir:last-child {
+    border-bottom: none;
+  }
+
+  .yazdirma-cv-altsatir {
+    font-size: 0.74rem;
+    line-height: 1.42;
+    color: #4a3b2e;
+    margin-top: 0.12rem;
+  }
+
+  .yazdirma-cv-tarih {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #6e4e18;
+    white-space: nowrap;
+  }
+
+  .yazdirma-cv-iki-sutun {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .yazdirma-cv-kutu {
+    border: 1px solid #d9cbb6;
+    border-radius: 6px;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.78rem;
+  }
+
+  .yazdirma-cv-kutu-etiket {
+    font-size: 0.66rem;
+    font-weight: 700;
+    color: #7c5816;
+    margin-bottom: 0.2rem;
+  }
+
+  .yazdirma-cv-dersler {
+    border: 1px solid #d9cbb6;
+    border-radius: 6px;
+    padding: 0.55rem 0.7rem;
+  }
+
+  .yazdirma-cv-ders-izgara {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 1rem;
+    font-size: 0.73rem;
+    color: #24170f;
+  }
+
+  .yazdirma-cv-yayin-liste {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 0.75rem;
+    line-height: 1.45;
+    color: #24170f;
+  }
+
+  .yazdirma-cv-yayin-liste li {
+    margin-bottom: 0.28rem;
+  }
+}
