@@ -6,17 +6,17 @@
       name: "Samsun",
       lat: 41.2867,
       lng: 36.33,
-      count: 14,
+      count: 33,
       level: "cok",
       region: "Karadeniz",
-      trSummary: "Samsun Üniversitesi TTO, SAMULAŞ hafif raylı sistem üstyapı bakımı, Öz İnan Asansör TÜBİTAK 1831 ve Büyükşehir Ulaşım Ana Planı merkezi.",
+      trSummary: "Samsun Üniversitesi TTO, SAMULAŞ hafif raylı sistem üstyapı bakımı, Öz İnan Asansör TÜBİTAK 1831 ve Büyükşehir Ulaşım Ana Planı ana merkezi.",
       enSummary: "Primary hub: Samsun University TTO, SAMULAŞ light rail maintenance, Öz İnan Elevator TÜBİTAK 1831, and Metropolitan Transportation Master Plan."
     },
     {
       name: "İstanbul",
       lat: 41.0082,
       lng: 28.9784,
-      count: 7,
+      count: 10,
       level: "cok",
       region: "Marmara",
       trSummary: "Raylı sistem işletmeciliği, kentsel toplu taşıma koridor analizi ve sanayi ölçeklenme danışmanlığı iş birlikleri.",
@@ -33,154 +33,114 @@
       enSummary: "Coordination with TÜBİTAK, ÜSİMP, and national transport infrastructure frameworks and R&D evaluations."
     },
     {
-      name: "Trabzon",
-      lat: 41.0027,
-      lng: 39.7168,
-      count: 4,
+      name: "Erzurum",
+      lat: 39.9055,
+      lng: 41.2658,
+      count: 3,
+      level: "orta",
+      region: "Doğu Anadolu",
+      trSummary: "Doğu Anadolu bölgesel sanayi modernizasyonu, Ar-Ge proje ilerleyiş takibi ve ulaştırma altyapısı danışmanlığı.",
+      enSummary: "Eastern Anatolia regional industrial modernization, R&D project milestone tracking, and transport infrastructure consultancy."
+    },
+    {
+      name: "Sinop",
+      lat: 42.0231,
+      lng: 35.1531,
+      count: 2,
       level: "orta",
       region: "Karadeniz",
-      trSummary: "KTÜ kökenli inşaat ve ulaştırma mühendisliği ağı, Karadeniz kıyı koridoru ve trafik güvenliği etütleri.",
-      enSummary: "KTU civil and transportation engineering network, Black Sea coastal corridor studies, and traffic safety analyses."
-    },
-    {
-      name: "Kocaeli",
-      lat: 40.8533,
-      lng: 29.8815,
-      count: 4,
-      level: "orta",
-      region: "Marmara",
-      trSummary: "İmalat sanayi tesislerinde kapasite artışı, darboğaz giderme ve üretim kalite güvencesi danışmanlığı.",
-      enSummary: "Manufacturing plant capacity expansion, bottleneck elimination, and production quality assurance consultancy."
-    },
-    {
-      name: "Bursa",
-      lat: 40.1885,
-      lng: 29.061,
-      count: 4,
-      level: "orta",
-      region: "Marmara",
-      trSummary: "Otomotiv ve raylı sistem tedarik zincirine yönelik süreç standardizasyonu ve yalın üretim modellemesi.",
-      enSummary: "Process standardization and lean manufacturing modeling for automotive and rail supply chain enterprises."
-    },
-    {
-      name: "İzmir",
-      lat: 38.4237,
-      lng: 27.1428,
-      count: 3,
-      level: "orta",
-      region: "Ege",
-      trSummary: "Sürdürülebilir kentsel hareketlilik, hafif raylı hat bakımı ve yeşil dönüşüm teknoloji mentörlüğü.",
-      enSummary: "Sustainable urban mobility, light rail track maintenance benchmarking, and green transformation mentorship."
-    },
-    {
-      name: "Kayseri",
-      lat: 38.7312,
-      lng: 35.4787,
-      count: 3,
-      level: "orta",
-      region: "İç Anadolu",
-      trSummary: "Tramvay üstyapı ve metal imalat sanayisine dönük verimlilik ile Ar-Ge proje ilerleyiş takibi.",
-      enSummary: "Efficiency engineering and R&D milestone tracking for tramway superstructure and metal manufacturing firms."
-    },
-    {
-      name: "Eskişehir",
-      lat: 39.7767,
-      lng: 30.5206,
-      count: 3,
-      level: "orta",
-      region: "İç Anadolu",
-      trSummary: "Raylı sistem teknolojileri, tekerlek-ray tribolojisi ve teknik müfredat-sanayi uyumu paylaşımı.",
-      enSummary: "Rail systems technologies, wheel-rail tribology knowledge exchange, and industry-aligned curriculum partnerships."
-    },
-    {
-      name: "Konya",
-      lat: 37.8746,
-      lng: 32.4932,
-      count: 3,
-      level: "orta",
-      region: "İç Anadolu",
-      trSummary: "Kentsel tramvay işletmeciliği, kavşak geometrisi ve KOBİ üretim optimizasyonu çalışmaları.",
-      enSummary: "Urban tramway operations benchmarking, intersection geometry, and SME production optimization."
+      trSummary: "Kıyı kenti ulaşım erişilebilirliği, belediye trafik planlama ve bölgesel KOBİ danışmanlık desteği.",
+      enSummary: "Coastal urban accessibility, municipal traffic planning, and regional SME consultancy support."
     },
     {
       name: "Çorum",
       lat: 40.5506,
       lng: 34.9556,
-      count: 3,
-      level: "orta",
-      region: "Karadeniz",
-      trSummary: "Makine ve toprak sanayi KOBİ'lerinde TÜBİTAK 1831 karbonsuzlaşma ve kapasite büyütme mentörlüğü.",
-      enSummary: "TÜBİTAK 1831 decarbonization and capacity growth mentorship for regional machinery and industrial SMEs."
-    },
-    {
-      name: "Ordu",
-      lat: 40.9862,
-      lng: 37.8797,
-      count: 3,
-      level: "orta",
-      region: "Karadeniz",
-      trSummary: "Doğu Karadeniz şehir içi trafik akış analizi, kavşak iyileştirme ve bölgesel sanayi koordinasyonu.",
-      enSummary: "Traffic flow analysis, intersection improvements, and regional industry coordination along the Eastern Black Sea."
-    },
-    {
-      name: "Amasya",
-      lat: 40.6499,
-      lng: 35.8353,
       count: 2,
+      level: "orta",
+      region: "Karadeniz",
+      trSummary: "Makine ve imalat sanayi KOBİ'lerinde TÜBİTAK 1831 karbonsuzlaşma ve kapasite büyütme mentörlüğü.",
+      enSummary: "TÜBİTAK 1831 decarbonization and capacity growth mentorship for regional machinery and manufacturing SMEs."
+    },
+    {
+      name: "Antalya",
+      lat: 36.8969,
+      lng: 30.7133,
+      count: 2,
+      level: "orta",
+      region: "Akdeniz",
+      trSummary: "Kentsel raylı sistem işletmeciliği, turizm koridoru hareketliliği ve kurumsal süreç danışmanlığı.",
+      enSummary: "Urban light-rail operations benchmarking, coastal corridor mobility, and corporate process consultancy."
+    },
+    {
+      name: "Rize",
+      lat: 41.0201,
+      lng: 40.5234,
+      count: 1,
       level: "az",
       region: "Karadeniz",
-      trSummary: "TR83 bölgesi üretim firmalarına süreç yönetimi, kalite kontrol ve kurumsal büyüme danışmanlığı.",
-      enSummary: "Process management, quality control, and corporate growth consultancy for TR83 regional manufacturers."
+      trSummary: "Doğu Karadeniz ulaştırma güvenliği etütleri ve bölgesel sanayi teknoloji transferi danışmanlığı.",
+      enSummary: "Eastern Black Sea transport safety studies and regional industrial technology transfer advisory."
     },
     {
       name: "Tokat",
       lat: 40.3167,
       lng: 36.55,
-      count: 2,
+      count: 1,
       level: "az",
       region: "Karadeniz",
       trSummary: "Bölgesel imalat işletmelerinde kilometre taşı takibi ve üniversite-sanayi proje eşleştirme.",
       enSummary: "Milestone governance and university-industry project matching for regional manufacturing businesses."
     },
     {
-      name: "Sinop",
-      lat: 42.0231,
-      lng: 35.1531,
+      name: "Kocaeli",
+      lat: 40.8533,
+      lng: 29.8815,
       count: 1,
-      level: "az",
-      region: "Karadeniz",
-      trSummary: "Kıyı kenti ulaşım erişilebilirliği ve belediye trafik planlama danışmanlık desteği.",
-      enSummary: "Coastal urban accessibility and municipal traffic planning advisory support."
-    },
-    {
-      name: "Sakarya",
-      lat: 40.7569,
-      lng: 30.3783,
-      count: 2,
       level: "az",
       region: "Marmara",
-      trSummary: "Raylı araç imalat ekosistemi ile teknik standardizasyon ve tedarikçi geliştirme temasları.",
-      enSummary: "Technical standardization and supplier development engagements within the rail vehicle manufacturing cluster."
+      trSummary: "İmalat sanayi tesislerinde kapasite artışı, darboğaz giderme ve üretim kalite güvencesi danışmanlığı.",
+      enSummary: "Manufacturing plant capacity expansion, bottleneck elimination, and production quality assurance consultancy."
     },
     {
-      name: "Gaziantep",
-      lat: 37.0662,
-      lng: 37.3833,
-      count: 2,
-      level: "az",
-      region: "Güneydoğu Anadolu",
-      trSummary: "Organize sanayi bölgesi firmalarına enerji verimliliği ve yeşil mutabakat dönüşüm rehberliği.",
-      enSummary: "Energy efficiency and EU Green Deal transformation guidance for organized industrial zone companies."
-    },
-    {
-      name: "Adana",
-      lat: 37.0,
-      lng: 35.3213,
+      name: "Kars",
+      lat: 40.6013,
+      lng: 43.0975,
       count: 1,
       level: "az",
-      region: "Akdeniz",
-      trSummary: "Akdeniz ulaştırma koridoru, hafif raylı hat verimliliği ve endüstriyel bakım süreç değerlendirmesi.",
-      enSummary: "Mediterranean transport corridor, light rail efficiency, and industrial maintenance process evaluation."
+      region: "Doğu Anadolu",
+      trSummary: "Demiryolu lojistik koridoru teknik değerlendirmesi ve bölgesel kalkınma odaklı Ar-Ge danışmanlığı.",
+      enSummary: "Railway logistics corridor technical assessment and regional development-focused R&D advisory."
+    },
+    {
+      name: "İzmir",
+      lat: 38.4237,
+      lng: 27.1428,
+      count: 1,
+      level: "az",
+      region: "Ege",
+      trSummary: "Sürdürülebilir kentsel hareketlilik, hafif raylı hat bakımı ve yeşil dönüşüm teknoloji mentörlüğü.",
+      enSummary: "Sustainable urban mobility, light rail track maintenance benchmarking, and green transformation mentorship."
+    },
+    {
+      name: "Muğla",
+      lat: 37.2153,
+      lng: 28.3636,
+      count: 1,
+      level: "az",
+      region: "Ege",
+      trSummary: "Ege kıyı koridorunda sürdürülebilir ulaşım planlaması ve kurumsal verimlilik danışmanlığı.",
+      enSummary: "Sustainable transportation planning and corporate efficiency consultancy across the Aegean corridor."
+    },
+    {
+      name: "Bursa",
+      lat: 40.1885,
+      lng: 29.061,
+      count: 1,
+      level: "az",
+      region: "Marmara",
+      trSummary: "Otomotiv ve raylı sistem tedarik zincirine yönelik süreç standardizasyonu ve yalın üretim modellemesi.",
+      enSummary: "Process standardization and lean manufacturing modeling for automotive and rail supply chain enterprises."
     }
   ];
 
@@ -979,9 +939,12 @@
     }
 
     function getRadius(item) {
-      if (item.level === "cok") return Math.min(22, 13 + Math.round(item.count * 0.55));
-      if (item.level === "orta") return Math.min(15, 9 + item.count);
-      return 7 + item.count;
+      if (item.count >= 25) return 28;
+      if (item.count >= 10) return 19;
+      if (item.count >= 6) return 15;
+      if (item.count >= 3) return 12;
+      if (item.count >= 2) return 10;
+      return 7.5;
     }
 
     function getMarkerStyle(level, hovered) {
@@ -1044,8 +1007,8 @@
       icon: L.divIcon({
         className: "harita-merkez-nabiz",
         html: '<span class="harita-nabiz-halka"></span>',
-        iconSize: [44, 44],
-        iconAnchor: [22, 22]
+        iconSize: [68, 68],
+        iconAnchor: [34, 34]
       }),
       interactive: false
     }).addTo(map);

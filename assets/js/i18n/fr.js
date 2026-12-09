@@ -1147,7 +1147,12 @@ window.CODEX_I18N_PACKS.fr = {
     "Sinop": "Accessibilité urbaine littorale et appui-conseil en planification municipale du trafic.",
     "Sakarya": "Normalisation technique et développement des fournisseurs au sein du pôle de construction de matériel roulant ferroviaire.",
     "Gaziantep": "Orientation en efficacité énergétique et transformation liée au Pacte vert européen pour les entreprises des zones industrielles organisées.",
-    "Adana": "Corridor de transport méditerranéen, efficacité des tramways et évaluation des processus de maintenance industrielle."
+    "Adana": "Corridor de transport méditerranéen, efficacité des tramways et évaluation des processus de maintenance industrielle.",
+    "Erzurum": "Modernisation industrielle régionale en Anatolie orientale, suivi des jalons R&D et conseil en infrastructures de transport.",
+    "Antalya": "Analyse comparative de l'exploitation des tramways urbains, mobilité des corridors côtiers et conseil en processus d'entreprise.",
+    "Rize": "Études de sécurité routière sur la côte est de la mer Noire et conseil régional en transfert de technologies industrielles.",
+    "Kars": "Évaluation technique des corridors logistiques ferroviaires et conseil en R&D axé sur le développement régional.",
+    "Muğla": "Planification des transports durables et conseil en performance industrielle dans le corridor égéen."
   },
   "news": {
     "tto-tubitak-1831": {

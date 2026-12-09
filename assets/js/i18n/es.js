@@ -1146,7 +1146,12 @@ window.CODEX_I18N_PACKS.es = {
     "Sinop": "Asesoría en accesibilidad urbana costera y planificación municipal del tráfico.",
     "Sakarya": "Estandarización técnica y desarrollo de proveedores dentro del clúster de fabricación de vehículos ferroviarios.",
     "Gaziantep": "Orientación en eficiencia energética y adaptación al Pacto Verde de la UE para empresas de zonas industriales organizadas.",
-    "Adana": "Evaluación del corredor de transporte del Mediterráneo, eficiencia de tren ligero y procesos de mantenimiento industrial."
+    "Adana": "Evaluación del corredor de transporte del Mediterráneo, eficiencia de tren ligero y procesos de mantenimiento industrial.",
+    "Erzurum": "Modernización industrial regional en Anatolia Oriental, seguimiento de hitos de I+D y consultoría en infraestructuras de transporte.",
+    "Antalya": "Evaluación comparativa de operación de tren ligero urbano, movilidad en corredores costeros y consultoría de procesos corporativos.",
+    "Rize": "Estudios de seguridad vial en el Mar Negro Oriental y asesoría regional en transferencia tecnológica industrial.",
+    "Kars": "Evaluación técnica de corredores logísticos ferroviarios y asesoría de I+D enfocada en el desarrollo regional.",
+    "Muğla": "Planificación de transporte sostenible y consultoría de eficiencia corporativa en el corredor del Egeo."
   },
   "news": {
     "tto-tubitak-1831": {

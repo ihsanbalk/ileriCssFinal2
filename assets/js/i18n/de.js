@@ -1146,7 +1146,12 @@ window.CODEX_I18N_PACKS.de = {
     "Sinop": "Beratungsunterstützung für küstenstädtische Barrierefreiheit und kommunale Verkehrsplanung.",
     "Sakarya": "Technische Standardisierung und Lieferantenentwicklung im Cluster für Schienenfahrzeugbau.",
     "Gaziantep": "Energieeffizienz- und EU-Green-Deal-Transformationsberatung für Unternehmen in organisierten Industriezonen.",
-    "Adana": "Mittelmeer-Verkehrskorridor, Effizienz von Stadtbahnsystemen und Bewertung industrieller Instandhaltungsprozesse."
+    "Adana": "Mittelmeer-Verkehrskorridor, Effizienz von Stadtbahnsystemen und Bewertung industrieller Instandhaltungsprozesse.",
+    "Erzurum": "Regionale Industriemodernisierung in Ostanatolien, Meilenstein-Controlling für F&E-Projekte und Verkehrsinfrastruktur-Beratung.",
+    "Antalya": "Benchmarking für den Stadtbahn-Betrieb, Mobilität entlang von Küstenkorridoren und Unternehmensprozessberatung.",
+    "Rize": "Verkehrssicherheitsstudien an der östlichen Schwarzmeerküste und Beratung zum regionalen industriellen Technologietransfer.",
+    "Kars": "Technische Bewertung von Eisenbahn-Logistikkorridoren und F&E-Beratung zur regionalen Entwicklung.",
+    "Muğla": "Nachhaltige Verkehrsplanung und Effizienzberatung für Unternehmen entlang des Ägäis-Korridors."
   },
   "news": {
     "tto-tubitak-1831": {
